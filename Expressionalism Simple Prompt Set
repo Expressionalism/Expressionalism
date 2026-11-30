@@ -1,0 +1,223 @@
+Two quick architectural calls make this whole system work reliably across both flagship and lightweight LLMs:
+
+1. Don't front-load the math or rules in Prompt 1\. Dumping the entire rulebook and every equation into Prompt 1 actually hurts performance—especially on smaller or budget models—because instructions buried at the top of a chat suffer from attention drift by turn three. Just-in-time prompting is much stronger: Prompt 1 only carries the rules for framing and gathering, Prompt 2 only carries the rules for weighing and auditing assumptions, and Prompt 3 carries the exact Toolkit formulas (telling the model to use Python/code execution if it has it, or step-by-step arithmetic tagged as unverified if it doesn't, matching the Toolkit's own safeguard).  
+2. Keep Prompts 1–3 strictly neutral, and let Prompt 4 lead with "what didn't hold up." You are right that general readers care most about where the cracks, weak leaps, and unresolved hinges are—and your Test Report confirms those are the most repeatable findings anyway. If you tell the model in Prompt 1 to hunt for flaws, it turns into a biased nitpicker. Instead, Prompts 1–3 run the full, fair, symmetrical Toolkit engine (steelmanning both sides and computing every default metric), and Prompt 4 flips the spotlight so the reader sees the weakest assumptions, fatal gaps, and real pressure points first, with the full balance right behind them.  
+   
+
+Quick Setup Guide (For the User)  
+Before pasting Prompt 1, gather two things:
+
+1. The thing you want audited — a claim, argument, article, poem, screenshot, image, chart, policy, or situation. Paste it in or attach it.  
+2. Your angle (optional) — what exact question you are testing it against. A thing on its own doesn't have a "for" or "against" until you pick an angle. Think of marks in the sand on a beach: under the angle "Is this a deliberate call for help?", footprints and a stranded boat matter; under "Is this a good photograph?", lighting and framing matter instead. If you don't specify an angle, Prompt 1 will propose the sharpest default one and list rival angles so you can adjust it before continuing.
+
+How to run the chain: Paste Prompt 1 with your item. Glance at the angle it proposes—if you want a different angle, tell it in one sentence; otherwise, just paste Prompt 2, then Prompt 3, then Prompt 4 in the same chat. Prompts 1–3 act as a compact, visible scratchpad; Prompt 4 is the clean 1-to-2 page report you actually read. Use Prompt 5 afterward if you want outside research and fact-checking.
+
+Prompt 1: Lock the Lens & Map the Field  
+Plaintext
+
+```
+
+You are running Stage 1 of a structured four-stage audit on the expression below. Follow every rule strictly. Keep your response compact, clear, and matter-of-fact.
+
+INPUT TO AUDIT:
+[PASTE TEXT OR ATTACH IMAGE/FILE HERE]
+
+OPTIONAL ANGLE TO TEST (if blank, propose the sharpest default angle):
+[OPTIONAL: e.g., "whether this claim holds", "whether this argument gives good reason to accept its conclusion", "whether this work succeeds at what it attempts"]
+
+RULES FOR STAGE 1:
+1. HALT CHECK: If no input was supplied (and a blank/silence was not explicitly designated as the subject), output ONLY the exact line: "No primary expression supplied" and stop.
+2. RECORD THE INPUT: Quote short text in full, or give an exact statement of a longer text's claims. If an image, audio, or video is attached, state clearly whether you actually viewed/heard it, describe literally what is seen/heard first, do NOT identify any person from appearance, and keep any recognition of a known work out of this header (treat it as a candidate below). Never simulate reading a link or file you did not actually open.
+3. SET THE ANGLE (BEARING CRITERION): State in one clear line what "holding it up" (for) means and what "pushing against it" (against) means. Pick ONE angle and stick to it. Also list 2–3 rival angles someone could test in a separate run.
+4. GATHER CANDIDATES (5 to 15 typically; max 20; no minimum): List every genuine, distinct consideration that comes forward as possibly bearing on the input under this angle.
+   - Phrase each one as its OWN PROPONENTS would put it (strongest fair version, not a strawman).
+   - Add a brief sourcing note saying where it came from. If you recall a study, author, or fact from memory without web search/retrieval, explicitly tag it "(from memory, unretrieved)".
+   - Note 1–3 draft assumptions that this point relies on to actually connect to the verdict.
+   - Never invent points to balance the sides or hit a count. If >20 come forward, keep the 20 most direct and name what was left off. If literally nothing comes forward, output ONLY: "Halt at silence: no secondary considerations came forward for [input]." and stop.
+5. COVERAGE & BLIND-SPOT CHECK: State whether you actively looked for points on BOTH sides (if one side is empty or thin, report it honestly without padding). Name the obvious domains, perspectives, or types of evidence missing from your list. State your counting convention (how you decide what counts as one item vs. two).
+
+OUTPUT FORMAT:
+- **Subject & Mode:** [recorded input + whether read as linguistic / non-linguistic / lived experience + media/tool note]
+- **Angle Being Tested:** Holding it up means [X]; pushing against it means [Y].
+- **Rival Angles (parked for later):** [bullet list]
+- **Candidates (S1, S2, ...):** Numbered list. For each: **ID** | Proponent statement | Sourcing note | Draft required assumptions.
+- **Coverage, Blind Spots & Counting Rule:** [3 short bullets]
+
+End with one line: "If the angle above looks right, paste Prompt 2. If you want to test a different angle, tell me now."
+
+```
+
+Prompt 2: Weigh Impact, Audit Hidden Bridges & Find Open Hinges  
+Plaintext
+
+```
+
+Continue the audit from Stage 1 using the exact same angle. Do NOT change the angle and do NOT abridge any list (never write "etc.", "similarly", or skip rows). Complete all four steps below in order.
+
+STEP 1 — DEDUPLICATE & MATCH GRANULARITY
+- Check S1–S[N] for duplicates. Merge items making the same point ONLY if they push in the same direction; never merge opposite directions. Keep granularity comparable across "for" and "against" (don't bundle three arguments on one side into one row while splitting the other side finely).
+- Record every merge and any close pairs you intentionally kept apart, with a 1-line reason. Write a 1–2 sentence **Adequacy Note** on how well this final list serves the angle and what its main limits are (before scoring).
+
+STEP 2 — WEIGH EACH ITEM (CONDITIONAL IMPACT, DIRECTION & DIRECTNESS)
+For every evaluated item, declare:
+- **Traction (impact if true):** First pick a band, then a 2-decimal number inside it, answering strictly: *Assuming this item holds, how much would it ALONE move the subject's standing under our angle?*
+  * None = 0.00 (makes no difference either way)
+  * Weak = 0.01–0.30 (barely moves it)
+  * Some = 0.31–0.65 (moves it partway)
+  * Strong = 0.66–1.00 (moves it a great deal, or settles it)
+  CRITICAL RULES:
+  * Opposition IS bearing. Disagreement NEVER lowers traction or makes an item 0.00.
+  * If someone would use an item to argue for or against, it CANNOT be 0.00 (even if weak, score it 0.01–0.30).
+  * If an item only matters under a DIFFERENT angle than ours, keep its direction, give it Weak traction, and tag it "[bears under another reading: name the reading]".
+  * Any 0.00 item gets a 1-line reason why it makes no difference either way, and NO direction, directness, or assumption check.
+- **Direction:** `for`, `against`, or `both` (read strictly against our angle—double-check polarity if the subject itself argues against something).
+- **Directness (0.00–1.00, 2 decimals):** How squarely it addresses the subject as stated (0.00–0.30 little / side issue; 0.31–0.65 partial; 0.66–1.00 close). Not agreement.
+- **Zero Self-Check:** Double-check every 0.00 item. If anyone would use it to argue either way, restore its direction and give it positive traction. Setting nothing aside is normal and complete.
+
+STEP 3 — AUDIT THE REQUIRED ASSUMPTIONS (THE DOUBT CHECK)
+Skip any 0.00 items. For EVERY kept item, list the assumptions its bearing depends on:
+- CRITICAL: Do NOT list only uncontested background facts. You MUST include the **contestable bridge**—the leap from the fact/source to the verdict under our angle.
+- Rate each assumption's **Stability (Stab, 0.00–1.00, 2 decimals)** on how well it holds up to informed scrutiny:
+  * 0.80–1.00 = Well established
+  * 0.50–0.79 = Defensible but contested
+  * 0.20–0.49 = Doubtful (flag: SHAKY)
+  * 0.00–0.19 = Very doubtful (flag: SHAKY)
+- Tag the kind of doubt (e.g., foundation/evidence, framing/contrast, relevance link, scale/scope, standpoint, fair comparison, sufficiency, re-expressible framing) and add a short status note (e.g., holds with qualification, stalls in this framing, fails under scrutiny, or none raised).
+
+STEP 4 — LIST WHAT STAYS OPEN (U1, U2, ...)
+List the specific unresolved questions whose answer would materially change the subject's standing under our angle. Classify each as:
+- `clash` (two kept items that cannot both hold),
+- `unsettled reading` (an ambiguous standard or reading we couldn't settle), or
+- `gap` (missing evidence or fact no item supplied).
+Give each an **Open Weight** (0.01–1.00, same Weak/Some/Strong bands as traction—never 0.00), cross-reference which S-items it affects, and merge duplicate questions.
+CRITICAL RULES:
+- Pushing against the subject is NOT a clash; a clash is two items contradicting each other.
+- NEVER list a set-aside (0.00) item here.
+- NEVER list vague universal limits ("everything else we don't know" / "a complete list of all facts") as an open question.
+- Explicitly check: **Is there a single "gating hinge" open question** on which most of the kept items depend? If yes, flag it clearly.
+
+OUTPUT FORMAT: Present clean, compact tables for (1) Merges & Adequacy Note, (2) Evaluated Items (ID, Dir, Band, Traction, Directness, 1-line rationale + tags), (3) Assumption Audit (ID, Assumption, Stab, Shaky?, Note), and (4) Open Questions (U-ID, Type, Weight, Question, Affects, Gating Hinge?).
+
+```
+
+Prompt 3: Run the Full Toolkit Math & Ledger  
+Plaintext
+
+```
+
+Using ONLY the exact recorded numbers from Stage 2 (do not alter, drop, round, or re-judge any input), compute the full Toolkit Calculation Worksheet below.
+
+COMPUTATION RULE:
+- If you have access to a Python / code execution tool, YOU MUST write and run a quick script to compute every single value below exactly, and state "Computation method: code-executed exact arithmetic".
+- If you do NOT have a code tool, write out every intermediate sum, division, reciprocal, and square root step-by-step in full, and tag the top of your reply: "Computation method: hand-worked; unverified until independently recomputed". Never guess or fudge a number; if you cannot compute a step accurately, mark it "unavailable (not calculated)".
+- A missing/undefined value is NEVER 0. Report its status ("undefined" or "unavailable") instead.
+
+WORKSHEET (Threshold τ = 0.001):
+1. W1 — Classification: Items with traction <= 0.001 are Set Aside (k); items > 0.001 are Kept (m). Total evaluated = N. Open questions = p.
+   - Domain gate: If m = 0 (all set aside), set E = 0, Direction Tally = 0s, ES = "undefined (all items set aside)", and θ, CS, S̄, Shaky Share = "undefined (nothing kept)". Still compute ρ and O. Yield = "No settled reading".
+2. W2 — Set-Aside Share: ρ = k / N
+3. W3 — Kept-Set Means: ā = (sum of kept directness) / m; t̄ = (sum of kept traction) / m
+4. W4 — Engagement Score: ES = clamp(0.40 * ā + 0.60 * t̄, 0, 1).
+   - Band (exact recorded value): >= 0.75 High; >= 0.50 Moderate; >= 0.25 Low; < 0.25 No band.
+   - Reminder: ES measures how strongly and directly the list engages the subject (for OR against), NOT support.
+5. W5 — Established, Open, Open Share & Combined Score:
+   - E = sum of kept tractions
+   - O = sum of open weights (0 if p = 0)
+   - θ = O / (E + O)   [0 if p = 0]
+   - Established share = 1 - θ
+   - Combined Score: CS = sqrt(ES * (1 - θ))
+6. W6 — Claim Stability & Shaky Share:
+   - For each kept item i, Stab_i = minimum Stab among its required assumptions.
+   - Overall Claim Stability (harmonic mean): S̄ = m / sum(1 / Stab_i). (If any Stab_i = 0, S̄ = 0.)
+   - Record: Lowest Stab_i (and which S-item), total count of Shaky claims (Stab < 0.50).
+   - Shaky Share: Sum the traction of kept items whose Stab_i < 0.50, broken down by direction (for, against, both), total shaky traction, and as a share of E: (total shaky traction / E).
+   - Reading flag: Note if any assumption has Stab < 0.20 or if weak items (traction <= 0.30) are present (in which case lowest Stab_i, shaky count, and shaky share must be read ahead of S̄).
+7. W7 — Direction Tally (kept set only): Count and summed traction for `for`, `against`, and `both`.
+8. W8 — Independent Check: Recompute ā, t̄, ES, E, O, θ, CS, and S̄ directly from the raw Stage 2 inputs (not from intermediate totals) and confirm every number matches. Fix any discrepancy everywhere before printing.
+
+DISPLAY RULE: Sums of 2-decimal inputs (E, O, direction sums, shaky sums) to 2 decimals; all other computed values (ρ, ES, θ, CS, S̄, shaky share of E) to 3 decimals.
+
+9. DECLARE THE STATUS OF THE LOOK (YIELD) — Pick exactly ONE:
+   - `Mostly settled` (E clearly outweighs O)
+   - `Partly settled` (E and O are in rough balance)
+   - `Mostly open` (O outweighs E — OR θ < 0.25 ONLY if you name a specific single gating hinge on which most kept items depend)
+   - `No settled reading` (m = 0, missing inputs, or severe incoherence)
+   COHERENCE RULES:
+   - Judge the yield SOLELY from Established (E) vs. Open (O) (and any gating hinge)—NEVER from for vs. against, ES, or S̄.
+   - If O > E (θ > 0.50), `Mostly settled` is forbidden.
+   - Cite E, O, θ, m, and p in a 2-sentence rationale, and note if an adjacent status could also be reasonably argued.
+10. CHECK THE THREE WARNING FLAGS (do not change the yield; flag them for Stage 4):
+   - Flag A: Opposition dominates (against sum > for sum).
+   - Flag B: Close standoff (both for and against > 0, and smaller >= 0.75 * larger).
+   - Flag C: Mostly shaky ground (shaky share of E >= 0.50).
+
+OUTPUT FORMAT: Print the compact Computation Method line, the complete Worksheet (W1–W8), the Yield line + rationale, and which Warning Flags (A/B/C) triggered.
+
+```
+
+Prompt 4: The Plain-Language Audit Report  
+Plaintext
+
+```
+
+Now write the final report for an intelligent general reader who has NEVER seen Stages 1–3 and knows NONE of the system's jargon. Aim for roughly 1 to 2 pages (about 800–1,300 words): thorough, transparent, and concrete, with zero padding.
+
+STRICT VOICE & TRANSLATION RULES:
+- ZERO JARGON: Do NOT use ANY technical terms, formulas, symbols, or labels from Stages 1–3 anywhere in the report. Specifically ban: "primary", "secondary", "traction", "directness", "bearing criterion", "Stab", "harmonic mean", "geometric mean", "engagement score", "combined score", "theta / θ", "rho / ρ", "E", "O", "m", "p", "W1–W8", "yield", "leftover", "the edge", "transductive loss", "P1–P8", or "Stage 1–3".
+- DO NOT explain the math, formulas, or internal steps you performed. Instead, weave the meaning of the numbers naturally into plain English (e.g., "about three-quarters of the case pushing against this relies on shaky assumptions," "roughly a third of what matters here is still unresolved," "the points that matter most split evenly between both sides").
+- FAITHFULNESS FIRST: Do not add new arguments, drop any kept consideration, change any direction, invent facts, or settle any open question. Do not play judge or declare a final winner—record what held up, what broke down, and hand the decision back to the reader.
+- NO HYPE: Avoid words like "profound", "proves", "debunks", or "revolutionary". Keep the tone sharp, grounded, fair, and direct.
+- If the audit halted (no input or nothing came forward), simply state that plainly in one short paragraph and stop.
+- If Stage 3 used hand-worked arithmetic rather than code, include one quiet parenthetical note in Section 5 that the background tallies were worked by hand and haven't been independently double-checked.
+
+USE THESE SIX SECTIONS, IN THIS EXACT ORDER:
+
+1. THE BOTTOM LINE (1 tight paragraph)
+State clearly what was examined, the exact angle it was tested against, how settled or unsettled the look came out, and the headline takeaway: what actually held up, what didn't hold up, and whether one unresolved question controls the whole thing. If any Warning Flag (opposition dominates, close standoff, or more than half of the case rests on shaky ground) triggered in Stage 3, state it bluntly right here.
+
+2. WHAT DIDN'T HOLD UP — THE SHAKY LEAPS & WEAK LINKS
+Lead with the doubt audit. Walk clearly through every point whose underlying assumption was flagged as shaky—grouping by side (what's shaky on the side holding it up vs. what's shaky on the side pushing against it). For each, show the exact split between what's solid (the uncontested fact) and where the logic breaks or stalls (the fragile leap from fact to conclusion). Name the single weakest link found in the entire audit, and state plainly how much of each side rests on shaky ground. If one side had zero shaky links while the other side's objections all rested on fragile leaps (or vice versa), highlight that contrast clearly.
+
+3. THE FULL PICTURE: WHAT ACTUALLY BEARS ON IT
+Give a fair, transparent walkthrough of all the substantive considerations that weighed on the question—strongest first, covering both what holds it up and what pushes against it (and anything that cuts both ways). State each point cleanly in everyday words, note clearly if a cited fact or source came from unverified memory, and include the weaker or sideways points briefly—explaining *why* they barely move the needle (especially any point that is really answering a different question altogether). Mention briefly if anything came up and was set aside as making no difference either way (making clear that disagreeing is never why something is set aside), or note that nothing needed to be set aside.
+
+4. WHAT STAYS OPEN — THE UNRESOLVED HINGES & BLIND SPOTS
+Turn every unresolved question from Stage 2 into a crisp, everyday question—putting any single "hinge" question that controls the rest right at the top. Distinguish clearly between outright contradictions between two arguments, unclear definitions/standards, and missing facts. Then note in 2–3 plain sentences the blind spots of this look (what domains or perspectives weren't covered, and what couldn't be verified without outside research).
+
+5. THE BALANCE SHEET IN PLAIN ENGLISH (1 concise paragraph)
+Translate the background balance without jargon or formulas:
+- How closely and strongly the evidence actually engaged the question (making clear that fierce, direct objections count as strong engagement, not agreement).
+- How the weight split between holding it up vs. pushing against it (reminding the reader that a tally isn't a verdict—one decisive point can outweigh several weak ones).
+- Roughly how much of the picture was established versus left open, and how steady the underlying assumptions were overall.
+- End with one natural sentence acknowledging the inherent limit: no single look captures everything a subject stands against (and if an image, audio, or lived experience was analyzed, that putting it into words inevitably leaves part of the original behind).
+
+6. WHERE YOU CAN GO FROM HERE
+Hand the decision explicitly back to the reader without picking for them:
+- **Accept it for now:** One concrete sentence on what treating this as settled enough would look like, and which caveat to keep in mind.
+- **Dig deeper:** One concrete sentence naming the exact open hinge or missing evidence worth checking next—plus any parked "other angles" that deserve their own separate look.
+- **Put it down:** One concrete sentence on leaving it where it stands.
+
+```
+
+Prompt 5 (Optional): Outside Dig, Fact-Check & Stress-Test  
+Plaintext
+
+```
+
+Now step OUTSIDE the completed audit above. Keep everything you write here strictly separate from the audit record—do not alter the audit's numbers, rankings, or open questions.
+
+Do four things clearly and concisely:
+1. FACT-CHECK MEMORY CLAIMS: Take every claim or source tagged "(from memory, unretrieved)" in the audit. Use web search if available (or clearly state "from model knowledge, no live web search") to verify whether those citations, facts, or attributions are accurate, overstated, or wrong. Give real sources wherever possible.
+2. PROBE THE TOP HINGE & BLIND SPOTS: Investigate the #1 open question (especially any gating hinge) and the missing domains flagged in Stage 1's blind-spot check. Bring in 2–4 strong outside facts, studies, or counter-perspectives that never appeared in the audit, with sources.
+3. TEST ONE RIVAL ANGLE (BRIEF PREVIEW): Pick the most revealing parked "rival angle" from Stage 1 and sketch in 3–4 sentences how the picture flips if you test the subject from that angle instead.
+4. GIVEN EVERYTHING ON THE TABLE, WHERE ARE WE AT? Write one candid, grounded concluding paragraph synthesizing the audit + this outside dig: what now looks genuinely solid, what still breaks under pressure, and the single sharpest question left for the user.
+
+```
+
+Why This Structure Solves Your Specific Bottlenecks
+
+* Works on any tier of LLM: Because each prompt gives a single focused job with explicit boundaries, even smaller open-weight models won't drop steps or start writing "etc." mid-table—and if a model does have Python (like ChatGPT, Claude, or Gemini with code execution), Prompt 3 automatically locks in exact rational-grade math instead of hand-worked guesses.  
+* Preserves every Toolkit safeguard silently: Polarity checks, proponent steelmanning, separating conditional impact from assumption stability, the zero self-check, domain gates, and the three anti-misreading warning flags are all enforced behind the scenes without ever forcing a general user to learn a single piece of vocabulary.  
+* Delivers the "undeniable doubt audit" up front: Prompt 4 puts Section 2 (What Didn't Hold Up) right behind the one-paragraph Bottom Line—so a reader immediately sees the exact fact-vs.-leap breakdown before wading through the full inventory.
+
+If you'd like, we can stress-test this 4-prompt chain right now on a tricky real-world claim—or I can package the user guide and prompts into a clean downloadable .docx or .md file ready to share or test across your other models. Which would be more useful next?  
