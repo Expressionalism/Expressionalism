@@ -62,11 +62,6 @@ Outside the book, for carrying out looks:
 | [Expressionalism Runner Prompts.md](Expressionalism%20Runner%20Prompts.md) | The prompts for a full Toolkit run with an AI, using the calculation script |
 | [How to Read Toolkit Outputs.md](How%20to%20Read%20Toolkit%20Outputs.md) | A section-by-section guide to a full Toolkit output |
  
-In folders:
- 
-- [scripts/](scripts/): look.py, the calculation script for the Toolkit, and metrics_checks.py, the fixture checks reported in Metrics Checks. Keep the two files together.
-- [samples/](samples/): the input blocks of the Sample Runs.
-- [runs/](runs/): the test runs reported in the Test Report, with the prompts that produced them.
 Also here: [Expressionalism License and Copyright Notice.md](Expressionalism%20License%20and%20Copyright%20Notice.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
  
 For a formatted reading copy, see [expressionalism.com](https://expressionalism.com).
