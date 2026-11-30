@@ -8,14 +8,18 @@ This document serves as the official copyright and licensing notice for Expressi
 
 - Expressionalism (the bound book)
 - Expressionalism Volume One
-- Expressionalism Framework
-- Expressionalism Unified Formal Model and Computational Substrate
+- The Expressionalism Framework
+- The Formal Model
 - Expressionalism Toolkit
-- Expressionalism Critiques and Objections
-- Expressionalism Acknowledgements
-- Expressionalism Metrics Checks
-- Expressionalism Sample Toolkit Runs
-- Expressionalism Glossary
+- Objections
+- Open Problems
+- Acknowledgements
+- Metrics Checks
+- Test Report
+- Sample Runs
+- Glossary
+- The online companion: the calculation script and fixture checks, the runner prompts, the test-run prompts and replies, and the input blocks of the samples
+- Expressionalism Simple Prompt Set, How to Read Toolkit Outputs, and Extensions Outside the Core Method
 - Any other documents, materials, or derivatives explicitly related to Expressionalism by Witten.
 
 ## Licensing Terms
