@@ -1,236 +1,263 @@
-# Metrics Checks
+Metrics Checks · Volume Three
 
-This document records numerical checks of the equations in the Unified Formal Model §§6–8, the Computational Substrate §4, and the Toolkit (Hard Isolation, Yields). Sections 1–11 each say what is checked, why, what the check showed, and what that does and does not show. Section 12 moves each parameter of those rules by 10% and 20% and reports how far the outputs move; Section 13 does the same kind of check for Tsallis ϕ; Section 14 lists what was not tested. These are consistency checks: they show that the rules, as written, behave as written on the inputs tried. They do not show that the formulas are correct, that the parameter values are the best ones, or that any output means something. The inputs in Sections 3, 4, 6, 7, 10, 12 and 13 were constructed for these checks: those in Sections 3, 4, 6, 7 and 10 were chosen by hand and fixed, and those in Sections 12 and 13 are constructed and random sets. No input comes from a real run. Other inputs could be tried. Isolation Residual (ρ) is isolation density: the proportion of components with traction ≤ τ. It is not a mode, not the quantity 1 − [P(Self-pointing) + P(Other-pointing)], and not the Non-relational Remainder. Tension of Certainty is the Tensive yield, not a test of meaning.
+# **Metrics Checks**
 
-## 1. Isolation trigger
+## *Consistency, Boundary, and Sensitivity Checks for the Toolkit and the Formal Model*
 
-*Equation.* After hybrid evaluation and the dilemma gate, hard isolation is the post-processing filter: tractionᵢ ≤ τ → exclude from relational aggregation, distributions, and yields; directedness undefined (“pointing refused”). Default τ = 0.001; P8-adjustable in [0.0001, 0.01]. Traction is the identity specialization tractionᵢ ≡ Hᵢ, where the hybrid value is
+# **Overview and Scope**
 
-```math
-H(x) = \min\left( 1,\ \mu(x) \times P_{norm}(x\  \mid \ V) \right)
-```
+This chapter checks the calculation, classification, status, validation, and sensitivity rules of Expressionalism across *The Expressionalism Framework* (Volume Two, Part One), *The Formal Model* (Volume Two, Part One), and *Expressionalism Toolkit* (Volume Two, Part Two). *Expressionalism Toolkit* is the sole authority for every formula, default value, band, threshold, and operational rule; every formula restated here cites its Toolkit Worksheet step verbatim.
 
-*Why.* A false trigger or a miss would leak isolated components into SCS, yields, and the two-mode distribution, or isolate a live relator.
+**What these checks show — and do not show.** A passing check shows internal consistency: that the stated rules, applied as written to stated inputs, yield unambiguous, exact, and replayable results, and that the governing chapters agree where they overlap. Passing checks do not show that the formulas are uniquely correct, that the default weights or cut-points are optimal, that a runner’s declared values were well judged, that real inputs behave like constructed fixtures, that any output measures meaning, or that the Framework’s philosophical claims are true. Calculation remains one judgment among others inside a look; exact arithmetic makes that judgment inspectable and repeatable without making it objective.
 
-*Results.* At the default τ and at both P8 bounds, every tested traction value at or below τ was isolated and every value above it was not. The values include 0.000999 and 0.001001 and offsets of ±10⁻¹⁰ around each τ. No misses or false triggers appeared among them.
+**Three verification layers.** Every result reported in this chapter comes from one of three sources, kept distinct throughout:
 
-*What this shows.* On the values tried, the filter isolates at τ and nowhere else. The check applies the rule to traction values directly; it does not test how traction is computed from H(x). In a report, the isolation count and ρ are the figures to check, not the wording of the display label.
+* **The calculation script’s self-test (106 checks).** The calculation script that accompanies the Toolkit online (*look.py*, Python standard library only) includes a built-in self-test (*look.py \--selftest*) that executes 106 deterministic checks in exact rational arithmetic, with square roots evaluated to 50 significant decimal digits and a separate decimal recomputation at Worksheet W8. All 106 pass on Python 3.11, 3.12, and 3.13. Each section below names the self-test checks it relies on.
 
-## 2. Isolation Residual (density)
+* **The fixture checks (65 checks).** A second script, *metrics\_checks.py*, published beside *look.py*, recomputes every constructed fixture and every algebraic bound this chapter reports outside the self-test. Fixture looks are written as runner blocks and passed through *look.py* itself, so the values checked are the values the calculation script produces; algebraic bounds are checked by exact evaluation and, where a bound is claimed to be attained, by exhaustive search over two-decimal inputs. All 65 pass. Each section below names the fixture checks it relies on.
 
-*Equation.* ρ sits strictly outside the two-mode distribution and receives no probability mass.
+* **Cross-document consistency reading.** A non-computed reading confirms that *The Expressionalism Framework*, *The Formal Model*, and *Expressionalism Toolkit* state matching rules, domains, population cases, and status conventions wherever they overlap (Section 10).
 
-```math
-\rho = \frac{number\ of\ components\ with\ {traction}_{i}\  \leq \ \tau}{N}
-```
+## **Summary of Verification Coverage**
 
-*Why.* Reading ρ as 1 − [P(Self-pointing) + P(Other-pointing)] would give it probability mass inside the two-mode distribution.
+| Section | Scope | Self-test checks | Fixture checks |
+| :---- | :---- | :---- | :---- |
+| 1\. Mill Road Worked Example | Complete replay of W1–W8, displays, and final assembly | 33 | — |
+| 2\. Threshold, Setting Aside, and Means | W1–W3, reason classes, raised τ \= 0.01, set-aside isolation | 2 | 9 |
+| 3\. Engagement Score and Cut-Points | W4 exact ties, record versus display, half-away-from-zero rounding, weak-bearing ceiling | 5 | 12 |
+| 4\. Totals, Open Share, and Combined Score | W5, p \= 0, geometric mean, Step 3.1 non-monotonicity | 4 | 10 |
+| 5\. Claim Stability, Shaky Share, and Tally | W6–W7, Stab \= 0 versus unavailable, maximum reduction, direction-neutrality | 2 | 7 |
+| 6\. Exceptional Populations and Statuses | Cases 1–4, domain gates, status precedence, selective propagation | 17 | 4 |
+| 7\. Yield, Recap, and Input Validation | Coherence rules, what a yield does not confirm, the candidate cap, 14 validation errors, \--force, block parsing | 35 | — |
+| 8\. Extended Readings (X1–X3) | Topical clustering, two-mode reading, numerical adequacy figure | 8 | 9 |
+| 9\. Bounded Sensitivity and Invariance | Global ±10–20% bounds on weights, τ, β, u\_min, u\_max; duplication and splitting | — | 14 |
+| 10\. Cross-Document Consistency | Framework, Formal Model, and Toolkit overlap reading | — | — |
+| Total | All passing | 106 | 65 |
 
-*Results.* For N = 20 and isolated counts 0, 2, 4, …, 20, ρ equals (isolated count)/N to machine precision (difference below 10⁻¹²). On any survivor set the two-mode pair sums to 1, whatever ρ is. With 5 of 20 components isolated, ρ = 0.25 while 1 − [P(Self-pointing) + P(Other-pointing)] = 0.
+**Arithmetic and display conventions.** Declared runner values are entered to two decimals and read as exact rationals; τ is read exactly as entered within \[0.0001, 0.01\]. Every rational step is evaluated in exact fractional arithmetic, and the square root in Worksheet W5 is evaluated to 50 significant decimal digits. Classifications and flags are always decided on recorded exact values, never on rounded displays: tᵢ ≤ τ sets aside; Stab \< 0.50 flags Shaky (0.50 is not); Stab \< 0.20 triggers the bottom-band reading note; and an engagement score equal to 0.25, 0.50, or 0.75 enters the higher band. Computed figures, θ included, are displayed to three decimals, rounded half away from zero, in the yield line as everywhere, while sums of declared two-decimal values (E, O, the direction tally sums, and the per-direction shaky-share sums) are exact at two decimals (*Expressionalism Toolkit*, Calculation Worksheet and Comparisons at a Threshold).
 
-*What this shows.* ρ is isolation density and nothing else, and it stays separate from the two-mode probabilities.
+# **1\. Mill Road Worked Example Verification**
 
-## 3. Exclusion from relational metrics
+The Mill Road bridge look (*Expressionalism Toolkit*, Calculation Worksheet, A Worked Example) serves as the canonical end-to-end fixture across all eight core Worksheet steps (W1–W8). Its evaluated set holds N \= 5 candidates (S1–S5), τ \= 0.001, two open questions (U1 \= 0.50, U2 \= 0.35), and S5 declared 0.00 as leftover. The self-test executes 33 checks on this fixture: 29 covering W1–W8 arithmetic, band classification, the displayed line, the yield line with θ to three decimals, the Set Aside table, and the absence of a Recap note, a cap note, and any edition stamp in the output (self-test checks 1–29); and 4 verifying complete final assembly with every default output slot in template order (checks 30–33). The Extended fixture, which applies topical overlaps (0.70, 0.80, 0.50, 0.30), self-pointing shares (0.20, 0.10, 0.30, 0.40), and base adequacy figure u \= 0.40 to the same four kept secondaries, is counted in Section 8; its values are listed here for completeness.
 
-*Equation.* Survivors only, clamped to [0, 1]:
+| Step / Quantity | Exact Rational / Algebraic Value | Six-Digit Truncation | Display | Status |
+| :---- | :---- | :---- | :---- | :---- |
+| W1 Classification | S5 set aside (leftover); S1–S4 kept | N \= 5, m \= 4, k \= 1, p \= 2 | — | Pass |
+| W2 Set-aside share ρ | 1 / 5 | 0.2 | 0.200 | Pass |
+| W3 Mean directness ā | 13 / 20 | 0.65 | 0.650 | Pass |
+| W3 Mean traction t̄ | 47 / 100 | 0.47 | 0.470 | Pass |
+| W4 Engagement score ES | 271 / 500  (0.26 \+ 0.282) | 0.542 | 0.542 (moderate) | Pass |
+| W5 Established total E | 47 / 25 | 1.88 | 1.88 | Pass |
+| W5 Open total O | 17 / 20 | 0.85 | 0.85 | Pass |
+| W5 Open share θ | 85 / 273 | 0.311355… | 0.311 | Pass |
+| W5 Established share 1 − θ | 188 / 273 | 0.688644… | 0.689 | Pass |
+| W5 Product ES × (1 − θ) | 12737 / 34125 | 0.373245… | — | Pass |
+| W5 Combined score CS | √(12737 / 34125\) | 0.610938… | 0.611 | Pass |
+| W6 Reciprocal sum Σ 1/Stabᵢ | 97 / 14 | 6.928571… | — | Pass |
+| W6 Overall claim stability S̄ | 56 / 97 | 0.577319… | 0.577 | Pass |
+| W6 Lowest Stabᵢ & Shaky count | 2 / 5 (S4); 1 Shaky claim | 0.40 | 0.40 (S4); 1 | Pass |
+| W6 Shaky share | against 2 / 25; ratio 2 / 47 of E | 0.042553… | 0.08; 0.043 of E | Pass |
+| W7 Direction tally | for 2 (5/4); against 2 (63/100); both 0 | exact | for 1.25; against 0.63 | Pass |
+| W8 Independent check | 8 quantities recomputed from raw inputs | discrepancy \< 10⁻³⁰ | all 8 agree | Pass |
+| X1 Topical clustering c̄ | 23 / 40 | 0.575 | 0.575 | Pass |
+| X2 Two-mode reading | P(self) \= 191 / 940; P(other) \= 749 / 940 | 0.203191… / 0.796808… | 0.203 / 0.797 | Pass |
+| X3 Numerical adequacy u | 41 / 100  (0.40 \+ 0.05 × 0.2) | 0.41 | 0.410 | Pass |
 
-SCS = 0.40 × mean(Alignment to Primary) + 0.35 × mean(Inter-Secondary Coherence)
+Every displayed figure matches *Expressionalism Toolkit* exactly, including the one-line yield display: “Partly settled — established: for 1.25, against 0.63; open 0.85 (θ 0.311; m 4, p 2).” The self-test asserts that θ is printed to three decimals in that line and never to two (checks 23–24). At W8, recomputing all eight quantities from the raw declared strings by a separate 50-digit decimal routine reproduces every value to within 10⁻³⁰, confirming that recomputing from raw inputs avoids the rounding drift that occurs when recomputing CS from displayed θ (√(0.542 × 0.689) \= 0.611096… versus 0.610938…).
 
-\+ 0.25 × mean(Traction Provided)
+# **2\. Threshold Check, Setting Aside, and Kept-Set Means (W1–W3)**
 
-SCS is a major diagnostic of secondary synthesis strength among survivors, not a definition of meaning.
+**Rules (*Expressionalism Toolkit*, Worksheets W1–W3).** Each evaluated item’s recorded traction tᵢ is compared with τ ∈ \[0.0001, 0.01\] (default 0.001). Items with tᵢ ≤ τ are set aside (reason class *leftover* if tᵢ \= 0.00; *below threshold* if 0 \< tᵢ ≤ τ); items with tᵢ \> τ form the kept set of size m; items with unavailable traction are *unclassified* and remain counted in N. Set-aside share and kept-set means are:
 
-*Why.* If isolated components leaked in, their scores could move relational diagnostics.
+$\rho \ =\ \frac{k}{N}$
 
-*Results.* A controlled set of N = 10 has survivors that each score Alignment 0.75, Inter-Secondary Coherence 0.70, and Traction Provided 0.58. With no isolates, SCS = 0.690. Then three of the ten are isolated. Each has Traction Provided 0.0005, at or below τ, which is what isolates it, and extreme Alignment and Inter-Secondary Coherence scores (0.01 in one run, 0.99 in another), with each component’s three scores held fixed. SCS over the seven survivors is 0.690 in both runs.
+$\overline{a}\ =\ \frac{1}{m}\sum\limits_{i}^{}{a}_{i}$
 
-*What this shows.* The averaging step skips isolated components, so the result follows from the rule as written. The check does not test how the per-secondary values are built (Unified Formal Model §8, Per-Secondary Inputs, for Alignment and Traction; Substrate §4.1.1 for Inter-Secondary Coherence). It also does not test the weights. Substrate §§4.1–4.1.1 give a reason for the ranking (the primary is the anchor, so Alignment weighs most; meshing is the operative engine); the figures 0.40, 0.35 and 0.25 are licensed defaults, revisable under P8, and are not tested here. Residual-side diagnostics (ρ and post-isolation uncertainty) are reported alongside SCS.
+$\overline{t}\ =\ \frac{1}{m}\sum\limits_{i}^{}{t}_{i}$
 
-## 4. Uncertainty boost
+**Default anchors versus raised threshold.** Under default two-decimal anchors, a declared traction is either 0.00 or at least 0.01. Consequently, at every τ in \[0.0001, 0.01), only a declared 0.00 is set aside, as *leftover*. Raising τ to its upper bound 0.01 is the sole way a declared positive traction (0.01) enters the *below threshold* class. What is self-tested and what is a fixture are kept apart:
 
-*Equation.*
+* **Self-tested (checks 61–62).** On the Mill Road fixture with S4’s traction set to 0.01 and τ raised to 0.01, S4 is set aside as *below threshold*, and its reason states that the setting, not a judgment of no difference, set it aside.
 
-uncertainty_prob_global ←
+* **Fixture checks (*metrics\_checks.py*, Section 2, 9 checks).** With S4 at 0.01 and τ \= 0.001, S4 stays kept: ρ \= 0.200, ā \= 0.650, t̄ \= 0.453, ES \= 1063/2000 \= 0.532, CS \= 0.601, S̄ \= 0.577. Raising τ to 0.01 sets S4 aside with its declared direction preserved in the record, stepping ρ to 0.400, ā to 0.733, t̄ to 0.600, ES to 49/75 \= 0.653, CS to 0.666, and S̄ to 21/31 \= 0.677. Changing a set-aside item’s directness, Stab, and direction leaves ā, t̄, ES, E, O, θ, CS, S̄, the shaky share, and the direction tally identically unchanged.
 
-clamp(uncertainty_prob_global + 0.05 × ρ, 0.25, 0.9)
+**Set-aside share isolation.** ρ is the set-aside share, the share of evaluated items set aside (k / N), and nothing more. When N \= 0 the run halts and ρ is not reported; ρ is never substituted with 0, never enters E, O, θ, ES, CS, or S̄, and stays outside the Extended two-mode reading (X2).
 
-*Why.* Isolated components are excluded from relational aggregation, so this boost is how their density enters the reported uncertainty. (ρ also enters Tensive through the factor (1 − ρ).) The clamp keeps reported uncertainty from falling below 0.25 or rising above 0.9; SCS and Tensive are not bounded this way, and it does not bound relation strength. Substrate §4.4 gives why the bounds exist: every look stays provisional (the floor), and a run begins only once something has come forward (the ceiling). It gives 0.25 and 0.9 as working defaults, with no argument that they are the right values, revisable under P8.
+# **3\. Engagement Score, Cut-Points, and Rounding (W4)**
 
-*Results.* Where the clamp does not bind, the increment is exactly 0.05 × ρ and does not depend on N: 0.015 at ρ = 0.3 for N = 10, 50, and 100. At the ceiling, a base of 0.88 with full isolation (ρ = 1) gives 0.93 before the clamp and 0.90 after it; a base of 0.85 with full isolation gives exactly 0.90. At ρ = 0 the clamp can also lower a figure: a base of 0.95 is reported as 0.90. At the floor, a base of 0.24 is reported as 0.25 at ρ = 0, 0.1, and 0.2, and as 0.29 at full isolation (0.24 + 0.05).
+**Rule (*Expressionalism Toolkit*, Worksheet W4).** Over the m ≥ 1 kept secondaries:
 
-*What this shows.* The rule is applied as written. Below the floor the boost is invisible: for any base under 0.20, even full isolation cannot lift the result above 0.25, so ρ does not show in the reported uncertainty. For a base above 0.20 and below 0.25, ρ shows only once it is large enough to carry the sum past 0.25 (a base of 0.22 needs ρ above 0.6). At the ceiling the clamp can lower the reported figure, so the “boost” is not always an increase. The floor still reports at least 0.25 uncertainty, and the isolation count and ρ are still reported separately. The check does not test whether 0.05, 0.25, or 0.9 are the right values.
+$ES\ =\ clamp\left({1}\right)$
 
-## 5. Two-mode distribution
+Engagement bands (provisional working conventions, revisable under P8) are read from the exact recorded ES: 0.75 or above, *high engagement*; 0.50 to below 0.75, *moderate*; 0.25 to below 0.50, *low*; below 0.25, no band (value reported alone).
 
-*Equation.* After isolation, softmax (or any P8-licensed normalization) runs over {Self-pointing, Other-pointing} on survivors only.
+* **Exact cut-point ties (self-test checks 63–67).** Single-secondary looks with (a₁, t₁) equal to (0.75, 0.75), (0.50, 0.50), (0.25, 0.25), and (0.10, 0.30) produce exact ES values of 0.75, 0.50, 0.25, and 0.22, classifying as *high*, *moderate*, *low*, and *no band* respectively — verifying that equality at a cut-point enters the higher band and that exact decimal arithmetic avoids binary floating-point drift (0.1 \+ 0.2 \= 0.3 exactly).
 
-```math
-P(Self{-}pointing) + P(Other{-}pointing) = 1
-```
+* **Record-versus-display band separation (fixture checks).** Take m \= 5 kept secondaries with ā \= 0.752 and t̄ \= 0.748, a pair of means reachable with five two-decimal values: exact ES \= 0.40(0.752) \+ 0.60(0.748) \= 937/1250 \= 0.7496, which displays as 0.750 yet classifies as *moderate* because 0.7496 \< 0.75. Swapping the two means (ā \= 0.748, t̄ \= 0.752) yields exact ES \= 469/625 \= 0.7504, which also displays as 0.750 yet classifies as *high*. Both looks are run through *look.py*, which reports each band from the recorded value.
 
-The concrete feature map that produces the two logits is not part of the core model and is not tested.
+* **Half-away-from-zero display rounding (fixture checks).** With m \= 8 kept secondaries, seven directnesses at 0.50 and one at 0.51 (ā \= 401/800 \= 0.50125) and t̄ \= 0.50 give exact ES \= 1001/2000 \= 0.5005, which displays as 0.501 under half away from zero (whereas half-to-even rounding would display 0.500). Exact rational storage guarantees that the display rule is applied to the exact half rather than a binary approximation.
 
-*Why.* A third mode, or a required three-way sum to 1, would give ρ probability mass.
+* **Weak-bearing ceiling and single-item behavior (fixture checks).** Because traction carries weight 0.60, any look whose kept secondaries all bear weakly (tᵢ ≤ 0.30) satisfies ES ≤ 0.40(1.00) \+ 0.60(0.30) \= 0.580; an exhaustive search over two-decimal means confirms that 0.580 is the maximum, so uniformly weak bearing can never reach *high engagement*, even at perfect directness. A weak lone kept secondary at (a₁ \= 0.30, t₁ \= 0.20) yields ES \= 0.240 (*no band*), and an on-topic weak-bearing look at (ā \= 0.98, t̄ \= 0.20) yields ES \= 0.512 (*moderate*), which is why ā and t̄ are always reported beside ES so a reader sees at once whether bearing itself is strong.
 
-*Results.* Survivor pairs sum to 1 within 10⁻¹⁵ at ρ = 0, 0.25, and 0.95. The standard softmax (subtracting the largest logit first) stays defined at extreme logits (±50, and opposite ±40): no NaN, no overflow.
+# **4\. Totals, Open Share, and Combined Score (W5)**
 
-*What this shows.* The two-mode distribution sums to 1 on survivors, with ρ outside it. The Toolkit treats the Emptiness-First toggle as an interpretive overlay that leaves ρ unchanged. The probabilities remain heuristic and interpretive (Unified Formal Model §6.3).
+**Rules (*Expressionalism Toolkit*, Worksheet W5).** Over the m kept secondaries and p open questions (excluding set-aside items and the edge):
 
-## 6. Tensive yield and Tension of Certainty
+$E\ =\ \sum\limits_{i}^{}{t}_{i}$
 
-*Equation.*
+$O\ =\ \sum\limits_{j}^{}{o}_{j}$
 
-```math
-Tensive = \sqrt{SCS \times (1 - \rho)}
-```
+$\theta \ =\ \frac{O}{E\ +\ O}$
 
-Tension of Certainty ≡ Tensive. It is one operationalization of the Framework’s tensive ratio, provisional under P8. It is a yield, not a meaning score. The factor (1 − ρ) is the complement of isolation density inside this formula. It is not the whole residual pole, since uncertainties, generative pauses, and Retained Openness stay outside ρ (Toolkit, Yields), and it is not the Remainder.
+$CS\ =\ \sqrt{ES\ ×\ \left({1\ -\ \theta }\right)}$
 
-*Why.* The formula in Unified Formal Model §8 and the Toolkit Yields is the geometric mean of SCS and (1 − ρ). It is defined when at least one survivor exists and undefined when every component is isolated.
+For every look with m ≥ 1, every kept traction satisfies tᵢ \> τ \> 0, so E \> 0 holds strictly and E \+ O \> 0 never divides by zero, placing θ ∈ \[0, 1\) and CS ∈ \[0, 1\]. Because every open weight satisfies oⱼ \> 0, O \= 0 holds if and only if p \= 0\. E totals the bearing the kept secondaries would have if they hold; it is not a measure of whether they hold, which is claim stability (Section 5).
 
-*Results.* SCS is set at 0.7325 and ρ is varied. For example, N = 100 components whose survivors each score Alignment 0.80, Inter-Secondary Coherence 0.75, and Traction 0.60 give SCS = 0.7325 with two or more survivors. The computed Tensive matches the formula at every ρ tried and falls as ρ rises: ρ = 0.00 → 0.856; 0.25 → 0.741; 0.50 → 0.605; 0.75 → 0.428; 0.95 → 0.191. At ρ = 0, Tensive = √SCS. At ρ = 1 no survivors remain, SCS has nothing to average, and Tensive is undefined.
+* **No open questions (self-test checks 39–41 and 43).** Removing U1 and U2 from Mill Road with the explicit line “open\_questions: none” gives O \= 0, θ \= 0 (shown 0.000 in the yield line), 1 − θ \= 1, and CS \= √0.542 \= 0.736206… (displayed 0.736); omitting the explicit line is refused. Because CS is a geometric mean, it exceeds ES whenever 1 − θ \> ES — confirming *Expressionalism Toolkit*’s reading rule that CS balances engagement and established share rather than discounting ES.
 
-*What this shows.* This is an arithmetic check that the yield behaves as the formula says. It does not show how SCS itself moves as components are isolated; Section 10 takes that up. Matching a formula is not evidence about meaning, and these tests make no such claim.
+* **Non-monotonicity when setting aside a weak bearing item (fixture checks, 10).** *Expressionalism Toolkit* (Step 3.1) states that setting aside a weak bearing item *often* inflates ES and *can* inflate S̄ or CS, rather than claiming unconditional increase. In each fixture below the toggled item S3 bears weakly, so the rules forbid setting it aside; the right-hand column shows what a wrongly declared 0.00 would do. Three exact three-candidate fixtures confirm all three directions:
 
-## 7. Secondary Claim Temper and Claim-Tempered yield
+| Fixture (S1, S2 kept; S3 toggled) | Kept (m \= 3): ES / CS / S̄ | S3 Set Aside (m \= 2): ES / CS / S̄ | Behavior Verified |
+| :---- | :---- | :---- | :---- |
+| Case A: S1–S2 (a 0.60, t 0.50, Stab 0.80); S3 (0.50, 0.30, 0.80); O \= 2.00 | 0.487 / 0.438 / 0.800 | 0.540 / 0.424 / 0.800 | ES rises; CS drops (the drop in 1 − θ outweighs the rise in ES) |
+| Case B: S1–S2 (0.60, 0.50, 0.80); S3 (0.10, 0.05, 0.30); O \= 0.50 | 0.383 / 0.510 / 0.514 | 0.540 / 0.600 / 0.800 | ES, CS, and S̄ all rise |
+| Case C: S1–S2 (0.50, 0.40, 0.60); S3 (1.00, 0.20, 0.95); O \= 0.50 | 0.467 / 0.558 / 0.684 | 0.440 / 0.520 / 0.600 | ES, CS, and S̄ all drop (high directness and high Stab lost) |
 
-*Equations.* From the Toolkit: SCT is the harmonic mean of per-secondary claim-stability on survivors, clamped to [0.3, 0.7]. From Unified Formal Model §8 and the Toolkit:
+# **5\. Claim Stability, Shaky Share, and Direction Tally (W6–W7)**
 
-```math
-Claim{-}Tempered = Tensive \times (1 - 0.1 \times SCT)
-```
+**Rules (*Expressionalism Toolkit*, Worksheets W6–W7).** Each kept secondary’s required claims reduce to one value Stabᵢ by taking their minimum (or a declared alternative rule when claims are alternatives). Overall claim stability is the unclamped harmonic mean over the kept set, paired with the lowest Stabᵢ, the count of Shaky claims (Stab \< 0.50), and the shaky share of E (reported per direction, in total, and as a ratio of E):
 
-*Why.* SCT should leave out isolated stabilities, and Claim-Tempered should follow Tensive and SCT as written.
+$\overline{S}\ =\ \frac{m}{\sum\limits_{i}^{}\frac{1}{{Stab}_{i}}}$
 
-*Results.* Survivors with claim-stabilities {0.4, 0.5, 0.6, 0.7, 0.8} give SCT = 0.565276, inside the clamp. Adding five isolated stabilities of 0.99 would raise the unclamped value to 0.720, which the clamp would report as 0.700. Either figure differs from 0.565. Claim-Tempered equals Tensive × (1 − 0.1 × SCT) and lies below Tensive whenever SCT > 0. With Tensive = 0.741 and SCT = 0.565, Claim-Tempered = 0.699.
+$shaky\ share\ =\ \frac{\sum\limits_{i\ :\ {Stab}_{i}\ <\ 0.50}^{}{t}_{i}}{E}$
 
-*What this shows.* SCT is computed on survivors only. With SCT clamped, the factor (1 − 0.1 × SCT) stays between 0.93 and 0.97, so the tempering is small; without the clamp it could range from 0.90 to 1.00. The Unified Formal Model gives the Claim-Tempered formula and states the SCT clamp [0.3, 0.7] as a working default revisable under P8; the clamp is a Toolkit setting and is tested here only on the values above and by the Section 12 moves of its bounds.
+* **Zero limit versus unavailable precedence (self-test checks 59–60).** Setting one required claim’s Stab to 0.00 drives S̄ to 0 by continuity (no division-by-zero error). When another claim’s Stab is *unavailable* in the same look, *unavailable* takes strict precedence over 0, so S̄, lowest Stabᵢ, and shaky share all report *unavailable* (while the Shaky count still counts declared claims below 0.50 and notes the count of claims without a Stab). Missing claim stabilities never affect ES, E, O, θ, CS, or the direction tally (Section 6, fixture checks).
 
-## 8. All-isolated terminal
+* **Weak-link sensitivity versus shaky share (fixture checks).** Take three strong pillars at (t \= 0.80, Stab \= 0.90) plus one weak remark at (t \= 0.02, Stab \= 0.10): overall claim stability drops sharply to S̄ \= 4 / (10/3 \+ 10\) \= 3/10 \= 0.300, while the shaky share is only 0.02 / 2.42 \= 1/121 \= 0.008 of E. Replacing the weak remark with a collapsing fourth pillar at (t \= 0.80, Stab \= 0.10) produces the identical S̄ \= 0.300, while the shaky share grows to 0.80 / 3.20 \= 0.250 of E, 30.25 times as large. This confirms the Toolkit’s reading rule: read lowest Stabᵢ, the Shaky count, and the shaky share ahead of S̄ whenever any claim sits below 0.20 or any kept secondary bears weakly.
 
-*Equation.* If every tractionᵢ ≤ τ: ρ = 1, SCS is N/A, yields undefined, yield type Raw/Regressed. P8 still permits τ adjustment in [0.0001, 0.01].
+* **Alternative reduction rule (*maximum*) and Shaky count (fixture checks).** For a kept secondary whose two alternative claims carry Stab 0.80 and 0.30 under declared *maximum* reduction, Stabᵢ \= 0.80 (≥ 0.50), so its traction does not enter the shaky share, while the 0.30 claim is still flagged Shaky and counted in the Shaky count (1). Both quantities answer their stated definitions cleanly.
 
-*Why.* Total traction failure is a defined terminal state (Formal Staging Axiom and §10), including N = 1.
+* **Direction-neutrality and opposition-dominated engagement (W7, fixture checks).** Swapping every *for* and *against* label in Mill Road leaves ρ, ā, t̄, ES, E, O, θ, CS, S̄, and total shaky share identically unchanged while swapping the directional tallies (for 2, 0.63; against 2, 1.25) and moving the shaky share from *against* to *for*. On a three-secondary look with all inputs at 0.90 (Stab 0.80, p \= 0\) — two *against* and one *for* — ES \= 0.900 (*high engagement*) and CS \= √0.90 \= 0.949 sit beside a tally dominated by opposition (for 1, 0.90; against 2, 1.80), verifying that high engagement never implies support.
 
-*Results.* At N = 1, 2, 3, 10, 50, and 100 with all traction = 0.0005: ρ = 1, SCS undefined, Tensive undefined. No division by zero. The uncertainty boost still uses ρ only (a base of 0.50 gives 0.55).
+# **6\. Exceptional Populations and Status Propagation**
 
-*What this shows.* The terminal case is handled as written for these N. The wording shown to the reader in this case is presentation and is not checked here.
+*The Formal Model* (§B.3) and *Expressionalism Toolkit* (Exceptional Populations; Status of Values) define four population cases, mutually exclusive and jointly exhaustive, and four value statuses (*available*, *unavailable*, *undefined*, *not applicable*). Domain gates come first: a quantity whose domain excludes the case is *undefined* whatever its other inputs (θ and CS at m \= 0; X1 at m \= 1). Where the domain admits the case, statuses propagate along actual dependencies with strict precedence *unavailable* ≻ *undefined* ≻ *not applicable*. A quantity undefined because nothing is kept reads “undefined (nothing kept)”, and the engagement score in that case reads “undefined (all items set aside)”. Seventeen self-test checks and four fixture checks confirm that every case and dependency behaves as specified; the self-test counts in the table below sum to 17\.
 
-## 9. Directedness differential
+| Population / Input Fault | Expected Formal State | Verification |
+| :---- | :---- | :---- |
+| Case 1a: No primary supplied | Only the halt note “No primary expression supplied”; no quantity is reported | Self-test (1 check: 96\) |
+| Case 1b: Primary given, N \= 0 | Halt at silence naming the primary; ρ, scores, totals, and yield are not reported | Self-test (1 check: 97\) |
+| Case 2: Evaluated, not all set aside (N ≥ 1, k \< N, none unclassified) | An ordinary run; ρ may be 0, and then “Nothing set aside (ρ \= 0); no leftover is required” | Fixture check |
+| Case 3: All set aside (k \= N ≥ 1, m \= 0\) | ρ \= 1; yield forced to No settled reading; ES “undefined (all items set aside)”; θ, CS, S̄, ā, t̄, shaky share, X1, X2 “undefined (nothing kept)”; no “N/A” anywhere; E \= 0 and tally \= 0; O reported; X3 applies if declared | Self-test (8 checks: 44–51); X3 in Section 8 |
+| Case 3 with an unavailable open weight | O is unavailable; the domain gate makes θ and CS “undefined (nothing kept)”, not unavailable | Self-test (1 check: 52\) |
+| Case 4: One traction unavailable | Item unclassified (remains in N); ρ, kept-set quantities, E, θ, CS, S̄, shaky share, tally, X1–X3 unavailable; O keeps its value; yield not forced | Self-test (5 checks: 53–57) |
+| One open weight unavailable (m ≥ 1\) | O, θ, and CS unavailable; ES, E, S̄, shaky share, tally, and ρ retain values | Self-test (1 check: 58\) |
+| One kept secondary’s directness unavailable | ā, ES, band, and CS unavailable; t̄, E, O, θ, S̄, shaky share, tally, and ρ retain values | Fixture checks (2) |
+| One kept secondary’s claim Stab unavailable | S̄, lowest Stabᵢ, and shaky share unavailable; ES, E, O, θ, CS, tally, and ρ retain values | Self-test check 60, counted in Section 5; retained values by fixture check |
 
-*Equation.* On survivors:
+**Note on Case 3 with a missing open weight.** θ is defined only for looks with at least one kept secondary (m ≥ 1). In Case 3 the domain gate is checked before any input, so θ and CS read “undefined (nothing kept)” even when an open weight is unavailable, and O is reported as *unavailable* in its own right. This is not an exception to the precedence rule *unavailable* ≻ *undefined* ≻ *not applicable*, which governs only quantities whose domain admits the case; it is the domain-gate rule stated in *The Formal Model* (§B.3) and *Expressionalism Toolkit* (Status of Values), and the self-test asserts it (check 52).
 
-```math
-\delta_{i} = \mathrm{clamp}\left( \frac{D_{i \rightarrow p}}{D_{i \rightarrow p} + D_{p \rightarrow i} + \varepsilon},\ 0,\ 1 \right),\ \ \varepsilon\  \geq \ 10^{- 12}
-```
+# **7\. Yield, Recap, and Input Validation**
 
-When tractionᵢ ≤ τ, directedness is undefined (“pointing refused”). The default weight of mean δ in SCS Alignment is 0; any positive weight is a declared P8 choice (Toolkit).
+Yield is a declared judgment chosen solely from established weight E against open weight O (with m and p in view), never from the direction tally, engagement band, or claim stability (*Expressionalism Toolkit*, Yield). Thirty-five self-test checks verify the coherence rules, what a yield does not confirm, the candidate cap, input validation, and block-parsing discipline:
 
-*Why.* δ is a reading instrument. It should not run on isolated components and should not feed ρ.
+* **Yield coherence rules (self-test checks 34–38 and 42).** Declaring *Mostly settled* when O \> E (θ \> 0.50; tested at O \= 2.00, E \= 1.88, θ \= 200/388 \= 0.515) is refused as incoherent. When O \= 0 and m ≥ 1, any yield other than *Mostly settled* triggers a coherence warning requiring an explicit rationale. Declaring *Mostly open* when θ \< 0.25 triggers a rationale check (tested at θ \= 0.30/2.18 \= 0.138), and declaring *No settled reading* when every value is available triggers a rationale check; both warnings are self-tested. Declaring *Mostly open* at θ \= 0.311 is permitted without a warning (no fixed θ cutoff). The Case 3 rule — any yield other than *No settled reading* is refused when every evaluated item is set aside — is counted in Section 6 (checks 50–51).
 
-*Results.* Isolated input returns undefined. A survivor with D(i→p) = 0.4 and D(p→i) = 0.2 returns δ = 0.4 / (0.4 + 0.2 + ε) = 0.667.
+* **What a yield does not confirm (self-test checks 68–75).** *Expressionalism Toolkit* (Yield) requires the Recap take to say so plainly when for and against are close — both sums above 0 and the smaller at least three-quarters of the larger, the *both* sum counting toward neither — or when the shaky share is 0.50 of E or more. The script raises the note at for 1.25 against 1.25 and at for 0.60 against 0.63, and not at for 1.25 against 0.55 or for 1.12 against 0.63; it raises the shaky note at 0.707 of E and not at 0.468 of E; and the final assembly reminds the runner to say so in the Recap. Mill Road raises neither note (check 27).
 
-*What this shows.* δ is computed on survivors only and sits outside the core yields.
+* **The candidate cap (self-test checks 76–77).** More than twenty candidates is refused with a message naming the field *left\_off*; a *left\_off* note is printed in the Run Record, and flagged when fewer than twenty candidates are listed.
 
-## 10. Partial isolation and heterogeneous quality
+* **Input validation (self-test checks 78–91).** The script refuses computation (exit status 2\) with plain-language repair messages on every malformed input tested: non-two-decimal traction (0.8); traction outside its named band (0.80 labelled *some*); a 0.00 carrying a direction; a 0.00 lacking a zero reason; a 0.00 open weight; abridging language (“etc.”); a disallowed direction label (“mixed” instead of “both”); an open question referencing a set-aside item (S5); a merge naming an unknown ID (S9); an undecided traction band lacking a matching open question; an undecided direction lacking a matching open question; an out-of-range doubt category (9); an invalid open-question type (“hole”); and a missing required block (Block 2B).
 
-*Property.* Homogeneous survivors: SCS does not change as ρ rises while at least two survivors remain; with one survivor, Inter-Secondary Coherence is 1 by definition (Substrate §4.1.1), and SCS changes. Heterogeneous survivors: isolating low-quality components can raise SCS. That rise is the mean of a better remaining set, not an increase in meaning.
+* **Override and parsing resilience (self-test checks 92–95 and 106).** Running with *\--force* computes from the recorded values while printing every unresolved input problem in the Run Record. Prompt templates holding unfilled angle-bracket placeholders are skipped cleanly; a repair block with a matching ID overrides the initial record (S4 changed from 0.08 to 0.10 shifts E from 1.88 to 1.90); and Markdown code fences and bold field keys parse without error. A declared value written with a decimal comma, such as 0,80, is read as 0.80 throughout, so the values, the W8 check, and the input fingerprint match the same run written with points (check 106).
 
-*Why.* A reader might expect SCS to fall whenever more components are isolated. It need not, which is why SCS is read together with ρ, not alone.
+# **8\. Extended Readings (X1–X3)**
 
-*Results.* Homogeneous: ten components whose survivors each score Alignment 0.80, Inter-Secondary Coherence 0.75, and Traction 0.60, with each component’s three scores held fixed. SCS = 0.7325 at every ρ while at least two survivors remain. With one survivor, Inter-Secondary Coherence is 1 by definition and SCS = 0.82 for these inputs. Heterogeneous: ten components, again with each component’s three scores held fixed. Eight score Alignment 0.75, Inter-Secondary Coherence 0.70, and Traction 0.585; two score 0.10, 0.10, and 0.0005. The two runs differ only in τ. At τ = 0.0001, the lower P8 bound, all ten are survivors (ρ = 0) and SCS = 0.568. At the default τ = 0.001 the two weak components are isolated (ρ = 0.2) and SCS over the eight survivors = 0.691. Tensive moves from 0.754 to 0.744: it can still fall because (1 − ρ) falls.
+When the Extended option is off, every Extended reading carries status *not applicable (Extended off)* and enters no core calculation. When Extended is on, three computed quantities apply (*Expressionalism Toolkit*, Extended Readings, Worksheets X1–X3). Eight self-test checks (98–105) and nine fixture checks cover them:
 
-*What this shows.* SCS and the yields need not be non-increasing as ρ rises. Isolation changes which components are averaged. Changing τ is a way to compare the same components with and without isolation; at any one τ, a component at or below it is always isolated.
+$\overline{c}\ =\ \frac{1}{m}\sum\limits_{i}^{}{c}_{i}$
 
-## 11. Reporting numbers
+$P(self-pointing)\ =\ \frac{\sum\limits_{i}^{}{t}_{i}{\sigma }_{i}}{\sum\limits_{i}^{}{t}_{i}}$
 
-*Why.* The isolation count, ρ, and post-isolation uncertainty_prob_global are the numbers a report shows; a reader relies on them more than on the display label.
+$u\ ←\ clamp\left({0.90}\right)$
 
-*Results.* A script computed the isolation count, ρ, and post-isolation uncertainty for N = 1 to 40 and for N = 50, 100, 250, and 1000, at every isolated count from 0 to N, with random base uncertainties. Each value rounded to three decimals differs from the unrounded value by at most 0.0005. The Toolkit templates show three decimals. At full isolation the count equals N and ρ = 1. Every figure printed in Sections 1–10, 12 and 13 was also recomputed from the rules and matches the recomputed value rounded to the printed precision (difference at most half a unit in the last printed digit).
+* **Topical clustering (X1).** On the Mill Road Extended fixture (self-test), overlaps (0.70, 0.80, 0.50, 0.30) yield exact c̄ \= 23/40 \= 0.575. At m \= 1 no peer exists to compare with, so X1 is *undefined* by its domain gate, even when its input is unavailable (self-test check 105); at m \= 0 it reads “undefined (nothing kept)” (fixture check). X1 is unchanged when every kept secondary is duplicated (fixture check). Missing or undefined topical overlap affects only X1, never ES or CS.
 
-*What this shows.* On these cases the displayed numbers are the internal numbers rounded to three decimals. The Toolkit’s own report was not run. Only the arithmetic of the numbers it shows is checked, not the display label.
+* **Two-mode reading (X2).** On the Mill Road Extended fixture (self-test), self-pointing shares σᵢ \= (0.20, 0.10, 0.30, 0.40) weighted by tractions (0.80, 0.55, 0.45, 0.08) yield exact P(self-pointing) \= 191/940 \= 0.203191… (0.203) and P(other-pointing) \= 749/940 \= 0.796808… (0.797), summing to 1 with ρ \= 0.200 outside the pair; the script writes the share as σᵢ, matching the Toolkit and the Formal Model. Because the rule is a linear traction-weighted mean on \[0, 1\], boundary shares are admissible: every σᵢ \= 0.00 gives exact P(self-pointing) \= 0.000, and every σᵢ \= 1.00 gives exact 1.000; the reading is unchanged under uniform duplication of kept secondaries (fixture checks).
 
-## 12. Parameter sweep
+* **Numerical adequacy figure (X3).** The base figure u has one fixed reading: a shortfall figure, how far the listing falls short of adequacy for its stated purpose, so a higher value means the list falls further short. On the Mill Road Extended fixture (self-test), base u \= 0.40 with ρ \= 1/5 yields exact u \= 0.410. Four boundary behaviors are verified: (1) *floor raising* — a base below 0.25 is raised by the clamp, so the reported figure exceeds the declared base (base 0.10 gives 0.250, and the run says so; self-test check 103); (2) *floor masking* — for any base up to 0.20, even ρ \= 1 cannot lift u above the 0.25 floor (base 0.15 with ρ \= 1 gives 0.20, clamped to 0.250; fixture checks over every two-decimal base from 0.00 to 0.20), which is why ρ and k are always reported separately; (3) *ceiling lowering* — a base above 0.90 is lowered by clamping (base 0.95 with ρ \= 0 gives 0.900; fixture check); and (4) *Case 3 validity* — when all items are set aside (ρ \= 1\) and base u \= 0.40 is declared, X3 still computes cleanly to 0.450 because it depends on ρ alone (fixture check). When Extended is on and no base figure is declared, X3 takes status *not applicable* (fixture check).
 
-*Property.* Each parameter of the checked rules was moved one at a time by −20%, −10%, +10%, and +20%, and the change in each output was measured. The parameters are the three SCS weights (0.40, 0.35, 0.25), τ (0.001), the boost coefficient (0.05), the clamp floor (0.25) and ceiling (0.9), the Claim-Tempered coefficient (0.1), and the two SCT clamp bounds (0.3, 0.7). When one weight moves, the other two are scaled by a common factor so that the three still sum to 1; for example, Alignment at +20% is 0.48, with 0.35 and 0.25 becoming 0.303 and 0.217.
+* **Missing Extended block (self-test check 104).** Enabling Extended without supplying Block X is refused with a plain repair message.
 
-*Why.* Substrate §3, criterion (v), states as a design requirement that a bounded change of 10–20% in a parameter should produce no violation of (i)–(iv) and no runaway divergence. A reader may also ask how much the decimals matter: whether a small change in a weight changes the score a little or a lot.
+# **9\. Bounded Sensitivity and Structural Properties**
 
-*Inputs.* There were 220 input sets, chosen for these checks and not taken from real runs. Twenty were constructed from the inputs of Sections 3, 4, 6, 7 and 10, with one variant of Section 10 in which the two weak components have Traction 0.0011. Two hundred were random: 3 to 50 components each, 0 to N − 1 of them isolated (median N = 23.5, median ρ = 0.44), with uniformly random Alignment, Inter-Secondary Coherence, claim-stability, and base uncertainty. In the random sets isolated components have Traction at or below 0.0005 and the others 0.02 or above; 17 of the 200 sit on the SCT clamp, 39 on the uncertainty floor, and 19 on the uncertainty ceiling. As in Section 10, each component’s three scores are held fixed when others are isolated; Inter-Secondary Coherence is not recomputed from the soft distributions. At the unmoved values the sweep’s functions gave the same results as the rules of Sections 1–11 on 2,000 random sets.
+*The Formal Model* (§B.5) places a bounded-sensitivity design requirement on every continuous parameter of the operational model: a ±10% to ±20% perturbation should violate no structural invariant (range confinement to \[0, 1\], kept-set exclusivity, two-mode normalization, direction-neutrality) and produce no runaway divergence, apart from expected discrete steps where a moved threshold τ crosses a candidate’s traction or m falls to one or zero.
 
-*Results: weights, boost, clamps.* The table gives the change in each output when one parameter is moved by 20%, over the 200 random sets, in the worse of the two directions. Changes are absolute, on the 0–1 scale.
+Because the active formulas are linear or clamped compositions on \[0, 1\], worst-case sensitivity does not rely on random sampling: every continuous parameter admits an **exact global upper bound** valid across every admissible look. For the engagement score, moving weights from (0.40, 0.60) to (w′ₐ, w′ₜ) with w′ₐ \+ w′ₜ \= 1 gives ΔES \= (w′ₐ − 0.40)(ā − t̄), whose global maximum over ā, t̄ ∈ \[0, 1\] is exactly \|w′ₐ − 0.40\|. For CS \= √(ES × (1 − θ)), the worst-case shift occurs at θ \= 0 and a corner (ā, t̄) ∈ {(1, 0), (0, 1)}, yielding max \|ΔCS\| \= max(\|√w′ₐ − √0.40\|, \|√w′ₜ − √0.60\|). An exhaustive search over a grid of means confirms that both closed forms are attained.
 
-| Moved by 20% | Output | Largest | Median |
-| --- | --- | --- | --- |
-| Weight 0.40 (Alignment) | SCS | 0.066 | 0.006 |
-|  | Tensive | 0.027 | 0.003 |
-| Weight 0.35 (Inter-Secondary Coherence) | SCS | 0.063 | 0.007 |
-|  | Tensive | 0.023 | 0.003 |
-| Weight 0.25 (Traction) | SCS | 0.039 | 0.004 |
-|  | Tensive | 0.011 | 0.002 |
-| Boost coefficient 0.05 | Reported uncertainty | 0.010 | 0.003 |
-| Clamp floor 0.25 | Reported uncertainty | 0.050 | 0 |
-| Clamp ceiling 0.9 | Reported uncertainty | 0.180 | 0 |
-| Claim-Tempered coefficient 0.1 | Claim-Tempered | 0.009 | 0.005 |
-| SCT clamp low 0.3 | Claim-Tempered | 0.004 | 0 |
-| SCT clamp high 0.7 | Claim-Tempered | 0.008 | 0 |
-| τ 0.001 (no Traction near τ in these sets) | SCS, Tensive, reported uncertainty, Claim-Tempered | 0 | 0 |
+Two renormalization conventions are checked for single-weight perturbations: **divide-by-sum** (perturbing one weight and dividing both by their new sum) and **complementary** (holding the perturbed weight fixed and setting the other to 1 minus it). Both are reported below alongside the Mill Road shift, which is the ±20% bound multiplied by Mill Road’s ā − t̄ \= 0.18. Every figure in the table is a fixture check (*metrics\_checks.py*, Section 9, 14 checks).
 
-At 10% each change was about half as large; the largest SCS change for the three weights was 0.033, 0.032, and 0.020. If instead the one weight is scaled and all three are divided by their sum, the named weight moves by less than 20% and the largest SCS changes are 0.043, 0.044, and 0.031. On the 20 constructed sets, the same 20% moves of the weights changed SCS by at most 0.019, Tensive by at most 0.005, and Claim-Tempered by at most 0.005; the boost coefficient changed reported uncertainty by at most 0.0095, and the Claim-Tempered coefficient changed Claim-Tempered by at most 0.010.
+| Parameter Moved | Scheme / Domain | Max \|ΔES\| (±10% / ±20%) | Max \|ΔCS\| (±10% / ±20%) | Max \|Δu\| (±10% / ±20%) | Structural Check |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| wₐ \= 0.40 (Directness) | Divide-by-sum | 0.025 / 0.052 | 0.020 / 0.043 | 0 / 0 | w′ₜ \> w′ₐ \> 0 preserved; Mill Road \|ΔES\| ≤ 0.009 |
+| wₜ \= 0.60 (Traction) | Divide-by-sum | 0.026 / 0.055 | 0.020 / 0.042 | 0 / 0 | w′ₜ \> w′ₐ \> 0 preserved; Mill Road \|ΔES\| ≤ 0.010 |
+| wₐ \= 0.40 (Directness) | Complementary | 0.040 / 0.080 | 0.032 / 0.067 | 0 / 0 | w′ₜ \> w′ₐ \> 0 preserved (0.52 \> 0.48); Mill Road \|ΔES\| ≤ 0.014 |
+| wₜ \= 0.60 (Traction) | Complementary | 0.060 / 0.120 | 0.049 / 0.103 | 0 / 0 | At −20%, w′ₜ \= 0.48 \< 0.52 \= w′ₐ (ranking inverts); Mill Road \|ΔES\| ≤ 0.022 |
+| τ \= 0.001 (Threshold) | Two-decimal anchors | 0 / 0 | 0 / 0 | 0 / 0 | No two-decimal traction changes class for τ within ±20% of 0.001; a discrete step only at τ \= 0.01 if some tᵢ \= 0.01 |
+| β \= 0.05 (X3 step) | β \> 0 | 0 / 0 | 0 / 0 | 0.005 / 0.010 | Range \[0, 1\] preserved everywhere |
+| u\_min \= 0.25 (X3 floor) | 0 ≤ u\_min \< u\_max ≤ 1 | 0 / 0 | 0 / 0 | 0.025 / 0.050 | Domain \[0.20, 0.30\] \< 0.90 preserved |
+| u\_max \= 0.90 (X3 ceiling) | 0 ≤ u\_min \< u\_max ≤ 1 | 0 / 0 | 0 / 0 | 0.090 / 0.180 down; ≤ 0.100 up | Upward move capped at u\_max \= 1.00 (+11.1%) by the \[0, 1\] domain |
 
-The boost coefficient, the Claim-Tempered coefficient, and the SCT bounds sit after SCS and Tensive and never changed either. A clamp bound changed reported uncertainty by no more than the amount the bound itself moved (0.05 for a floor of 0.30, 0.18 for a ceiling of 0.72), and the median change was 0. The ordering of the 200 random sets before and after a 20% move was compared with Kendall’s rank correlation (1 means the same order). It was 0.888 to 0.939 for SCS across the three weights, 0.978 to 0.987 for Tensive, 0.994 for the boost coefficient, 0.988 for the floor, 0.957 for the ceiling, and at least 0.996 for the Claim-Tempered coefficient and the SCT bounds.
+**Key sensitivity findings.** Under divide-by-sum renormalization, all ±10% and ±20% weight perturbations preserve the structural ranking w′ₜ \> w′ₐ \> 0 strictly, keep global worst-case \|ΔES\| ≤ 0.055 and \|ΔCS\| ≤ 0.043, and move Mill Road’s engagement score by at most 0.010 (well inside the moderate band). Under complementary adjustment, a −20% move on wₜ \= 0.60 crosses 0.50 to (w′ₐ, w′ₜ) \= (0.52, 0.48), inverting the intended ranking — an exact mathematical consequence of placing defaults at 0.40/0.60 rather than wider apart. For Extended X3, the domain constraint 0 ≤ u\_min \< u\_max ≤ 1 (*The Formal Model* §B.4; *Expressionalism Toolkit*, Extended Readings) caps upward perturbation of u\_max at 1.00, preventing u from ever leaving \[0, 1\]. No NaN, infinity, or out-of-range output can arise on any admissible input.
 
-*Results: τ.* Moving τ by ±10% or ±20% changed nothing in the 200 random sets, which were built with no Traction between 0.0008 and 0.0012. Where a component’s Traction lies in that band, moving τ past it flips the component from live to isolated, or back, and every output that depends on the survivors changes at once. In the Section 10 inputs with the two weak components at Traction 0.0011, raising τ by 10% or 20% isolates them: SCS moves from 0.568 to 0.691, Tensive by 0.010, and reported uncertainty by 0.010. Scanning τ over the Section 10 inputs gives SCS 0.568 for every τ below 0.0005 and 0.691 for every τ from 0.0005 up, with nothing in between. In a further 200 sets, about half of whose components had Traction between 0.0001 and 0.03 (5,407 components), moving τ by ±10% flipped 47 to 48 components (0.9%), in 40 to 42 sets, and moving it by ±20% flipped 88 to 108 (1.6% to 2.0%), in 71 to 76 sets. In the sets where one flipped, SCS changed by a median of 0.005 to 0.007 (largest 0.032) and Tensive by a median of 0.010 to 0.012 (largest 0.067); no set went from defined to undefined. At the ends of the P8 range, τ = 0.0001 flipped 1,092 components and changed SCS by up to 0.108 (median 0.014); τ = 0.01 flipped 1,146, changed SCS by up to 0.206 (median 0.031), and left two sets with no survivor, so that SCS was undefined. Isolating one component of a live set of 3 to 50 components changed SCS by a median of 0.005 and at most 0.183 (3,000 random sets). The other steps are of the same kind: SCS is 0.7325 with two survivors and 0.82 with one (Section 10), and undefined with none, while reported uncertainty stays defined (0.55 for a base of 0.50; Section 8).
+## **Duplication Invariance and Splitting Non-Invariance**
 
-*Results: range and continuity.* SCS, Tensive, and Claim-Tempered stayed within [0, 1] in every run, and the weights always summed to 1. Reported uncertainty left [0, 1] in one case: with the ceiling at 1.08 (+20%) it reached 1.012 in one of the 220 sets (base 0.98 plus the boost), and up to 1.049 when the base was set to 1.0; with the ceiling at 0.99 (+10%) no value exceeded 1. No NaN, infinity, or division by zero occurred in the 220 sets under any of the 52 moves (13 settings, four levels each: the ten parameters, with the three weights also moved the second way). Each of the nine continuous parameters (the three weights, the boost coefficient, the floor, the ceiling, the Claim-Tempered coefficient, and the two SCT bounds) was also scanned across ±20% in 161 steps of 0.25% of its value, on 60 random sets and all 20 constructed sets. The largest change in any output between adjacent steps was 0.0023 for reported uncertainty (ceiling) and 0.0008 for SCS (Alignment weight). The clamps produce changes of slope, not steps.
+Two exact structural properties govern list granularity across every active formula (fixture checks):
 
-*What this shows.* On these inputs the outputs moved gradually as the parameters moved, and no runaway divergence appeared in SCS, Tensive, reported uncertainty, or Claim-Tempered for any move of 10–20%. A 20% move in any one weight changed SCS by at most 0.066 (at most 15% of its value, with a median change of about 1%) and Tensive by at most 0.027. The Alignment and Inter-Secondary Coherence weights moved SCS more than the Traction weight did. The parameters after SCS moved only their own output, by at most 0.010, and the clamp bounds moved reported uncertainty only as far as the bound itself moved. The steps that appeared were all at isolation: τ passing a component’s Traction, and the survivor count falling from two to one or from one to none. They are the isolation rule applied as written, and they are the reason SCS is read together with ρ, as in Section 10. The one value outside [0, 1] came from a ceiling set above 1.
+* **Uniform duplication invariance.** Duplicating every evaluated candidate (with identical traction, directness, direction, claim stabilities, and Extended inputs) and duplicating every open question leaves ρ, ā, t̄, ES, θ, CS, S̄, the total shaky share of E, X1, X2, and X3 identically invariant, while doubling the additive totals E, O, the direction tally sums, and the per-direction shaky-share sums.
 
-*What this does not show.* A small change in the output says how much the output depends on a value. It does not say that 0.40 should exceed 0.35, or that any value is the right one. The sweep applies the same rules at every setting, so isolated components stay excluded by construction; it does not test the two-mode distribution. The random sets use independent uniform scores, which real runs may not.
+* **Single-item splitting non-invariance.** Splitting one kept secondary into two separate rows with the same traction raises E and lowers θ without adding new evidence; splitting one open question into two rows raises O and θ; and splitting a kept secondary or its claims into rows with distinct stabilities alters S̄. No splitting invariance is claimed for E, O, θ, CS, S̄, the direction tally, or the shaky share; every run therefore reports m, p, its counting convention, and its recorded merges alongside those totals.
 
-## 13. Tsallis density ϕ
+# **10\. Cross-Document Consistency Reading**
 
-*Equation.* From Substrate §4.6, on the Phase-1 distribution with support size k and default q = 0.9:
+This section records a direct, non-computed reading of *The Expressionalism Framework* (Volume Two, Part One), *The Formal Model* (Volume Two, Part One), and *Expressionalism Toolkit* (Volume Two, Part Two) wherever their rules, symbols, and boundaries overlap. Where only two of the three treat a matter, the row says so.
 
-```math
-S_{q} = \frac{1 - \sum_{i}p_{i}^{q}}{q - 1},\ \ q \neq 1
-```
+| Shared Element | Framework / Formal Model / Toolkit Agreement |
+| :---- | :---- |
+| Authority and scope | All three state that the Toolkit owns every formula and default value, that no operational run tests or proves the Framework’s expression-wide claims, and that calculation is a judgment whose value lies in deterministic replay. The Framework and the Toolkit share an architecture without one proving the other. |
+| Traction | All three state the same question: if this secondary holds, how much would that alone change how the primary stands, in the sense the bearing criterion gives. Traction is not a measure of whether the secondary holds; that is claim stability. |
+| Core formulas (W1–W8) | Formal Model §B.4 and Toolkit Worksheets W1–W8 state matching forms and cite the same steps: ρ \= k/N (W2), ā and t̄ (W3), ES \= clamp(0.40 ā \+ 0.60 t̄, 0, 1\) with wt \> wa (W4), E, O, θ \= O/(E \+ O) for m ≥ 1, and CS \= √(ES × (1 − θ)) (W5), unclamped harmonic mean S̄ with unavailable ≻ 0 and shaky share (W6), direction tally (W7), and raw-input recomputation check (W8). The Framework names these quantities and cites the Worksheet steps without restating the formulas. |
+| Extended forms (X1–X3) | Formal Model §B.4 and Toolkit Extended Readings agree on topical clustering c̄ for m ≥ 2 and undefined at m \= 1 (X1); the linear traction-weighted two-mode reading with the self-pointing share written σᵢ and ρ outside (X2); and the clamped numerical adequacy figure u with its fixed shortfall reading, 0 ≤ floor \< ceiling ≤ 1, its three disclosed clamp effects, and Case 3 applicability (X3). |
+| Exceptional populations and statuses | Formal Model §B.3 and Toolkit Exceptional Populations and Status of Values agree on Cases 1–4 (Case 1 not reported; Case 2 with k \< N, ρ possibly 0), the four statuses, domain gates first, precedence unavailable ≻ undefined ≻ not applicable where the domain admits the case, and the labels “undefined (nothing kept)” and “undefined (all items set aside)”. |
+| Exact comparisons and display | Formal Model §B.3 and Toolkit Comparisons at a Threshold and Calculation Worksheet agree on exact rational comparison of recorded values, two-decimal declared inputs, three-decimal half-away-from-zero display for computed values (θ included, in the yield line too), and exact two-decimal display for sums of declared values. |
+| What E measures; what a yield does not confirm | Framework P7, Formal Model §B.4 (items 3 and 6), and Toolkit The Established and Open Totals and Yield agree that E totals the bearing the kept secondaries would have if they hold, that Mostly settled means the look left little open and not that the question is decided, and that a Mostly settled yield confirms nothing when opposition dominates, when strong support and objection stand with nothing open, or when the kept secondaries rest mostly on Shaky claims. The Formal Model and the Toolkit state the Recap triggers (shaky share 0.50 of E or more; for and against close); the Framework names the Recap without the numbers. |
+| Yield and Decide | Framework P7–P8, Formal Model §A.6 and §B.4, and Toolkit Yield and Output Template agree on the four yield labels read strictly from E against O under three coherence rules plus the Case 3 rule, and on the three equal P8 outcomes (accept for now, look again, put it down). |
+| Limits and exclusions | All three keep leftover, open questions, transductive loss, and the edge apart and assign no value to meaning or the edge. All three state that the edge enters every look in the same way — acknowledged, never listed, never weighed — and name transductive loss (Framework P6; Formal Model §A.4; Toolkit Step 1.1 and the Closing slot). The Formal Model (§B.6) and the Toolkit (Extensions Outside the Core Method) point to the same extensions, outside the core method and untested on real inputs; the Framework, which states no formulas, does not discuss them. |
 
-```math
-\phi\left( S_{q} \right) = \frac{S_{q}}{S_{q}^{\max}(k,q)}
-```
+Where the three chapters overlap, they state the same rules and boundaries. A reading confirms textual agreement; it does not establish that any rule or convention is optimal.
 
-```math
-S_{q}^{\max}(k,q) = \frac{1 - k^{1 - q}}{q - 1}
-```
+# **11\. Not Tested**
 
-*Why.* The Substrate describes ϕ as bounded and reports it as a supporting reading. The checks ask whether ϕ stays within [0, 1], whether it equals 1 for a uniform distribution (where, by the formula, $`S_{q}`$ equals its maximum), where the formula is undefined, and how much ϕ moves when q moves.
+Consistency checks have a narrow reach. The checks in this chapter do not test, and contain no evidence for, any of the following:
 
-*Results.* ϕ was computed on 508 distributions: 500 random ones with support size k = 2 to 50 and widely varied concentration, five uniform ones (k = 2, 3, 5, 10, 50), and three near-degenerate ones, at q = 0.9 and at q = 0.72, 0.81, 0.99, and 1.08 (0.9 moved by ±10% and ±20%). ϕ stayed within [0, 1] at every q; the largest value was 1.0000000000000013, a floating-point effect about 10⁻¹⁵ above 1. For uniform distributions ϕ = 1 within 2 × 10⁻¹⁴ for k = 2, 3, 5, 10, 50, and 1,000 at each of the five values of q, and for k = 1,000,000 at q = 0.9. For a support of one item the maximum entropy is 0, so ϕ is 0/0 and undefined. At q = 1 exactly the formula as written is also 0/0; ϕ is continuous across q = 1 (on one distribution, 0.9259 at q = 0.999 and 0.9260 at q = 1.001). Moving q by ±10% changed ϕ by at most 0.034 (median 0.004), and by ±20% by at most 0.068 (median 0.008). Kendall’s rank correlation between the ϕ values at q = 0.9 and at the moved q, over the 500 random distributions, was 0.979 to 0.990.
+* **Optimality of parameter choices.** Whether 0.40 and 0.60 are the right engagement weights, whether 0.25 / 0.50 / 0.75 are the best provisional band cut-points, whether τ \= 0.001 is the ideal threshold, whether 0.50 and 0.20 are the right stability flags, whether three-quarters is the right test for for and against being close, or whether 0.05, 0.25, and 0.90 are the best Extended adequacy defaults. Section 9 bounds how far outputs can move when parameters shift; it does not identify best values.
 
-*What this shows.* On these distributions ϕ is bounded as the Substrate says, where it is defined, and equals 1 when the distribution is uniform. It is undefined for a support of one item and at q = 1; the Substrate excludes q = 1 in the definition of $`S_{q}`$ and does not mention a support of one. A 20% move in q moved ϕ by at most 0.068. This does not show that q = 0.9 is the right value, and the distributions are constructed, not Phase-1 distributions from real runs.
+* **Quality or calibration of declared judgments.** Whether a runner’s chosen bearing criterion, candidate set, merges, tractions, directnesses, open weights, claim stabilities, adequacy note, or declared yield are well judged, or whether declared values behave as ratio-scale measurements.
 
-## 14. Not tested
+* **Large-scale random sweeps.** Section 9 proves exact global worst-case sensitivity bounds over the full parameter domain rather than reporting distributions across randomized synthetic ensembles.
 
-- Any construction that gives ρ probability mass, and the feature map that produces the two logits.
-- Whether 0.40, 0.35, and 0.25, τ, and 0.05, 0.25, and 0.9 are the right values. Section 12 shows how far the outputs move when they change, not which values are right.
-- How Alignment to Primary and Traction Provided are built (Unified Formal Model §8, Per-Secondary Inputs), and how Inter-Secondary Coherence is built from the soft distributions (Substrate §4.1.1), including how it would change for the remaining components when one is isolated.
-- Parameters outside Sections 12 and 13: the weight of mean δ, the settings of the Jensen-Shannon and Kullback-Leibler measures, and the two-mode distribution under a moved parameter.
-- The Toolkit’s own report and display.
-- Real inputs, including non-text and mixed inputs; the inputs above were constructed or random.
-- Whether any output is useful to a reader or changes a judgment; no such check was run.
-- Meaning.
+* **Real, non-text, and mixed inputs.** All checks here use constructed fixtures, exact algebraic bounds, and the Mill Road worked example — not live runs on real prose, images, audio, video, or phenomenal inputs. What the AI test runs found belongs to the Test Report, and worked runs to the Sample Runs (Volume Three).
 
-## What these checks show and do not show
+* **The runner prompts.** Whether a runner following the staged runner prompts writes blocks the script accepts, or writes the prose slots as the Toolkit requires. The script checks the blocks it is given; it does not check the prompts.
 
-On the inputs tried, the isolation trigger, the exclusion of isolated components from SCS, the uncertainty boost and its clamp, the two-mode distribution on survivors, the all-isolated terminal, and the displayed count, ρ, and uncertainty behaved as written, checked as arithmetic.
+* **Other platforms.** The self-test and the fixture checks were run on Python 3.11, 3.12, and 3.13; other Python releases are not checked here.
 
-ρ is a density. It receives no probability mass and is not 1 − [P(Self-pointing) + P(Other-pointing)].
+* **Extensions outside the core method.** Computed traction specializations, vector-route feature spaces and divergences, chunk weights with Tsallis density, and chunk memberships are untested on real inputs and sit outside the core method (*The Formal Model* §B.6; *Expressionalism Toolkit*, Extensions Outside the Core Method).
 
-Tensive (Tension of Certainty) is one yield, √(SCS × (1 − ρ)). Claim-Tempered is Tensive × (1 − 0.1 × SCT). Agreement with these formulas is arithmetic and says nothing about meaning.
+* **Prose quality, human usability, meaning, and philosophical truth.** Whether a run’s Four Takes or Closing read clearly, whether human readers find the procedure useful beyond Volume One’s pen-and-paper page, whether any score captures meaning, or whether the Framework’s philosophical commitments hold.
 
-SCS can rise or fall when isolated components are removed, and Tensive can fall while SCS rises.
+# **Closing**
 
-Moving each parameter by 10–20% moved SCS, Tensive, reported uncertainty, and Claim-Tempered gradually on the inputs tried, apart from the steps where a component crosses τ or the number of survivors changes. Tsallis ϕ stayed within [0, 1] on the distributions tried and is undefined for a support of one item and at q = 1.
+Across 106 self-test checks, 65 fixture checks, exact global sensitivity bounds, and a cross-document reading, the calculation and classification rules of *Expressionalism Toolkit* and *The Formal Model* behave as written. Every core quantity stays within its stated domain, respects kept-set exclusivity and direction-neutrality, resolves boundary ties in exact arithmetic, takes its status by domain gate first and then along active dependencies, and responds smoothly to bounded parameter perturbations apart from expected discrete threshold and population steps. What these checks confirm is deterministic internal consistency; judgment, empirical usefulness, and philosophical evaluation remain open under Presumption 8\.
 
-The checks do not show that the formulas are correct, that the parameter values are the best ones, or that real inputs behave like the constructed and random ones. Section 14 lists what was not tested.
+The next expression may form within the conditional space these checks illuminate.
