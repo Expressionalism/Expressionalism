@@ -7,19 +7,20 @@ This document serves as the official copyright and licensing notice for Expressi
 ## Covered Documents
 
 - Expressionalism (the bound book)
+- Reader's Map
 - Expressionalism Volume One
 - The Expressionalism Framework
 - The Formal Model
 - Expressionalism Toolkit
 - Objections
 - Open Problems
-- Acknowledgements
+- Acknowledgments
 - Metrics Checks
 - Test Report
 - Sample Runs
 - Glossary
 - The online companion: the calculation script and fixture checks, the runner prompts, the test-run prompts and replies, and the input blocks of the samples
-- Expressionalism Simple Prompt Set, How to Read Toolkit Outputs, and Extensions Outside the Core Method
+- How to Use the Toolkit, Expressionalism Simple Prompt Set, How to Read Toolkit Outputs, and Extensions Outside the Core Method
 - Any other documents, materials, or derivatives explicitly related to Expressionalism by Witten.
 
 ## Licensing Terms
@@ -49,7 +50,5 @@ For the full legal terms of CC BY 4.0, see the [CC BY 4.0 legal code](https://cr
 ## Support
 
 If you appreciate this work and want to support its development, consider donating on [Buy Me a Coffee](https://buymeacoffee.com/funkycanney).
-
-**Date:** October 29, 2026
 
 **Author:** Witten

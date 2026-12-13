@@ -4,7 +4,7 @@
 
 ## What This Guide Covers
 
-A run of *Expressionalism Toolkit* is one look at one expression, written out in a fixed layout. The layout is the same for every run: a person working by hand, an AI following the Runner Prompts, and the calculation script look.py all produce the same sections in the same order. This guide walks through that layout section by section and says what each part tells you and what it does not.
+A run of *Expressionalism Toolkit* carries out one look at one expression and writes it out in a fixed layout. The layout is the same for every run: a person working by hand, an AI following the Runner Prompts, and the calculation script look.py all produce the same sections in the same order. This guide walks through that layout section by section and says what each part tells you and what it does not.
 
 The examples use the Toolkit's worked example: the primary *The bridge on Mill Road is safe to cross*, with five candidates and two open questions. *Expressionalism Toolkit* is the authority for every rule, formula, and default value; where this guide and the Toolkit seem to differ, the Toolkit governs.
 
@@ -54,17 +54,17 @@ Read it from left to right:
 - **θ 0.311** is the open share, O divided by E + O: about a third of the look's weight is open.
 - **m 4, p 2** are the counts behind those totals.
 
-A rationale follows, citing E, O, θ, m, and p. It may say that a neighbouring yield could also be argued; Mill Road's says a runner could reasonably declare Mostly settled instead. The yield is never read from the split between for and against, from the engagement score, or from claim stability.
+A rationale follows, citing E, O, θ, m, and p. It may say that a neighboring yield could also be argued; Mill Road's says a runner could reasonably declare Mostly settled instead. The yield is never read from the split between for and against, from the engagement score, or from claim stability.
 
 The other figures:
 
 - **Engagement score (ES).** How strongly and how directly the kept secondaries engage the primary, for or against: 0.40 times mean directness (ā) plus 0.60 times mean traction (t̄). It is always shown with both means, so you can see whether the bearing itself is strong. Mill Road: 0.542, moderate. The bands are provisional: 0.75 and above high, 0.50 moderate, 0.25 low, below 0.25 no band.
-- **Combined score (CS).** The square root of ES times the established share (1 − θ). It lies between the two and is not the yield. It has no bands of its own. With nothing open, it equals the square root of ES and so comes out higher than ES. Mill Road: 0.611.
+- **Combined score (CS).** The square root of ES times the established share (1 − θ). It lies between the two and is not the yield. It has no bands of its own. With nothing open, it equals the square root of ES, so it comes out higher than ES unless ES is 1. Mill Road: 0.611.
 - **Overall claim stability (S̄).** The harmonic mean of each kept secondary's lowest claim stability. It drops sharply with any low value. It is shown with the lowest stability, the Shaky count, and the shaky share, and it never multiplies or discounts the combined score. Mill Road: 0.577; lowest 0.40 (S4); one Shaky claim.
 - **Shaky share.** How much of E rests on kept secondaries whose stability is below 0.50, by direction and in total. Mill Road: 0.08, all against, which is 0.043 of E. Little of what was established rests on doubtful ground.
 - **Direction tally.** The count and summed traction for, against, and both. Mill Road: for 2 (1.25), against 2 (0.63), both 0. A tally is not a weighing: one decisive objection can matter more than several supports.
 - **Declared 0.00.** Each item judged to make no difference, with its reason, or "none".
-- **Reading note and Recap note.** A reading note appears when a claim is below 0.20 or a kept secondary bears weakly; it tells you to read the lowest stability, the Shaky count, and the shaky share ahead of S̄. A Recap note appears when the for and against sums are close (the smaller at least three-quarters of the larger) or when the shaky share is 0.50 of E or more. Either means that even a settled yield does not confirm the primary. Mill Road raises neither: 0.63 is well under three-quarters of 1.25, and 0.043 is well under 0.50.
+- **Reading note and Recap note.** A reading note appears when a claim is below 0.20 or a kept secondary bears weakly; it tells you to read the lowest stability, the Shaky count, and the shaky share ahead of S̄. A Recap note appears when the for and against sums are close (both above 0, and the smaller at least three-quarters of the larger) or when the shaky share is 0.50 of E or more. Either means that even a settled yield does not confirm the primary. Mill Road raises neither: 0.63 is well under three-quarters of 1.25, and 0.043 is well under 0.50.
 
 ### What Bears on It
 
@@ -81,7 +81,7 @@ In Mill Road, the online comment (S4) is kept at 0.08: weak, unsupported, but so
 
 Every item set aside, with its recorded traction, reason class, and reason, or "Nothing set aside (ρ = 0); no leftover is required."
 
-- **Leftover** is a declared 0.00: the runner's judgment that the item makes no difference either way. Mill Road's paint colour (S5) is leftover.
+- **Leftover** is a declared 0.00: the runner's judgment that the item makes no difference either way. Mill Road's paint color (S5) is leftover.
 - **Below threshold** appears only when a run raises τ, and the reason says that the setting, not a judgment, set the item aside.
 
 An item is never set aside for disagreeing with the primary. Set-aside items enter no score or total.
@@ -169,7 +169,7 @@ Where a figure has no value, the output prints its status instead, never a 0. A 
 
 ## Comparing Runs
 
-- **Compare like with like.** Runs compared as reruns keep the same primary and the same bearing criterion. A run under a different criterion is a different reading.
+- **Compare like with like.** Runs compared as reruns keep the same primary and the same bearing criterion. A run under a different criterion is a different look.
 - **Compare bands, directions, and yields first,** then which secondaries and open questions recur.
 - **Small differences in value are expected.** Values in adjacent bands count as near-agreement when each lies within 0.03 of the cut-point between them: 0.28 and 0.33 are in near-agreement; 0.26 and 0.33 are not. A 0.00 is never in near-agreement with a positive value.
 - **Keep m and p in view.** The engagement score is an average while E and O are sums, so a run with more rows can show larger totals without adding evidence.

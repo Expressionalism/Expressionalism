@@ -2107,10 +2107,10 @@ directness: 0.40
 another_reading: no
 
 candidate: S5
-move: Even if it holds, the colour would not move the bridge's standing either way.
+move: Even if it holds, the color would not move the bridge's standing either way.
 band: none
 traction: 0.00
-zero_reason: No one would argue for or against the bridge's safety from its colour, so even if it holds it makes no difference either way.
+zero_reason: No one would argue for or against the bridge's safety from its color, so even if it holds it makes no difference either way.
 END LOOK BLOCK 2A
 
 BEGIN LOOK BLOCK 2B
@@ -2158,14 +2158,14 @@ yield: Partly settled
 yield_reason: What is established (E 1.88 over m 4) outweighs what stays open (O 0.85 over p 2), but nearly a third of the look's weight is open (θ 0.311), and most of it turns on one question, whether the rust is structural, on which the strongest objection depends. A runner could reasonably declare Mostly settled instead and say why.
 summary_note: The kept secondaries engage the bridge's safety moderately and from both sides, with the support somewhat heavier; the main open matter is whether the rust is structural.
 take_bears: Two supports (the passed inspection, 0.80; the daily trucks, 0.45) and two objections (the rust, 0.55; the online comment, 0.08) bear on the primary. The engagement score of 0.542 says they engage it moderately; it says nothing about whether the bridge is safe.
-take_open: Two open questions weigh 0.85 together: whether the rust is structural (0.50) and the bridge's rated load (0.35). The open share is 0.311. One item, the paint colour, was set aside as leftover.
+take_open: Two open questions weigh 0.85 together: whether the rust is structural (0.50) and the bridge's rated load (0.35). The open share is 0.311. One item, the paint color, was set aside as leftover.
 take_claims: Overall claim stability is 0.577. The lowest Stabᵢ, 0.40, sits under the weakest objection (S4), the only Shaky claim, so the shaky share is 0.08 of 1.88 (0.043 of E), all on the side pushing against.
 take_recap: Partly settled, with a combined score of 0.611 and θ 0.311; the tally is for 1.25 and against 0.63. The look found more support than objection, but its strongest objection turns on an open question.
 decide_accept: Accept for now would mean taking the bridge as crossable on the inspection and the use record, knowing the rust question is open.
 decide_again: Look again would mean finding out whether the rust is structural and what the rated load is, then running the look again.
 decide_down: Put it down would mean leaving the question here and doing something else.
 next_step: Rerun the same primary, with the same bearing criterion, to see which judgments hold.
-closing: This look recorded two supports and two objections bearing on the bridge's safety, with one item set aside as leftover because its colour makes no difference. What stays open is whether the rust is structural and what load the bridge is rated for. No look takes in all the primary stands against; that is the edge, a limit, not a further item.
+closing: This look recorded two supports and two objections bearing on the bridge's safety, with one item set aside as leftover because its color makes no difference. What stays open is whether the rust is structural and what load the bridge is rated for. No look takes in all the primary stands against; that is the edge, a limit, not a further item.
 END LOOK BLOCK 4
 """
 
@@ -2379,7 +2379,7 @@ def selftest():
         (sub("traction: 0.80", "traction: 0.8"), "exactly two decimals"),
         (sub("band: strong\ntraction: 0.80", "band: some\ntraction: 0.80"), "is not in the band"),
         (sub("band: none\ntraction: 0.00\nzero_reason", "band: none\ntraction: 0.00\ndirection: against\nzero_reason"), "carries only"),
-        (sub("zero_reason: No one would argue for or against the bridge's safety from its colour, so even if it holds it makes no difference either way.\n", ""), "needs zero_reason"),
+        (sub("zero_reason: No one would argue for or against the bridge's safety from its color, so even if it holds it makes no difference either way.\n", ""), "needs zero_reason"),
         (sub("weight: 0.35", "weight: 0.00"), "not an open weight"),
         (sub("statement: Visible rust on two supports.", "statement: Visible rust on two supports, etc."), "Nothing is abridged"),
         (sub("direction: against", "direction: mixed"), "not 'mixed'"),

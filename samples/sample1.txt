@@ -1,0 +1,500 @@
+BEGIN LOOK BLOCK 1
+primary: a = a
+primary_record: full text as supplied
+media: none (text)
+tools_used: none; no retrieval was made, so every named source is from memory and marked unretrieved
+data_type: linguistic
+data_type_reason: a formula read for what its signs assert
+holding_up_means: giving reason to think the identity holds
+pushing_against_means: giving reason to think it does not hold
+other_readings: the identity read over time (does a at one time equal a at another); the two inscriptions read as marks; "=" read as a computational equality operator; "a = a" read for whether it says anything; self-identity read at the level of ultimate grounding
+options: Extended, Run Checklist
+extended: on
+tau: 0.001
+anchors: default
+rerun: none
+coverage_for: Looked for what would give reason to think the identity holds. Five lines came forward: classical first-order logic, the indiscernibility characterization of identity, Frege's classification of a = a as analytic, the identity types of type theory, and the tradition that treats self-identity as a precondition of coherent thought.
+coverage_against: Looked for what would give reason to think it does not hold. Seven lines came forward: free logic on empty names, the Tractatus, Hegel's critique of abstract identity, quantum non-individuality, change and persistence, the type-token distinction, and non-reflexive equality operators in computing. Two further lines cut both ways: relative identity and Madhyamaka. Three of the lines against bear only under another reading.
+equity: The candidates span classical and non-classical logic, philosophy of language, metaphysics, philosophy of physics, computing, and one Indian Buddhist tradition. Obvious gaps: Nyāya and Jaina logic (for example, Jaina anekāntavāda on qualified predication); Mohist logic; category-theoretic practice, where equality of objects is often replaced by isomorphism; univalent foundations; and paraconsistent treatments of identity.
+narrowed: none
+counting_convention: One row per distinct ground for or against. A tradition and its standard formulations make one row, and examples that make the same point share a row: S10 joins three examples of change defeating sameness (the river, the ship, momentariness), and S12 joins two computing standards. Frameworks that reach the same verdict on different required claims are kept apart.
+left_off: none
+
+candidate: S1
+statement: In classical first-order logic with identity, reflexivity, ∀x(x = x), is an axiom or a theorem, so every instance a = a follows by universal instantiation.
+source: Standard textbook logic; the runner's own consideration.
+from_memory: no
+draft_claims: Reflexivity is an axiom or theorem of the logic; the primary's "=" is classical identity; "a" denotes an object in the domain.
+
+candidate: S2
+statement: Identity is characterized by indiscernibility: x = y if and only if x and y share every property. Anything shares every property with itself, so a = a.
+source: The Leibnizian tradition and its second-order formulation.
+from_memory: yes
+draft_claims: Identity is characterized by sharing every property; a shares every property with itself; the property quantifier ranges widely enough.
+
+candidate: S3
+statement: Frege, in "On Sense and Reference" (1892), holds that a statement of the form a = a is analytic and true a priori, and of trivial cognitive value, in contrast with a = b.
+source: Frege's discussion of identity statements.
+from_memory: yes
+draft_claims: Frege held a = a to be analytic and a priori; that status gives reason the identity holds, not only a classification of it.
+
+candidate: S4
+statement: In Martin-Löf type theory, every identity type a =_A a is inhabited by the constructor refl(a), so a = a is provable for any a of any type.
+source: The type-theory tradition.
+from_memory: yes
+draft_claims: refl(a) inhabits a =_A a for every a of type A; identity types are an adequate reading of the primary's "="; a is a term of some type.
+
+candidate: S5
+statement: In the tradition of the laws of thought, from Aristotle's defense of non-contradiction to the textbook triad of identity, non-contradiction and excluded middle, self-identity is a precondition of coherent thought: without it, stable reference, valid inference and assertion itself collapse. Whoever weighs a = a already relies on it.
+source: The classical tradition of the laws of thought (Aristotle, Metaphysics Γ, and its successors).
+from_memory: yes
+draft_claims: The tradition treats self-identity as presupposed by coherent assertion; coherent thought requires strict self-identity rather than approximate sameness; what thought presupposes gives reason that the identity holds.
+
+candidate: S6
+statement: In free logic a term may fail to denote. In negative free logic, atomic sentences with empty terms (for example, "Vulcan = Vulcan") are false; in neutral free logic they lack a truth-value. So a = a does not hold unconditionally.
+source: The free-logic literature.
+from_memory: yes
+draft_claims: Negative and neutral free logics treat atomic sentences with empty terms this way; one of them is the right semantics for "=" with empty terms; "a" could be non-denoting.
+
+candidate: S7
+statement: Wittgenstein's Tractatus (around 5.5303) holds that to say of one thing that it is identical with itself is to say nothing at all: "a = a" is a pseudo-proposition, and the identity sign is dispensable in a correct notation.
+source: Wittgenstein's Tractatus Logico-Philosophicus.
+from_memory: yes
+draft_claims: The Tractatus holds this; the Tractarian account of identity is correct; a statement that says nothing fails to hold.
+
+candidate: S8
+statement: Hegel's Science of Logic (Doctrine of Essence) treats the law of identity, A = A, as abstract, empty and one-sided: its propositional form promises a difference it does not deliver, and true identity includes difference.
+source: Hegel's Science of Logic.
+from_memory: yes
+draft_claims: Hegel treats A = A this way; his critique denies the truth, not only the informativeness, of A = A; speculative logic is a sound account of identity.
+
+candidate: S9
+statement: On the received view in philosophy of physics (from Schrödinger, developed by French and Krause), quantum particles of a kind are non-individuals without determinate self-identity; in Krause's quasi-set theory, identity is not defined for them.
+source: Philosophy of physics on quantum non-individuality.
+from_memory: yes
+draft_claims: Quantum particles of a kind lack self-identity; quasi-set theory leaves identity undefined for them; "a" may range over such entities.
+
+candidate: S10
+statement: Change defeats sameness over time. One cannot step into the same river twice; the ship whose planks are all replaced is not the same ship; on the doctrine of momentariness, nothing lasts beyond a moment. So "a" at one time is not identical with "a" at another.
+source: One row, three examples: Heraclitus, the Ship of Theseus, and the Buddhist doctrine of momentariness (kṣaṇikavāda).
+from_memory: yes
+draft_claims: The two occurrences of "a" can be read as one thing at two times; changing things do not persist as identical.
+
+candidate: S11
+statement: The two inscriptions of "a" are distinct tokens at different places on the page, so as marks they are not one thing.
+source: The type-token distinction; the runner's own consideration.
+from_memory: no
+draft_claims: The inscriptions are distinct tokens; the primary's "=" relates the tokens themselves.
+
+candidate: S12
+statement: Some equality operators are not reflexive. Under IEEE 754 a NaN compares unequal to itself, and in SQL, NULL = NULL yields UNKNOWN. For some values, "a = a" evaluates as not true.
+source: One row, two standards: computing standards for floating-point arithmetic and for databases.
+from_memory: yes
+draft_claims: NaN and NULL behave this way; a computational equality operator is a relevant reading of the primary's "=".
+
+candidate: S13
+statement: Geach's relative identity: there is no absolute identity, so "a = a" is incomplete until a sortal is supplied ("a is the same F as a"). Every sortal completion is reflexive for whatever a falls under.
+source: Geach's thesis of relative identity.
+from_memory: yes
+draft_claims: There is no absolute identity; sortal-relative sameness is reflexive; a falls under at least one sortal.
+
+candidate: S14
+statement: Madhyamaka (Nāgārjuna) holds that no entity has intrinsic nature (svabhāva): a thing's identity with itself holds at the level of conventional truth but has no ultimate ground.
+source: The Madhyamaka tradition; the runner's reading.
+from_memory: yes
+draft_claims: Madhyamaka denies intrinsic nature and grants identity only conventionally; the two-truths account is sound.
+END LOOK BLOCK 1
+
+BEGIN LOOK BLOCK 2A
+merge: none
+kept_apart: S1, S2, S4 | They rest on different foundations: a first-order axiom, second-order indiscernibility, and a type-theoretic constructor.
+kept_apart: S1, S3 | Derivation within a logic is one ground; an epistemic classification of the statement is another.
+kept_apart: S1, S5 | A theorem of a formal system is one ground; a precondition of thought in general is another.
+kept_apart: S7, S8 | A pseudo-proposition that says nothing is one objection; a one-sided abstraction that undercuts itself is another.
+
+candidate: S1
+move: If it holds, the primary is an instance of a law of the logic, which would settle that the identity holds, short of 1.00 only because the law applies to denoting terms.
+band: strong
+traction: 0.90
+polarity: It derives a = a, which gives reason to think the identity holds: it holds the primary up.
+direction: for
+directness_reason: It addresses exactly the identity stated.
+directness: 0.95
+another_reading: no
+
+candidate: S2
+move: If it holds, a = a follows from a's sharing all its properties with itself, which would move the primary a great deal; it sits low in the band because the route needs second-order resources.
+band: strong
+traction: 0.70
+polarity: It gives a ground on which the identity holds: for.
+direction: for
+directness_reason: It reaches the identity one step away, through the definition of identity as property-sharing.
+directness: 0.75
+another_reading: no
+
+candidate: S3
+move: If it holds, a = a is knowable a priori as analytic, which moves its standing partway toward holding; classifying its epistemic status presupposes more than it shows.
+band: some
+traction: 0.55
+polarity: It treats the statement as true a priori: for.
+direction: for
+directness_reason: Frege discusses the very form "a = a".
+directness: 0.80
+another_reading: no
+
+candidate: S4
+move: If it holds, a proof of a = a exists by construction for every typed a, which would move the primary a great deal.
+band: strong
+traction: 0.75
+polarity: It proves the identity within a foundational system: for.
+direction: for
+directness_reason: It addresses the identity stated, read as an identity type.
+directness: 0.80
+another_reading: no
+
+candidate: S5
+move: If it holds, any attempt to weigh a = a already relies on self-identity, which moves the primary partway toward holding; a presupposition of thought shows that we must assume the identity more directly than that it is true.
+band: some
+traction: 0.50
+polarity: It gives reason to think the identity cannot coherently be denied: for.
+direction: for
+directness_reason: It addresses the identity as a law of thought rather than as this particular statement.
+directness: 0.60
+another_reading: no
+
+candidate: S6
+move: If it holds, a = a is false or without a truth-value whenever "a" is empty, which the primary does not rule out, so it moves the standing partway.
+band: some
+traction: 0.50
+polarity: It gives a case in which the identity does not hold: against.
+direction: against
+directness_reason: It addresses the very atomic identity statement.
+directness: 0.80
+another_reading: no
+
+candidate: S7
+move: If it holds, "a = a" says nothing and so is not a true claim that holds, which moves the standing partway; it sits low in the band because saying nothing is not the same as being false.
+band: some
+traction: 0.35
+polarity: It denies that the formula expresses a genuine proposition: against.
+direction: against
+directness_reason: It addresses the exact form, through its sense.
+directness: 0.65
+another_reading: no
+
+candidate: S8
+move: If it holds, abstract A = A is one-sided and its propositional form undercuts itself, which would barely move whether the identity holds as stated.
+band: weak
+traction: 0.20
+polarity: It treats bare self-identity as inadequate: against.
+direction: against
+directness_reason: Partial: it addresses the law's form and adequacy more than its truth.
+directness: 0.45
+another_reading: no
+
+candidate: S9
+move: If it holds, some entities lack self-identity, so a = a fails when "a" ranges over them, which moves the standing partway because nothing says that "a" is such an entity.
+band: some
+traction: 0.35
+polarity: It gives a domain in which the identity fails: against.
+direction: against
+directness_reason: Partial: it bears through the range of "a".
+directness: 0.50
+another_reading: no
+
+candidate: S10
+move: If it holds, a changing thing at two times is not identical with itself, which would barely move a timeless identity statement.
+band: weak
+traction: 0.15
+polarity: It denies sameness over time: against.
+direction: against
+directness_reason: Little: it bears through a diachronic side issue.
+directness: 0.30
+another_reading: yes: the identity read over time
+
+candidate: S11
+move: If it holds, the two marks differ, which would barely move the identity of what "a" stands for.
+band: weak
+traction: 0.10
+polarity: It denies that the two signs are one thing: against.
+direction: against
+directness_reason: Partial, at the low end: it addresses the primary's signs, not its claim.
+directness: 0.35
+another_reading: yes: the two inscriptions read as marks
+
+candidate: S12
+move: If it holds, some operators return not-true for a value compared with itself, which would barely move identity as such.
+band: weak
+traction: 0.10
+polarity: It gives cases where "a = a" evaluates as not true: against.
+direction: against
+directness_reason: Partial, at the low end: it bears through computational equality.
+directness: 0.40
+another_reading: yes: "=" read as a computational equality operator
+
+candidate: S13
+move: If it holds, the unqualified claim is incomplete (against) while every sortal completion holds (for), which would barely move the net standing under the criterion.
+band: weak
+traction: 0.28
+polarity: It makes the bare statement incomplete but every completion of it true: both.
+direction: both
+directness_reason: Partial: it addresses the identity relation the primary uses.
+directness: 0.55
+another_reading: no
+
+candidate: S14
+move: If it holds, the identity holds conventionally (for) but lacks ultimate grounding (against), which would barely move whether it holds.
+band: weak
+traction: 0.25
+polarity: It grants the identity at one level and denies it a ground at another: both.
+direction: both
+directness_reason: Partial, at the low end: it bears through grounding rather than the statement.
+directness: 0.40
+another_reading: no
+END LOOK BLOCK 2A
+
+BEGIN LOOK BLOCK 2B
+adequacy: Fourteen considerations, drawn from memory, from classical and non-classical logic, philosophy of language, metaphysics, philosophy of physics, computing, and Madhyamaka serve the criterion well on the logical side. Nothing was retrieved, so every attribution rests on memory, and the list is thin on non-Western logic and on mathematical practice outside type theory.
+
+candidate: S1
+claim: 0.98 | 1 | In classical first-order logic with identity, ∀x(x = x) is an axiom or theorem.
+claim: 0.80 | 2 | The primary's "=" is classical identity.
+claim: 0.70 | 1 | "a" denotes an object in the domain.
+doubt_note: holds with qualification: the denotation proviso is open (U1).
+
+candidate: S2
+claim: 0.75 | 6 | Identity is characterized by sharing every property.
+claim: 0.95 | 3 | a shares every property with itself.
+claim: 0.70 | 4 | The property quantifier ranges widely enough (for example, over "being a") for the characterization to apply.
+doubt_note: holds with qualification.
+
+candidate: S3
+claim: 0.90 | 5 | Frege held a = a to be analytic and a priori.
+claim: 0.70 | 7 | That status gives reason the identity holds, rather than only classifying it.
+doubt_note: holds with qualification.
+
+candidate: S4
+claim: 0.95 | 1 | refl(a) inhabits a =_A a for every a of type A.
+claim: 0.65 | 8 | Identity types are an adequate reading of the primary's "=".
+claim: 0.75 | 1 | a is a term of some type.
+doubt_note: holds with qualification.
+
+candidate: S5
+claim: 0.85 | 5 | The tradition of the laws of thought treats self-identity as presupposed by coherent assertion.
+claim: 0.60 | 5 | Coherent thought requires strict self-identity, rather than approximate or context-bound sameness.
+claim: 0.55 | 7 | What thought must presuppose gives reason to think the identity holds, not only that it must be assumed.
+doubt_note: holds with qualification: contested by pragmatists, process thinkers and the builders of non-reflexive logics.
+
+candidate: S6
+claim: 0.90 | 1 | Negative free logic makes atomic sentences with empty terms false; neutral free logic leaves them without a truth-value.
+claim: 0.45 | 2 | Negative or neutral free logic, rather than positive free logic, is the right semantics for "=" with empty terms.
+claim: 0.65 | 1 | "a" could be non-denoting.
+doubt_note: stalls in this framing: which semantics is right is open (U2).
+
+candidate: S7
+claim: 0.85 | 5 | The Tractatus holds that self-identity statements say nothing.
+claim: 0.30 | 1 | The Tractarian account of identity is correct.
+claim: 0.35 | 7 | A statement that says nothing fails to hold, in the criterion's sense.
+doubt_note: fails under scrutiny in most current views, including later Wittgenstein's; the emptiness question is open (U3).
+
+candidate: S8
+claim: 0.85 | 5 | Hegel treats A = A as empty and one-sided.
+claim: 0.35 | 3 | Hegel's critique denies the truth, not only the informativeness, of A = A.
+claim: 0.30 | 1 | Speculative logic is a sound account of identity.
+doubt_note: fails under scrutiny for most informed parties.
+
+candidate: S9
+claim: 0.35 | 1 | Quantum particles of a kind are non-individuals lacking self-identity.
+claim: 0.70 | 1 | Quasi-set theory leaves identity undefined for such objects.
+claim: 0.50 | 4 | "a" may range over such entities.
+doubt_note: stalls in this framing: many defend weak discernibility (U4).
+
+candidate: S10
+claim: 0.35 | 8 | The two occurrences of "a" can be read as the same thing at different times.
+claim: 0.30 | 4 | Changing things do not persist as identical.
+doubt_note: stalls in this framing; bears under another reading.
+
+candidate: S11
+claim: 0.95 | 4 | The two inscriptions of "a" are distinct tokens.
+claim: 0.15 | 8 | The primary's "=" relates the sign-tokens themselves.
+doubt_note: fails under scrutiny; bears under another reading.
+
+candidate: S12
+claim: 0.95 | 1 | Under IEEE 754, NaN compares unequal to itself; in SQL, NULL = NULL yields UNKNOWN.
+claim: 0.20 | 8 | A computational equality operator is a relevant reading of the primary's "=".
+doubt_note: stalls in this framing; bears under another reading.
+
+candidate: S13
+claim: 0.25 | 4 | There is no absolute identity; identity statements need a sortal.
+claim: 0.80 | 3 | Sortal-relative sameness is reflexive for whatever sortal a falls under.
+claim: 0.70 | 4 | a falls under at least one sortal.
+doubt_note: a minority view; stalls in this framing (U5).
+
+candidate: S14
+claim: 0.55 | 5 | Madhyamaka denies intrinsic nature and grants identity only conventionally.
+claim: 0.45 | 7 | The two-truths account is sound.
+doubt_note: contested; stalls in this framing.
+
+open: U1
+type: gap
+question: Does the term "a" in the primary denote anything? The primary gives no domain, interpretation or referent.
+concerns: S1, S4, S6
+reason: Settling it would decide whether S6 applies at all and whether S1's denotation proviso is met.
+band: some
+weight: 0.45
+
+open: U2
+type: clash
+question: S1 needs classical semantics, in which every constant denotes and a = a is valid; S6 needs negative or neutral free semantics, in which empty terms make a = a fail. Which is the correct semantics for "=" with empty terms?
+concerns: S1, S6
+reason: Settling it decides the primary's standing for an empty "a". It becomes moot if U1 settles that "a" denotes.
+band: some
+weight: 0.40
+
+open: U3
+type: unsettled reading or contrast
+question: Does an identity that "says nothing" or is "empty" fail to hold under the criterion, or is it only uninformative?
+concerns: S7, S8
+reason: If emptiness counts as not holding, S7 and S8 gain real force against the primary; if not, they fall to the informativeness reading.
+band: weak
+weight: 0.30
+
+open: U4
+type: gap
+question: Are there entities that lack self-identity, and may "a" range over them? No listed secondary supplies a settled answer.
+concerns: S9
+reason: Settling it would decide whether a = a holds for every admissible "a" or only for individuals.
+band: some
+weight: 0.35
+
+open: U5
+type: clash
+question: S1 presupposes absolute identity; S13 denies that there is any, only sortal-relative sameness. Which is right?
+concerns: S1, S13
+reason: Settling it decides whether the unqualified primary expresses a complete claim.
+band: weak
+weight: 0.25
+END LOOK BLOCK 2B
+
+BEGIN LOOK BLOCK X
+adequacy_figure: 0.35
+adequacy_reading: how far the list falls short of adequacy for its purpose, given no retrieval and the gaps named in the equity check
+
+candidate: S1
+overlap_reason: It shares the logical core (how "=" behaves, whether "a" denotes) with S2, S4 and S6.
+overlap: 0.80
+self_share_reason: It bears through the primary's form as an instance of a law.
+self_share: 0.70
+
+candidate: S2
+overlap_reason: It shares the question of what identity is with S1, S4 and S13.
+overlap: 0.70
+self_share_reason: It bears equally through the form of identity and through a's properties.
+self_share: 0.50
+
+candidate: S3
+overlap_reason: It shares the question of what the statement says with S7 and S8.
+overlap: 0.60
+self_share_reason: It bears through the statement's status as analytic.
+self_share: 0.75
+
+candidate: S4
+overlap_reason: It shares the logical core with S1 and S2.
+overlap: 0.65
+self_share_reason: It bears mainly through the form of the identity type.
+self_share: 0.65
+
+candidate: S5
+overlap_reason: It shares the status of identity as a law with S1, S3 and S8.
+overlap: 0.60
+self_share_reason: It bears through the primary's standing as a law of thought.
+self_share: 0.80
+
+candidate: S6
+overlap_reason: It shares denotation and semantics with S1 and S4 (U1, U2).
+overlap: 0.75
+self_share_reason: It bears mainly through what "a" points to, or fails to.
+self_share: 0.25
+
+candidate: S7
+overlap_reason: It shares the question of what the statement says with S3 and S8.
+overlap: 0.60
+self_share_reason: It bears through the statement's own sense.
+self_share: 0.85
+
+candidate: S8
+overlap_reason: It shares the form of the law with S3, S5 and S7.
+overlap: 0.55
+self_share_reason: It bears through the propositional form of A = A.
+self_share: 0.80
+
+candidate: S9
+overlap_reason: It brings an independent line from physics.
+overlap: 0.40
+self_share_reason: It bears through what kind of thing "a" stands for.
+self_share: 0.10
+
+candidate: S10
+overlap_reason: It brings an independent line from the metaphysics of persistence.
+overlap: 0.35
+self_share_reason: It bears through what "a" stands for over time.
+self_share: 0.15
+
+candidate: S11
+overlap_reason: It touches the signs, which S7 also concerns.
+overlap: 0.45
+self_share_reason: It bears through the primary's own marks.
+self_share: 0.95
+
+candidate: S12
+overlap_reason: It brings an independent line from computing.
+overlap: 0.25
+self_share_reason: It bears through the values "a" may take.
+self_share: 0.30
+
+candidate: S13
+overlap_reason: It shares the nature of identity with S1 and S2.
+overlap: 0.50
+self_share_reason: It bears mainly through the sortal that what "a" stands for falls under.
+self_share: 0.40
+
+candidate: S14
+overlap_reason: It shares grounding with S5 and S10.
+overlap: 0.45
+self_share_reason: It bears through the nature of what "a" stands for.
+self_share: 0.25
+
+readout: input_density | 0.85 | A three-symbol expression engages logic, metaphysics, physics and computing.
+readout: layering | 0.70 | The kept secondaries work at logical, epistemic, metaphysical, physical and computational levels.
+readout: resonance | 0.60 | The strongest rows address the primary squarely; several objections reach it only obliquely.
+readout: steadiness | 0.65 | The side holding the primary up is steady; the side pushing against it depends on readings.
+readout: open_resonance | 0.70 | U1 and U2 are tightly linked; U3 and U5 both concern whether the bare statement is complete.
+readout: open_steadiness | 0.60 | U1 and U2 would collapse together if a denotation were fixed.
+readout: doubt_strength | 0.55 | Shaky claims carry about two-fifths of E, all of it on the side against and the both side.
+readout: doubt_pushback | 0.50 | Doubts about re-expressible framings (P8) undercut S10, S11 and S12 in particular.
+readout: kept_density | 0.60 | The kept secondaries are moderately interlinked, as the clustering figure shows.
+END LOOK BLOCK X
+
+BEGIN LOOK BLOCK 4
+yield: Mostly settled
+yield_reason: What the kept secondaries establish (E 5.68 over m 14) clearly outweighs what stays open (O 1.75 over p 5); θ is 0.236, below a quarter. Most of what stays open turns on one issue, whether "a" denotes and which semantics governs empty terms (U1 and U2, together 0.85 of O). Because that issue gates the strongest support (S1), a runner could reasonably declare Partly settled instead and say why.
+summary_note: The kept secondaries engage the primary at a low average, because several objections are weak or reach it only under another reading; the strongest and most direct bearing holds the identity up. What stays open centers on empty names. Engagement here measures how closely and how strongly the secondaries bear, in either direction, not support.
+take_bears: Five lines hold the identity up: classical reflexivity (S1, 0.90), type-theoretic refl (S4, 0.75), Leibnizian indiscernibility (S2, 0.70), Frege's analytic classification (S3, 0.55) and the laws of thought (S5, 0.50). The strongest objection is free logic on empty names (S6, 0.50), which addresses the statement directly. The other objections are weaker or more indirect: the Tractatus, quantum non-individuality and Hegel, and three that bear only under another reading (change over time, the two tokens, computational equality). Relative identity and Madhyamaka cut both ways. The engagement score, 0.481 (low), averages over many weak or side-issue rows (t̄ 0.406); it measures engagement, not proof.
+take_open: Most of the open weight sits on empty names: whether "a" denotes (U1, 0.45) and which semantics governs it if not (U2, 0.40). Smaller questions remain: whether an empty identity fails to hold (U3, 0.30), whether entities without self-identity exist (U4, 0.35), and whether identity is absolute (U5, 0.25). θ is 0.236. Nothing was set aside, so there is no leftover.
+take_claims: Overall claim stability is 0.345, but a claim's Stab is below 0.20, so the lowest Stabᵢ comes first: 0.15 (S11, the token reading). There are 12 Shaky claims. The shaky share is 0.401 of E, and it falls entirely on the side against (1.75) and the both side (0.53); the side for has none. In this look, every objection's bearing rests on at least one doubtful claim, while the support rests on claims at 0.55 or above.
+take_recap: The yield is Mostly settled, with a combined score of 0.606 and θ 0.236. The direction tally favors for (3.40) over against (1.75), and they are not close; opposition does not dominate, and the shaky share is below one half. None of the three cases in which a Mostly settled yield fails to confirm the primary applies. Even so, the yield describes this look: it left little open, and most of what it left open turns on empty names. Whether "a = a" holds is the reader's judgment.
+decide_accept: Accept for now would mean treating "a = a" as holding for any denoting term under classical or type-theoretic identity, with the empty-name case kept as the live exception.
+decide_again: Look again would mean fixing whether "a" denotes and which free-logic semantics applies, to settle U1 and U2, or running one of the other readings named in Next Steps.
+decide_down: Put it down would mean leaving this look as recorded and turning to another expression.
+next_step: Rerun the same primary under the same bearing criterion at least twice more, by another runner or on another occasion, to reach the Toolkit's recommended three runs; compare by bands, directions, the yield, and which secondaries and open questions recur.
+next_step: Run with the Contrarian option on to probe the gaps the equity check names: Jaina and Nyāya logic, Mohist logic, category-theoretic practice, univalent foundations, and paraconsistent identity.
+checklist: 1 | done | The formula is quoted in full; it is text, so no media statement is needed.
+checklist: 2 | done | The criterion is in the Header; every direction was read against it.
+checklist: 3 | done | Each row has a proponent statement and a sourcing note; both coverage questions are answered; nothing was added to reach a count.
+checklist: 4 | done | Examples making the same point share a row (S10, S12), as the counting convention states; four kept-apart pairs are recorded; no rows bearing in different directions were merged; supports and objections are listed at matched granularity.
+checklist: 6 | done | No 0.00 was declared; nothing was set aside.
+checklist: 7 | done | Five open questions, each with a weight; none names the edge.
+checklist: 8 | done | The edge appears only in the Closing, as a limit.
+checklist: 12 | done | The tally is printed beside the scores; the yield was read from E against O.
+closing: This look recorded fourteen kept secondaries bearing on "a = a": strong, direct support from logic, and weaker, mostly indirect objections that all rest on shaky claims. Nothing was set aside, because no candidate made no difference. What stays open centers on empty names, with smaller questions about emptiness, non-individuals and absolute identity; the edge of this expression, which no look exhausts, is acknowledged here as a limit, not listed or weighed.
+END LOOK BLOCK 4

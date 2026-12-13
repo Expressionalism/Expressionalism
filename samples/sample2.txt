@@ -1,0 +1,308 @@
+BEGIN LOOK BLOCK 1
+primary: The sky is blue.
+primary_record: full text as supplied
+media: none (text)
+tools_used: none; no retrieval was made, so every named source is from memory and marked unretrieved
+data_type: linguistic
+data_type_reason: a plain assertion, read for what its words claim
+holding_up_means: giving reason to think the clear sky, by day, as people usually see it, looks blue
+pushing_against_means: giving reason to think it does not
+other_readings: the sky's color fixed by its spectrum rather than its look; the sky at all hours; whether the sky is blue independently of perceivers
+options: none
+extended: off
+tau: 0.001
+anchors: default
+rerun: none
+coverage_for: Looked for what would give reason to think the clear daytime sky looks blue. Four independent lines came forward: human report, scattering physics, colorimetric measurement, and the visual response to skylight.
+coverage_against: Looked for what would give reason to think it does not. Seven lines came forward, mostly weak under this criterion: the violet spectrum, horizon whitening, haze, twilight colors, variation in color terms, color-vision deficiency, and the metaphysics of color.
+equity: The candidates span everyday experience, atmospheric physics, colorimetry, perceptual science, linguistics and anthropology, painting, and philosophy. Obvious gaps: cross-cultural perceptual studies, as distinct from vocabulary studies; climate data on how often skies are clear where people live; and non-European artistic and cosmological traditions beyond color vocabulary. Non-human perceivers fall outside the criterion ("as people usually see it").
+narrowed: none
+counting_convention: One row per distinct consideration; objections and the replies to them are separate rows. S1 joins three forms of human testimony about the sky's look (everyday reports, the color name "sky blue", and painted skies); S11 joins two ways of saying that blueness is not intrinsic to the sky (the secondary-quality view, and the point that the sky has no surface). A mechanism (S2), a measurement (S3) and a perceptual account (S4) are kept apart even when they point the same way, because each could hold or fail on its own.
+left_off: none
+
+candidate: S1
+statement: Ask almost anyone with typical sight what color a clear daytime sky is, and they say blue. The color name "sky blue" and long traditions of painted skies record the same appearance.
+source: Everyday experience, common usage and painting traditions; general knowledge. It came forward as the most direct evidence of how the sky looks to people.
+from_memory: no
+draft_claims: Observers commonly describe the clear daytime sky as blue; those descriptions reflect how it looks, not convention alone.
+
+candidate: S2
+statement: Air molecules scatter short wavelengths far more strongly than long ones (roughly as 1/λ⁴), so light reaching us from the clear sky away from the sun is enriched in blue.
+source: Standard atmospheric physics (Rayleigh scattering), textbook account.
+from_memory: yes
+draft_claims: Scattering scales roughly as 1/λ⁴; molecular rather than aerosol scattering dominates clear-sky light.
+
+candidate: S3
+statement: Spectral measurements show clear-sky radiance shifted toward short wavelengths relative to direct sunlight; its computed chromaticity falls in the blue region for a standard observer.
+source: Work in atmospheric optics and colorimetry, named as a body of work.
+from_memory: yes
+draft_claims: Measured skylight is shifted toward short wavelengths; its chromaticity falls in the region standard observers call blue.
+
+candidate: S4
+statement: Violet is scattered even more than blue, but sunlight carries less violet and the eye is far less sensitive to it. The cone responses to skylight's mixture yield a pale blue, not violet.
+source: The standard reply in perceptual science and atmospheric optics to "why isn't the sky violet?" It came forward as the link from spectrum to percept.
+from_memory: yes
+draft_claims: Sunlight carries less violet and the eye is less sensitive to it; cone responses to skylight yield a desaturated blue.
+
+candidate: S5
+statement: Scattering is strongest at the shortest visible wavelengths, so physically the sky's scattered light is weighted toward violet, not blue. Calling the sky "blue" mislabels it.
+source: A familiar puzzle in physics education.
+from_memory: no
+draft_claims: Scattering is stronger at violet than blue; the sky's color is fixed by its spectrum, not its look.
+
+candidate: S6
+statement: Even a perfectly clear sky is not uniformly blue. Toward the horizon it fades to pale, almost white, because light there has crossed more air and been scattered many times.
+source: Atmospheric optics and common observation.
+from_memory: yes
+draft_claims: Near the horizon skylight is desaturated toward white; a non-blue band counts against the sky looking blue.
+
+candidate: S7
+statement: Where most people live, humidity and aerosol pollution often leave cloudless daytime skies pale, milky or gray, so the sky as people usually see it is often not blue.
+source: Environmental and atmospheric science on aerosol haze, and common urban experience.
+from_memory: yes
+draft_claims: Haze often makes cloudless skies pale in populated regions; such skies fall within the criterion.
+
+candidate: S8
+statement: At sunrise and sunset the sky turns orange, red and pink, and indigo at dusk, so "the sky is blue" describes only part of the day.
+source: Common observation.
+from_memory: no
+draft_claims: The sky shows these colors at the ends of the day; those times fall within "by day".
+
+candidate: S9
+statement: Color categories vary across languages and history. Homer never describes the sky with a word for blue, and many languages use one term for blue and green. So "the sky looks blue" is one community's classification, not a universal way of seeing.
+source: Gladstone's remarks on Homeric color vocabulary, and later work on basic color terms and linguistic relativity, named as traditions.
+from_memory: yes
+draft_claims: Some languages and texts do not single out the sky as blue; lacking the term means the sky does not look blue to those speakers.
+
+candidate: S10
+statement: People with tritan (blue-yellow) color-vision deficiency, and many older eyes whose lenses have yellowed, do not see the clear sky as the blue that typical viewers report.
+source: Color-vision science and ophthalmology, general knowledge.
+from_memory: yes
+draft_claims: These viewers do not experience skylight as typical viewers do.
+
+candidate: S11
+statement: Blue is not a property the sky has. There is no surface up there, only air through which scattered light reaches us, and color itself depends on perceivers. Strictly, the sky is not blue.
+source: Philosophy of color (secondary-quality views from Galileo and Locke onward) and popular "the sky isn't really blue" explanations.
+from_memory: yes
+draft_claims: The sky's blueness is not intrinsic; lack of intrinsic color counts against its looking blue.
+END LOOK BLOCK 1
+
+BEGIN LOOK BLOCK 2A
+merge: none
+kept_apart: S2, S3, S4 | A mechanism, a measurement and a perceptual account are independent lines; each could hold or fail on its own.
+
+candidate: S1
+move: If widespread first-hand report holds, it alone would move the primary a great deal under a criterion about how people usually see the sky.
+band: strong
+traction: 0.85
+polarity: It reports that the clear sky looks blue: for.
+direction: for
+directness_reason: It addresses exactly the appearance the primary asserts.
+directness: 0.95
+another_reading: no
+
+candidate: S2
+move: If it holds, it gives a strong physical reason for blue-enriched skylight, moving the primary a great deal, though alone it stops short of how the light looks.
+band: strong
+traction: 0.70
+polarity: It explains why skylight is blue-enriched: for.
+direction: for
+directness_reason: It addresses the cause of the appearance, not the appearance itself.
+directness: 0.65
+another_reading: no
+
+candidate: S3
+move: If it holds, measured skylight color under a standard-observer model would move the primary a great deal, short of settling how it looks to actual people.
+band: strong
+traction: 0.70
+polarity: It measures skylight as blue for a standard observer: for.
+direction: for
+directness_reason: It addresses the sky's color as seen, through a model of vision.
+directness: 0.80
+another_reading: no
+
+candidate: S4
+move: If it holds, it closes the step from scattered spectrum to perceived blue, moving the primary partway; it explains the look more than it shows it.
+band: some
+traction: 0.55
+polarity: It shows why the mixture is seen as blue: for.
+direction: for
+directness_reason: It addresses how the sky looks to human vision.
+directness: 0.70
+another_reading: no
+
+candidate: S5
+move: If it holds, it barely moves whether the sky looks blue to people.
+band: weak
+traction: 0.10
+polarity: It says "blue" mislabels the sky: against.
+direction: against
+directness_reason: It bears through the spectrum, a side issue under this criterion.
+directness: 0.35
+another_reading: yes: the sky's color fixed by its spectrum rather than its look
+
+candidate: S6
+move: If it holds, part of the clear sky does not look blue, which barely moves a primary about the sky's predominant look; how much depends on U1.
+band: weak
+traction: 0.28
+polarity: It shows a part of the clear sky that is not blue: against.
+direction: against
+directness_reason: It addresses part of what the primary says.
+directness: 0.60
+another_reading: no
+
+candidate: S7
+move: If it holds, it barely moves the primary, because whether hazy skies count as "clear" is unsettled (U2).
+band: weak
+traction: 0.22
+polarity: It says the usual cloudless sky is often not blue: against.
+direction: against
+directness_reason: It addresses part of "as people usually see it".
+directness: 0.50
+another_reading: no
+
+candidate: S8
+move: If it holds, it barely moves a primary limited to the sky by day.
+band: weak
+traction: 0.06
+polarity: It says the sky is often not blue: against.
+direction: against
+directness_reason: It bears through times at the edge of "by day".
+directness: 0.20
+another_reading: yes: the sky at all hours
+
+candidate: S9
+move: If it holds, it barely moves the primary, because varied naming leaves open whether the sky's look differs (U3).
+band: weak
+traction: 0.18
+polarity: It denies that seeing the sky as blue is universal: against.
+direction: against
+directness_reason: It addresses "as people usually see it" through vocabulary.
+directness: 0.40
+another_reading: no
+
+candidate: S10
+move: If it holds, it barely moves the primary, because the criterion concerns how people usually see the sky and these viewers are a minority.
+band: weak
+traction: 0.04
+polarity: It names viewers to whom the sky does not look blue: against.
+direction: against
+directness_reason: It bears through a minority of viewers, a side issue.
+directness: 0.30
+another_reading: no
+
+candidate: S11
+move: If it holds, it barely moves a criterion about how the sky looks.
+band: weak
+traction: 0.05
+polarity: It says the sky is not really blue: against.
+direction: against
+directness_reason: It bears through the metaphysics of color, a side issue.
+directness: 0.25
+another_reading: yes: whether the sky is blue independently of perceivers
+END LOOK BLOCK 2A
+
+BEGIN LOOK BLOCK 2B
+adequacy: Eleven considerations from report, physics, measurement, perception, linguistics and philosophy serve an appearance-based criterion reasonably well. Nothing was retrieved, so no survey, spectral data or cross-linguistic perceptual study was checked directly.
+
+candidate: S1
+claim: 0.90 | 5 | Ordinary sighted observers across regions commonly describe the clear daytime sky as blue.
+claim: 0.75 | 3 | Those descriptions reflect how the sky looks to observers, not learned convention alone.
+doubt_note: holds with qualification: the contestable step is whether report tracks appearance (U3).
+
+candidate: S2
+claim: 0.95 | 1 | Scattering by air molecules scales roughly as 1/λ⁴, favoring short wavelengths.
+claim: 0.85 | 4 | Molecular scattering, rather than aerosol scattering, dominates clear-sky light.
+doubt_note: stands undisturbed for clean air; weaker under haze (S7).
+
+candidate: S3
+claim: 0.90 | 1 | Measured clear-sky radiance is shifted toward short wavelengths relative to direct sunlight.
+claim: 0.80 | 6 | Its chromaticity falls in the region standard observers call blue.
+doubt_note: holds with qualification: it depends on the standard-observer model fitting real viewers.
+
+candidate: S4
+claim: 0.85 | 1 | Sunlight carries less violet than blue, and the eye is much less sensitive to violet.
+claim: 0.75 | 4 | Cone responses to skylight's spectrum yield a desaturated blue percept rather than violet.
+doubt_note: holds with qualification: the step from physiology to percept is modeled, not observed directly.
+
+candidate: S5
+claim: 0.95 | 1 | Rayleigh scattering is stronger at violet than at blue.
+claim: 0.25 | 2 | The sky's color is fixed by where its scattered spectrum is strongest, not by how it looks.
+doubt_note: stalls in this framing: the criterion is about appearance.
+
+candidate: S6
+claim: 0.90 | 1 | Near the horizon, longer paths and multiple scattering desaturate skylight toward white.
+claim: 0.45 | 4 | A non-blue band of the clear sky counts against the sky looking blue as people usually see it.
+doubt_note: holds with qualification; turns on U1.
+
+candidate: S7
+claim: 0.80 | 1 | Aerosols and humidity often make cloudless daytime skies pale, gray or whitish in populated regions.
+claim: 0.40 | 2 | Such hazy skies fall within "the clear sky, as people usually see it".
+doubt_note: holds with qualification; turns on U2, and its frequency is a gap (U4).
+
+candidate: S8
+claim: 0.95 | 1 | At sunrise and sunset the sky shows orange, red and pink.
+claim: 0.20 | 2 | Those times fall within "by day" as the criterion uses it.
+doubt_note: stalls in this framing: "by day" most naturally means full daylight.
+
+candidate: S9
+claim: 0.85 | 5 | Some languages and historical texts do not single out the sky with a distinct "blue" term.
+claim: 0.30 | 3 | Lacking a distinct term means the sky does not look blue to those speakers, rather than being named differently.
+doubt_note: fails under scrutiny as a strong claim; survives only in weak forms (U3).
+
+candidate: S10
+claim: 0.70 | 5 | People with tritan defects, and many with yellowed lenses, do not experience skylight as the blue typical viewers report.
+doubt_note: holds with qualification: what such viewers experience is inferred, not directly reported.
+
+candidate: S11
+claim: 0.70 | 1 | The sky's blueness is not intrinsic to the atmosphere but depends on scattering and on perceivers.
+claim: 0.15 | 2 | Lack of intrinsic color counts against the sky looking blue.
+doubt_note: stalls in this framing: appearance is exactly what the criterion asks about.
+
+open: U1
+type: unsettled reading or contrast
+question: Under the criterion, does "the clear sky looks blue" require its whole visible extent to look blue, or only its predominant appearance overhead and away from the horizon?
+concerns: S6
+reason: Settled the strict way, the pale horizon band would count heavily against the primary; settled the loose way, it would barely matter. Either answer moves the primary partway.
+band: some
+weight: 0.35
+
+open: U2
+type: unsettled reading or contrast
+question: Do pale or gray cloudless skies under haze fall within "the clear sky, as people usually see it"?
+concerns: S7
+reason: Settled inclusively, hazy days in populated regions would weigh modestly against the primary; settled exclusively, S7 nearly drops out. Kept apart from U1 because it concerns the state of the air, not a part of the sky.
+band: weak
+weight: 0.25
+
+open: U3
+type: gap
+question: Do speakers of languages without a distinct "blue" term see the clear sky with the same appearance others call blue? No listed secondary supplies perceptual, rather than lexical, evidence.
+concerns: S1, S9
+reason: Settled against a shared appearance, "as people usually see it" would be modestly weakened; settled for it, the primary barely moves.
+band: weak
+weight: 0.20
+
+open: U4
+type: gap
+question: How often are cloudless daytime skies over populated regions pale or hazy rather than plainly blue? No listed secondary gives frequency data.
+concerns: S7, S1
+reason: If hazy skies count (U2), their frequency decides how much they weigh against "as people usually see it". Kept apart from U2, which asks whether they count at all.
+band: weak
+weight: 0.15
+END LOOK BLOCK 2B
+
+BEGIN LOOK BLOCK 4
+yield: Mostly settled
+yield_reason: What the kept secondaries establish (E 3.73 over m 11) clearly outweighs what stays open (O 0.95 over p 4); θ is 0.203, below a quarter. The four open questions are weak to moderate, and none gates most of the kept secondaries. Mostly settled describes how this look came out: little of its weight is left open. It does not decide the question.
+summary_note: Engagement is low because seven of the eleven kept secondaries bear only weakly, and the mean averages them with four strong ones; that figure describes how strongly the list engages the primary, not whether the primary holds. Most of the established bearing runs for the primary. What stays open concerns the scope of the criterion (the whole sky or its predominant look; hazy days or only clear ones), how often skies are hazy, and one perceptual gap.
+take_bears: Four independent lines hold the primary up: human report (S1, 0.85), scattering physics (S2, 0.70), colorimetric measurement (S3, 0.70) and the visual response to skylight (S4, 0.55). Seven objections push against it, all weakly under this criterion; three of them (the violet spectrum, twilight, the metaphysics of color) bear only under another reading. The engagement score of 0.411 (low) reflects the many weak objections; it is engagement, not proof.
+take_open: The heaviest open question is whether the criterion asks about the whole sky or its predominant look (U1, 0.35). The others ask whether hazy skies count (U2, 0.25), whether people without a word for blue see the sky the same way (U3, 0.20), and how often skies are hazy where people live (U4, 0.15). θ is 0.203. Nothing was set aside, so there is no leftover.
+take_claims: Overall claim stability is 0.364, but a claim's Stab is below 0.20, so the lowest Stabᵢ comes first: 0.15 (S11, the claim that lacking intrinsic color counts against looking blue). There are 6 Shaky claims, every one of them the bridge from a solid fact to the verdict on the side against. The shaky share is 0.239 of E (against 0.89; for 0.00).
+take_recap: The yield is Mostly settled, with a combined score of 0.572 and θ 0.203. The tally favors for (2.80) over against (0.93), and they are not close; the shaky share is below one half. The look left little open. Whether the sky is blue, in any sense the criterion does not name, is the reader's judgment.
+decide_accept: Accept for now would mean taking the clear daytime sky to look blue to most people, with the horizon, haze and naming questions kept as qualifications.
+decide_again: Look again would mean settling how much of the sky the criterion covers (U1) and finding perceptual and frequency evidence (U3, U4), then running the look again.
+decide_down: Put it down would mean leaving this look as recorded and turning to something else.
+next_step: Rerun the same primary under the same criterion to see which judgments hold.
+closing: This look recorded eleven kept secondaries bearing on "The sky is blue.": four supports from report, physics, measurement and perception, three of them strong, and seven weak objections, three of them under other readings. Nothing was set aside. What stays open is how much of the sky, and which skies, the criterion covers, with two gaps, one perceptual and one about frequency; the edge, which no look exhausts, is acknowledged as a limit.
+END LOOK BLOCK 4

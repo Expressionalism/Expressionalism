@@ -1,0 +1,318 @@
+BEGIN LOOK BLOCK 1
+primary: This sentence is false.
+primary_record: full text as supplied
+media: none (text)
+tools_used: none; no retrieval was made, so every named source is from memory and marked unretrieved
+data_type: linguistic
+data_type_reason: a self-referring sentence read for what it says of itself
+holding_up_means: giving reason to think the sentence is true
+pushing_against_means: giving reason to think it is not true
+other_readings: the strengthened liar ("This sentence is not true"); the sentence read as a token in one context rather than as a type
+options: none
+extended: off
+tau: 0.001
+anchors: default
+rerun: none
+coverage_for: Looked for what would give reason to think the sentence is true. Only a few lines came forward: the second half of the classical derivation, dialetheism (which also pushes against), the revenge argument, and the broad ordinary sense of "false".
+coverage_against: Looked for what would give reason to think it is not true. Seven rival accounts came forward, each concluding that the sentence is not true for a different reason. The list is one-sided against and is reported as such; nothing was invented to balance it.
+equity: The candidates come almost entirely from Western analytic and medieval Latin logic. Obvious gaps: Field's paracomplete theory; substructural approaches (contraction-free or non-transitive logics); Gaifman's pointer semantics; the Buddhist catuṣkoṭi, with its "both" and "neither" corners; Mohist discussion of self-refuting sayings; and evidence on how speakers actually judge such sentences.
+narrowed: none
+counting_convention: One row per distinct argument or theoretical response, grouped by shared mechanism rather than by author. The classical derivation is split into its two halves (S1, S2), because they bear in opposite directions and may not be merged. A theorem and the view it motivates share a row (Tarski's undefinability theorem in S4). S3 joins Kripke's groundedness construction with later gap theorists; S4 joins Tarski's hierarchy with Russell's types; S6 joins the views on which the sentence expresses no proposition; S7 joins the contextualist accounts; S9 joins Bradwardine, Buridan and Prior. Considerations that bear only on another row's required claims (the diagonal lemma, explosion) enter as doubts, not as rows.
+left_off: none
+
+candidate: S1
+statement: Suppose the sentence is true. Then things are as it says, so it is false, and what is false is not true. So if it is true it is not true, and by reductio it is not true.
+source: The standard derivation in every treatment of the liar since Eubulides; the reasoning the primary itself invites.
+from_memory: yes
+draft_claims: The truth schema holds here; "this sentence" refers to itself; what is false is not true; reductio holds.
+
+candidate: S2
+statement: Suppose the sentence is not true. Since every declarative sentence is true or false, it is false. But being false is just what it says of itself, so it is true. By reductio, it is true.
+source: The converse half of the standard derivation.
+from_memory: yes
+draft_claims: The truth schema holds here; bivalence holds for this sentence; "this sentence" refers to itself; reductio holds.
+
+candidate: S3
+statement: Truth is fixed by a grounded process that starts from sentences not about truth. The liar never gets grounded, so it is neither true nor false, and therefore not true.
+source: Kripke's "Outline of a Theory of Truth" and later gap theorists.
+from_memory: yes
+draft_claims: A grounded construction models English "true"; this sentence is neither true nor false; the verdict can be stated without regenerating paradox.
+
+candidate: S4
+statement: No consistent language can contain its own truth predicate. Truth and falsity must be stratified, so a sentence cannot call itself false at its own level and is not a true sentence at any level.
+source: Tarski's hierarchy of languages and Russell's theory of types.
+from_memory: yes
+draft_claims: Tarski's undefinability theorem; English "true" and "false" are implicitly level-indexed.
+
+candidate: S5
+statement: The liar is a true contradiction: it is both true and false, and so also not true. The correct logic is paraconsistent, so this does not make everything follow.
+source: Dialetheism (Priest, In Contradiction; the logic LP).
+from_memory: yes
+draft_claims: Some contradictions are true and this is one; the correct logic is paraconsistent; the truth schema holds without restriction.
+
+candidate: S6
+statement: Though grammatical, the sentence fails to make a statement. Its self-reference is viciously circular, so it expresses no proposition, and with nothing to be true it is not true.
+source: The family of "no-proposition" and failure-to-state responses.
+from_memory: yes
+draft_claims: The sentence expresses no proposition; what expresses no proposition is not true; the view can state its verdict without revenge.
+
+candidate: S7
+statement: "True" and "false" are context-sensitive. In the context of its utterance the sentence is not true; when we reflect and say so, the context has shifted, and our claim is true.
+source: Contextualist accounts (Burge, Simmons, Barwise and Etchemendy).
+from_memory: yes
+draft_claims: "True" and "false" are context-sensitive; a principled shift of context occurs.
+
+candidate: S8
+statement: Truth is a circular concept, defined by revision rules. Under revision the liar's value flips forever and never stabilizes, so it is pathological and not categorically true.
+source: Gupta and Belnap's revision theory of truth.
+from_memory: yes
+draft_claims: Truth is fixed by revision sequences; failing to stabilize counts as not true.
+
+candidate: S9
+statement: Every sentence implicitly signifies its own truth along with what it says. The liar therefore signifies both that it is true and that it is false. Both cannot obtain, so it is simply false, and not true, with no paradox.
+source: Bradwardine, Buridan and Prior, revived by Read.
+from_memory: yes
+draft_claims: Every sentence signifies its own truth; a sentence is true only if all it signifies obtains; its falsity does not make it true.
+
+candidate: S10
+statement: Any consistent verdict that the liar is "not true" can be turned into a new liar ("This sentence is not true") that the verdict cannot handle. So "not true" cannot be stably asserted, and the case against the sentence's truth collapses.
+source: The revenge, or strengthened-liar, problem, pressed especially by dialetheists.
+from_memory: yes
+draft_claims: Every consistent verdict faces a strengthened liar; undermining "not true" gives reason for "true".
+
+candidate: S11
+statement: In ordinary English, "false" is often used broadly to mean "not true". Read that way, if the sentence fails to be true by any route (false, gappy or ungrounded), what it says of itself holds, which gives reason to think it is true.
+source: Ordinary-language usage of "false", and the rebound the strengthened liar exploits.
+from_memory: no
+draft_claims: Ordinary "false" often means "not true"; read that way, failing to be true makes what the sentence says hold.
+END LOOK BLOCK 1
+
+BEGIN LOOK BLOCK 2A
+merge: none
+kept_apart: S1, S2 | The two halves of the classical derivation bear in opposite directions and may not be merged.
+kept_apart: S10, S11 | S10 is a general argument that no "not true" verdict can be stably asserted; S11 is a reading of the word "false" in this sentence.
+
+candidate: S1
+move: If it holds, supposing truth yields untruth, which alone would settle that the sentence is not true; near the top because it reaches the criterion's exact terms with no further step.
+band: strong
+traction: 0.90
+polarity: The sentence says of itself that it is false, so a secondary concluding that it is not true pushes against it, even though that agrees with what the sentence says: against.
+direction: against
+directness_reason: It addresses exactly what the sentence says of itself.
+directness: 0.95
+another_reading: no
+
+candidate: S2
+move: If it holds, supposing untruth yields truth, which alone would settle that the sentence is true; placed with S1 for the same reason.
+band: strong
+traction: 0.90
+polarity: It concludes that the sentence is true: for.
+direction: for
+directness_reason: It addresses exactly what the sentence says of itself.
+directness: 0.95
+another_reading: no
+
+candidate: S3
+move: If it holds, the sentence lacks a truth value and so is not true, settling the matter against; set below S1 because on the construction itself that verdict is drawn from outside the language described.
+band: strong
+traction: 0.80
+polarity: It concludes that the sentence is not true: against.
+direction: against
+directness_reason: It assigns the sentence a status directly, through a general theory of truth.
+directness: 0.85
+another_reading: no
+
+candidate: S4
+move: If it holds, the sentence cannot consistently ascribe falsity to itself, moving it partway toward "not true"; only partway, because the hierarchy concerns regimented languages and Tarski treated ordinary language as inconsistent rather than stratified.
+band: some
+traction: 0.60
+polarity: It concludes that the sentence is not a true sentence at any level: against.
+direction: against
+directness_reason: It reaches the sentence through the structure of its language.
+directness: 0.60
+another_reading: no
+
+candidate: S5
+move: If it holds, the sentence is true (settling the question for) and also not true (settling it against); just below S1 and S2 because reading "false" as carrying "not true" takes an extra step inside the view.
+band: strong
+traction: 0.85
+polarity: It holds the sentence both true and not true: both.
+direction: both
+directness_reason: It addresses the sentence's value directly.
+directness: 0.90
+another_reading: no
+
+candidate: S6
+move: If it holds, there is no truth-bearer, so the sentence is not true, a large move against; lower than S3 because "not true" here means "not a truth-bearer", which the criterion covers only in its broad sense.
+band: strong
+traction: 0.75
+polarity: It concludes that the sentence is not true: against.
+direction: against
+directness_reason: It addresses whether the sentence says anything rather than what it says.
+directness: 0.75
+another_reading: no
+
+candidate: S7
+move: If it holds, the sentence is not true in its own context, though a reflective use says something true; this moves its standing partway, because the verdict is relative to context.
+band: some
+traction: 0.55
+polarity: It concludes that the sentence is not true in its context: against.
+direction: against
+directness_reason: It addresses the sentence only as relativized to contexts.
+directness: 0.65
+another_reading: no
+
+candidate: S8
+move: If it holds, the sentence is never stably true, moving it partway against; not fully, since the view's own verdict is "pathological" rather than flatly "not true".
+band: some
+traction: 0.58
+polarity: It concludes that the sentence is not stably true: against.
+direction: against
+directness_reason: It addresses the sentence's behavior under revision rather than one fixed value.
+directness: 0.70
+another_reading: no
+
+candidate: S9
+move: If it holds, the sentence is false and hence not true, settling the matter against; placed with S3 because it needs an added theory of implicit content to reach the verdict.
+band: strong
+traction: 0.80
+polarity: It concludes that the sentence is simply false: against.
+direction: against
+directness_reason: It addresses the sentence's content directly, adding the implicit part.
+directness: 0.85
+another_reading: no
+
+candidate: S10
+move: If it holds, the main routes to "not true" cannot be stably asserted, which barely moves the sentence toward true; weak because it removes support for "not true" rather than supplying reason for "true".
+band: weak
+traction: 0.22
+polarity: It undermines the case against the sentence's truth: for.
+direction: for
+directness_reason: It bears through a side issue, whether verdicts can be asserted.
+directness: 0.30
+another_reading: no
+
+candidate: S11
+move: If it holds, a failure to be true would make what the sentence says hold, which moves the sentence partway toward true; only partway, because it turns on one reading of one word.
+band: some
+traction: 0.40
+polarity: It gives a route by which the sentence comes out true: for.
+direction: for
+directness_reason: Partial: it addresses the sentence through the sense of its key word.
+directness: 0.55
+another_reading: no
+END LOOK BLOCK 2A
+
+BEGIN LOOK BLOCK 2B
+adequacy: Eleven considerations drawn from the main logical and philosophical responses to the liar, all from memory. The list is thin on non-Western traditions, on substructural and paracomplete logics, and on evidence about how English "true" and "false" are used.
+
+candidate: S1
+claim: 0.55 | 4 | The truth schema holds here: the sentence is true if and only if it is false.
+claim: 0.80 | 1 | "This sentence" refers to the sentence itself.
+claim: 0.75 | 2 | What is false is not true.
+claim: 0.70 | 7 | Reductio holds: from "if true, then not true", infer "not true".
+doubt_note: holds with qualification: the truth schema is the premise most accounts give up (U1).
+
+candidate: S2
+claim: 0.55 | 4 | The truth schema holds here.
+claim: 0.45 | 2 | Bivalence holds for this sentence: if it is not true, it is false.
+claim: 0.80 | 1 | "This sentence" refers to the sentence itself.
+claim: 0.70 | 7 | Reductio holds: from "if not true, then true", infer "true".
+doubt_note: stalls in this framing: bivalence is exactly what gap theories deny (U1).
+
+candidate: S3
+claim: 0.60 | 1 | A grounded fixed-point construction models how "true" works in English.
+claim: 0.55 | 2 | Some declaratives are neither true nor false, and this is one.
+claim: 0.40 | 4 | The verdict "not true" can be stated about the sentence without regenerating paradox.
+doubt_note: stalls in this framing: revenge presses on the verdict (U2).
+
+candidate: S4
+claim: 0.95 | 7 | No consistent classical language with enough self-reference defines its own truth satisfying every instance of the truth schema.
+claim: 0.35 | 4 | English "true" and "false" are implicitly level-indexed, so this "false" cannot apply to the sentence itself.
+doubt_note: the theorem stands undisturbed; its application to English is doubtful (U3).
+
+candidate: S5
+claim: 0.25 | 2 | Some contradictions are true, and this sentence is both true and false.
+claim: 0.55 | 7 | The correct logic is paraconsistent, so a true contradiction does not make everything follow.
+claim: 0.55 | 4 | The truth schema holds without restriction.
+doubt_note: a minority view; stalls in this framing (U1).
+
+candidate: S6
+claim: 0.40 | 1 | A grammatical declarative of meaningful words can fail to express a proposition through circularity, and this one does.
+claim: 0.80 | 3 | What expresses no proposition is not true.
+claim: 0.35 | 4 | The view can state its own verdict without revenge.
+doubt_note: stalls in this framing: revenge presses on the verdict (U2).
+
+candidate: S7
+claim: 0.45 | 5 | "True" and "false" are context-sensitive, with extensions that shift between utterance and reflection.
+claim: 0.50 | 4 | A principled shift of context occurs between the sentence and the reflective verdict on it.
+doubt_note: holds with qualification; how English works is open (U3).
+
+candidate: S8
+claim: 0.55 | 1 | Truth is a circular concept whose extension is fixed by revision sequences.
+claim: 0.60 | 3 | Failing to stabilize as true counts as "not true" in the criterion's sense.
+doubt_note: holds with qualification.
+
+candidate: S9
+claim: 0.30 | 1 | Every sentence implicitly signifies its own truth.
+claim: 0.65 | 3 | A sentence is true only if everything it signifies obtains.
+claim: 0.50 | 7 | Calling the sentence false does not make it true, since its truth requires more than its falsity.
+doubt_note: fails under scrutiny for most current views: the implicit-truth premise is rarely granted.
+
+candidate: S10
+claim: 0.60 | 4 | Every consistent "not true" verdict on a liar can be turned into a strengthened liar the verdict cannot handle.
+claim: 0.30 | 3 | Undermining the assertibility of "not true" gives reason to think the sentence is true, not merely unsettled.
+doubt_note: stalls in this framing: undermining one answer is not support for the other.
+
+candidate: S11
+claim: 0.70 | 8 | In ordinary English "false" is often used broadly, to mean "not true".
+claim: 0.45 | 3 | Read that way, the sentence's failing to be true makes what it says hold, and so makes it true.
+doubt_note: stalls in this framing: whether the sentence's "false" is the broad sense is open (U4).
+
+open: U1
+type: clash
+question: Do both classical derivations stand, as dialetheism holds? Or does one of their premises fail, and if so which: the truth schema (S4, S7, S9), bivalence (S3, S8), the sentence's expressing a proposition (S6), or the reductio step?
+concerns: S1, S2, S3, S4, S5, S6, S7, S8, S9
+reason: Settling it would decide which kept secondaries hold, and so whether the sentence is true, not true, or both. It joins the clash between S1 and S2 with the clash between S5 and the accounts that deny a true contradiction.
+band: strong
+weight: 0.90
+
+open: U2
+type: unsettled reading or contrast
+question: Can a verdict of "not true" on this sentence be stably asserted in the language the sentence belongs to, or does revenge defeat it?
+concerns: S10, S3, S6
+reason: If it cannot, the gap and no-proposition routes to "not true" lose their footing and the standing moves partway; if it can, they stand. Kept apart from U1 because revenge could be settled without settling which premise fails.
+band: some
+weight: 0.55
+
+open: U3
+type: gap
+question: Do English speakers' uses of "true" and "false" behave as implicitly level-indexed or as context-shifting? No listed secondary supplies linguistic evidence.
+concerns: S4, S7
+reason: Settling it would decide whether S4 and S7 apply to the English sentence; only a small move, since other routes to "not true" remain.
+band: weak
+weight: 0.30
+
+open: U4
+type: unsettled reading or contrast
+question: Does "false" in the sentence mean strictly false, leaving room for gaps and failed propositions, or broadly "not true", which turns every failure to be true into a rebound to truth?
+concerns: S11, S3, S6
+reason: Settled the strict way, S11 drops out and the gap and no-proposition accounts stand; settled the broad way, those accounts face the rebound directly. Kept apart from U2, which asks about any verdict in any wording.
+band: some
+weight: 0.45
+END LOOK BLOCK 2B
+
+BEGIN LOOK BLOCK 4
+yield: Mostly open
+yield_reason: What the kept secondaries establish (E 7.35 over m 11) clearly exceeds what stays open (O 2.20 over p 4); θ is 0.230, below a quarter, so Mostly open needs a structural reason, and there is one. A single gating open question, U1 (0.90), asks which premise of the classical derivation fails, and nine of the eleven kept secondaries (S1 to S9) are rival answers to it or depend on it: they cannot all hold, and until U1 is settled the established bearing does not add up to a reading. A runner could reasonably declare Partly settled instead and say why; Mostly settled would hide the gating question.
+summary_note: The kept secondaries engage the sentence closely and strongly (moderate engagement, 0.694), and most of that bearing pushes against its being true. But they are rival accounts that cannot all hold, most of them rest on doubtful claims, and one open question decides between them.
+take_bears: Seven accounts push against the sentence's truth, each for a different reason: the first half of the classical derivation (S1, 0.90), groundedness (S3, 0.80), implicit signification (S9, 0.80), failure to express a proposition (S6, 0.75), revision (S8, 0.58), stratification (S4, 0.60) and context (S7, 0.55). Three hold it up: the second half of the derivation (S2, 0.90), the broad sense of "false" (S11, 0.40) and revenge (S10, 0.22). Dialetheism (S5, 0.85) holds it both true and not true. The engagement score of 0.694 (moderate) says these accounts address the sentence squarely and strongly; it says nothing about which of them is right.
+take_open: One question dominates: which premise of the classical derivation fails, if any (U1, 0.90). The others are whether a verdict of "not true" can be stably asserted (U2, 0.55), what "false" means in the sentence (U4, 0.45), and how English "true" and "false" actually behave (U3, 0.30). θ is 0.230. Nothing was set aside.
+take_claims: Overall claim stability is 0.377; the lowest Stabᵢ is 0.25 (S5, that some contradictions are true). There are 10 Shaky claims, spread across every direction. The shaky share is 0.799 of E: for 1.52, against 3.50, both 0.85. Every account except the first half of the derivation and the revision theory rests on at least one doubtful claim.
+take_recap: The yield is Mostly open, with a combined score of 0.731 and θ 0.230. The tally runs heavily against (4.98) over for (1.52). The shaky share is 0.799 of E, so what is established would be established only if doubtful claims hold: the look does not show that the sentence is not true, only that most of the bearing on it, if it held, would push that way. Low θ and moderate engagement here coexist with an unsettled look, because the established bearing is made of rival answers to one open question.
+decide_accept: Accept for now would mean holding the liar as unresolved, with the question of which premise fails kept in view, rather than adopting any one account.
+decide_again: Look again would mean running the strengthened liar, or running one account at a time as its own primary, to see how each fares on its own terms.
+decide_down: Put it down would mean leaving the paradox here, as most of ordinary life does.
+next_step: Rerun the same primary under the same criterion, ideally with the Contrarian option on, to probe the gaps the equity check names: paracomplete and substructural logics, pointer semantics, the catuṣkoṭi, and Mohist logic.
+closing: This look recorded eleven kept secondaries bearing on the liar: seven rival accounts on which it is not true, three on which it is, and one on which it is both. Nothing was set aside. What stays open is above all which premise of the classical derivation fails, on which nine of the eleven depend; the edge of this sentence, which no look exhausts, is acknowledged as a limit.
+END LOOK BLOCK 4

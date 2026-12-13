@@ -1,0 +1,391 @@
+BEGIN LOOK BLOCK 1
+primary: The kettle clicks off before it boils;
+you always hated waiting for the shriek.
+Two cups on the drainboard, one still wet,
+a spoon left standing in the sugar bowl.
+I count them like a clerk at closing time:
+two cups, one spoon, the radio's low talk
+of rain moving east across three counties,
+the key you didn't take, still on its nail.
+Nothing here is broken. That's the trouble.
+Everything is ready to be used again
+by someone who will reach for it each morning
+and find it where you left it, and keep finding.
+primary_record: full text as supplied; an unpublished poem, so nothing about it could be recalled from elsewhere
+media: none (text)
+tools_used: none; no retrieval was made
+data_type: linguistic
+data_type_reason: a poem read for what its words do
+holding_up_means: giving reason to think the poem succeeds at conveying a loss through an ordinary kitchen inventory without ever naming the loss
+pushing_against_means: giving reason to think it falls short of that
+other_readings: "kitchen inventory" read strictly, as nothing beyond the room
+options: Light Output
+extended: off
+tau: 0.001
+anchors: default
+rerun: none
+coverage_for: Looked for what would show the poem conveying an unnamed loss through its inventory: the cumulative method, the traces of absence, the grammar, the literal restraint, the opening, the clerk simile, the ending, and the radio line came forward.
+coverage_against: Looked for what would show it falling short: the explanatory turn at line 9, stock props, the clerk simile as staging, a muddled first image, and the scope of "kitchen" came forward. One consideration, the poem's indeterminacy between death and departure, cuts both ways.
+equity: The candidates come from close reading, lyric craft criticism, the tradition of the objective correlative, the elegiac motif of the indifferent world, and reader response. Obvious gaps: any evidence of how actual readers take the poem, and traditions of elegy outside English.
+narrowed: none
+counting_convention: One row per distinct consideration. Close-reading points that work through different means (objects, grammar, simile, ending) are kept apart; an objection and the reading it answers are separate rows. S7 joins the poem's unclosed last line with the prosody of its final lines, since both make the same point about an ending that does not close.
+left_off: none
+
+candidate: S1
+statement: The poem is an inventory whose cumulative pressure does the grieving. Each plain object adds weight, so by line 8 the reader feels the absence the list is built around without one abstract word: the method known as the objective correlative.
+source: The lyric-critical tradition of the objective correlative (Eliot, "Hamlet and His Problems") and the workshop principle "show, don't tell". It came forward because the criterion names this method.
+from_memory: yes
+draft_claims: Concrete objects can carry unstated emotion; this poem's objects are charged enough to do so.
+
+candidate: S2
+statement: The details are traces of a second person's interrupted use. Two cups where only one is still wet, and a spoon left standing in the sugar as if someone meant to come back, let the reader infer the missing person from the asymmetry.
+source: Close reading of lines 3, 4 and 6.
+from_memory: no
+draft_claims: The wet cup and standing spoon read as traces of absence; readers infer a missing person, not untidiness.
+
+candidate: S3
+statement: The addressee exists only in the past tense and the negative: "you always hated", "the key you didn't take", "where you left it". The grammar itself carries the absence without stating it.
+source: Grammatical close reading of lines 2, 8 and 12.
+from_memory: no
+draft_claims: Past tense and negation mark the addressee as gone; this conveys loss rather than a temporary absence.
+
+candidate: S4
+statement: The poem meets the restraint condition literally. Nowhere does it say death, leaving, gone, grief or missing; "That's the trouble" names a condition of the room, not the loss.
+source: A literal check of the text against the criterion's "without ever naming".
+from_memory: no
+draft_claims: No line names the loss.
+
+candidate: S5
+statement: The opening enacts the poem's method. The kettle stops before it can shriek, as the poem stops short of crying out, and it brings the absent person in through a preference ("you always hated waiting") rather than a fact.
+source: Close reading of lines 1 and 2.
+from_memory: no
+draft_claims: The opening reads as an emblem of muted grief; the habit detail introduces the addressee as absent.
+
+candidate: S6
+statement: The clerk simile shows grief through behavior. Counting cups and spoons "like a clerk at closing time" is numb, procedural coping, so the inventory becomes the shape of mourning rather than a description of it.
+source: Close reading of line 5.
+from_memory: no
+draft_claims: The simile shows a numbed, procedural state; it reinforces containment rather than distancing the reader.
+
+candidate: S7
+statement: The ending refuses closure. "And keep finding" runs off the line without an object, and the last lines close on unstressed endings ("trouble", "morning", "finding"), so the loss extends into every future morning: grief as repetition, not as an event.
+source: Close reading and prosody of lines 9 to 12; the tradition of open-ended elegiac closure.
+from_memory: no
+draft_claims: "And keep finding" reads as unending repetition; the unresolved ending conveys ongoing loss rather than trailing off.
+
+candidate: S8
+statement: The radio's low talk of rain moving east across three counties sets the small kitchen against an indifferent, continuing world: the old elegiac contrast in which life goes on beside private loss.
+source: The indifferent-world motif in elegy (for example, Auden's "Musée des Beaux Arts"); close reading of lines 6 and 7.
+from_memory: yes
+draft_claims: The radio line reads as an indifferent world; the contrast deepens the loss.
+
+candidate: S9
+statement: The poem breaks its own restraint at the turn. "Nothing here is broken. That's the trouble." and the three lines after it explain what the objects mean, so the reader is told the point rather than left to feel it from the kitchen.
+source: The standard workshop and critical objection to the explanatory turn and the closing statement in contemporary lyric.
+from_memory: no
+draft_claims: Lines 9 to 12 function as explanation; stating the point weakens a poem built on restraint.
+
+candidate: S10
+statement: Empty cups, a key left on its nail and the weather on the radio are stock furniture of the domestic elegy. A reader who has met them many times feels the convention before the grief.
+source: A common critical objection to familiar props in contemporary elegy.
+from_memory: no
+draft_claims: These are conventional props; their familiarity lowers the poem's force.
+
+candidate: S11
+statement: Announcing the count ("I count them like a clerk") and repeating "two cups, one spoon" two lines after introducing them reads as neat staging, which cools the scene's immediacy.
+source: Close reading of lines 3 to 6; the critique of visible artifice in lyric.
+from_memory: no
+draft_claims: The announcement and repetition call attention to artifice; that staging cools the poem enough to impede the loss.
+
+candidate: S12
+statement: The first image is mechanically muddled. An electric kettle clicks off; a stovetop kettle shrieks. A kettle that "clicks off before it boils" and also threatens a shriek mixes the two, and a reader who stalls on it loses the feeling at the start.
+source: The literal mechanics of kettles.
+from_memory: no
+draft_claims: The image mixes two kinds of kettle; the snag would distract a reader.
+
+candidate: S13
+statement: The inventory is not strictly a kitchen inventory. The radio broadcast, the rain across three counties and a key on a nail by the door reach beyond the kitchen.
+source: A literal reading of the criterion's phrase "kitchen inventory".
+from_memory: no
+draft_claims: The key and the radio lie outside the kitchen; "kitchen inventory" is meant strictly.
+
+candidate: S14
+statement: The poem never fixes what the loss is. The key not taken fits someone who left; the past-tense habits fit someone who died. Admirers say this lets the loss stand for loss as such; critics say it blurs what is being conveyed.
+source: Close reading of lines 2, 8 and 12; the recurring debate over indeterminacy in lyric.
+from_memory: no
+draft_claims: The text supports both readings; the indeterminacy affects how well a loss is conveyed.
+END LOOK BLOCK 1
+
+BEGIN LOOK BLOCK 2A
+merge: none
+kept_apart: S6, S11 | They read the same lines in opposite directions: as numbed coping, and as staging. The dispute between them is open question U3.
+kept_apart: S7, S9 | One reads the last lines as enacting the loss, the other as explaining it; the dispute is open question U1.
+
+candidate: S1
+move: If the cumulative inventory carries the loss, that alone goes most of the way to the success the criterion describes; it does not by itself secure the "never naming" clause.
+band: strong
+traction: 0.72
+polarity: It shows the method succeeding: for.
+direction: for
+directness_reason: It addresses the criterion's named method directly.
+directness: 0.85
+another_reading: no
+
+candidate: S2
+move: If these traces register as someone's absence, the conveyance largely works at the level of detail, moving the poem's standing well toward success without settling it.
+band: some
+traction: 0.62
+polarity: It shows the inventory carrying an absence: for.
+direction: for
+directness_reason: It addresses the inventory's particulars as the vehicle of the loss.
+directness: 0.80
+another_reading: no
+
+candidate: S3
+move: If the grammar marks the addressee as gone, that alone moves the poem well toward conveying an unnamed loss.
+band: some
+traction: 0.58
+polarity: It shows the loss carried without being named: for.
+direction: for
+directness_reason: It addresses how the loss is conveyed, though through syntax rather than the objects.
+directness: 0.75
+another_reading: no
+
+candidate: S4
+move: If it holds, it secures the "without naming" half of the criterion but says nothing about whether the loss is conveyed, so it moves the standing partway.
+band: some
+traction: 0.50
+polarity: It confirms one clause of the criterion: for.
+direction: for
+directness_reason: It addresses one explicit clause of the criterion exactly.
+directness: 0.90
+another_reading: no
+
+candidate: S5
+move: If the opening works this way, it moves the poem partway toward success by establishing restraint and absence at once.
+band: some
+traction: 0.42
+polarity: It shows the method at work from the first line: for.
+direction: for
+directness_reason: It addresses part of the conveyance, the opening image.
+directness: 0.65
+another_reading: no
+
+candidate: S6
+move: If the simile works this way, it moves the poem partway toward conveying grief through the act of inventory itself.
+band: some
+traction: 0.45
+polarity: It shows grief enacted rather than stated: for.
+direction: for
+directness_reason: It addresses the inventory as method, at one point in the poem.
+directness: 0.75
+another_reading: no
+
+candidate: S7
+move: If the ending enacts unending loss, it moves the poem's standing partway, and answers part of S9.
+band: some
+traction: 0.50
+polarity: It shows the ending conveying loss without naming it: for.
+direction: for
+directness_reason: It addresses how the loss is conveyed at the poem's close.
+directness: 0.70
+another_reading: no
+
+candidate: S8
+move: If the line deepens the loss, it would only slightly move how the poem stands, since it is one subordinate detail.
+band: weak
+traction: 0.28
+polarity: It shows a detail deepening the unnamed loss: for.
+direction: for
+directness_reason: It addresses part of the inventory through an indirect contrast.
+directness: 0.45
+another_reading: no
+
+candidate: S9
+move: If the closing lines explain rather than enact, the poem falls partway short of conveying the loss through inventory alone, though lines 1 to 8 still stand.
+band: some
+traction: 0.50
+polarity: It shows the poem leaving its method: against.
+direction: against
+directness_reason: It addresses the poem's success at its stated method in its last third.
+directness: 0.85
+another_reading: no
+
+candidate: S10
+move: If the props read as merely stock, the poem's force at conveying the loss is moderately reduced, though not undone.
+band: some
+traction: 0.38
+polarity: It says the inventory works through convention rather than freshly: against.
+direction: against
+directness_reason: It addresses the inventory's freshness, part of whether the method succeeds.
+directness: 0.60
+another_reading: no
+
+candidate: S11
+move: If the staging cools the scene, it barely moves the poem's overall standing, since it touches two lines of twelve.
+band: weak
+traction: 0.22
+polarity: It says the delivery distances the reader from the loss: against.
+direction: against
+directness_reason: It addresses the delivery of lines 3 to 6, not the poem as a whole.
+directness: 0.55
+another_reading: no
+
+candidate: S12
+move: Even if the image is muddled, that would barely move how the poem conveys the loss.
+band: weak
+traction: 0.06
+polarity: It says the first image distracts: against.
+direction: against
+directness_reason: It bears through a side issue, appliance mechanics.
+directness: 0.30
+another_reading: no
+
+candidate: S13
+move: Under this criterion, even if it holds it would barely move the poem's standing.
+band: weak
+traction: 0.05
+polarity: It says the poem does not keep to a kitchen inventory: against.
+direction: against
+directness_reason: It bears through a side issue of scope.
+directness: 0.35
+another_reading: yes: "kitchen inventory" read strictly, as nothing beyond the room
+
+candidate: S14
+move: Whichever way it is taken, the criterion asks only that a loss be conveyed, so this barely moves the poem's standing in either direction.
+band: weak
+traction: 0.18
+polarity: It strengthens the poem on one reading and blurs it on another: both.
+direction: both
+directness_reason: It addresses part of what is conveyed, its specificity.
+directness: 0.45
+another_reading: no
+END LOOK BLOCK 2A
+
+BEGIN LOOK BLOCK 2B
+adequacy: Fourteen considerations from close reading and lyric criticism serve a criterion about the poem's method well. No evidence of how actual readers take the poem was available, so every judgment of effect is the runner's own.
+
+candidate: S1
+claim: 0.90 | 3 | Concrete domestic objects can carry unstated emotion in lyric.
+claim: 0.70 | 5 | This poem's objects are specific and charged enough to carry it here.
+doubt_note: holds with qualification: depends on the reader (U4).
+
+candidate: S2
+claim: 0.75 | 3 | The wet cup and the standing spoon read as traces of someone's absence.
+claim: 0.65 | 5 | Readers infer an absent second person from them, not mere untidiness.
+doubt_note: holds with qualification: there is no reception evidence (U4).
+
+candidate: S3
+claim: 0.80 | 4 | The past tense and negation mark the addressee as gone.
+claim: 0.65 | 2 | This marking conveys loss rather than a temporary absence such as an errand.
+doubt_note: holds with qualification: "you always hated" leans toward loss, but the key line alone fits an errand.
+
+candidate: S4
+claim: 0.75 | 1 | No line names the loss; "That's the trouble" names a condition, not the loss.
+doubt_note: holds with qualification: some readers would count "the trouble" as an oblique naming.
+
+candidate: S5
+claim: 0.55 | 3 | The opening reads as an emblem of muted grief.
+claim: 0.75 | 4 | The habit detail introduces the addressee as absent.
+doubt_note: holds with qualification: a reader may take the opening as scene-setting only.
+
+candidate: S6
+claim: 0.70 | 3 | The simile characterizes the speaker's numbed, procedural state.
+claim: 0.60 | 6 | It reinforces containment rather than distancing the reader from the loss.
+doubt_note: holds with qualification: contested by S11 (U3).
+
+candidate: S7
+claim: 0.80 | 4 | "And keep finding" reads as unending repetition.
+claim: 0.70 | 7 | The unresolved ending conveys ongoing loss rather than merely trailing off.
+doubt_note: holds with qualification: depends on U1.
+
+candidate: S8
+claim: 0.60 | 8 | The radio line reads as an indifferent, continuing world.
+claim: 0.55 | 4 | The contrast deepens the conveyed loss rather than diluting the inventory.
+doubt_note: holds with qualification: the line can also read as plain atmosphere.
+
+candidate: S9
+claim: 0.60 | 4 | Lines 9 to 12 function as explanatory statement rather than further image.
+claim: 0.55 | 6 | Explicit statement of the point weakens a poem built on restraint.
+doubt_note: contested: lines 10 to 12 are also concrete (reaching, finding); see U1.
+
+candidate: S10
+claim: 0.75 | 2 | Cups, keys on nails and radio weather are conventional props of contemporary elegy.
+claim: 0.40 | 6 | Their familiarity lowers this poem's force rather than being redeemed by its particular details.
+doubt_note: stalls in this framing: the particular details (S2) cut against it; see U2.
+
+candidate: S11
+claim: 0.62 | 4 | Announcing the count and repeating "two cups, one spoon" call attention to artifice.
+claim: 0.44 | 5 | That staging cools the poem enough to impede conveying the loss.
+doubt_note: doubtful: deliberate repetition in grief often reads as numbness, not artifice; see U3.
+
+candidate: S12
+claim: 0.35 | 2 | The image mixes electric and stovetop kettle mechanics inconsistently.
+claim: 0.40 | 5 | Such a snag would distract a reader from the loss.
+doubt_note: fails under scrutiny for many readers: some electric kettles do click off before the boil, and "shriek" can name the roar near it.
+
+candidate: S13
+claim: 0.30 | 4 | The key on its nail and the radio lie outside the kitchen.
+claim: 0.30 | 8 | The criterion's "kitchen inventory" is meant strictly, excluding anything beyond the room.
+doubt_note: fails under scrutiny: keys and radios commonly sit in kitchens, and the criterion reads naturally as an ordinary domestic inventory.
+
+candidate: S14
+claim: 0.80 | 2 | The text supports both a death reading and a departure reading.
+claim: 0.50 | 7 | The indeterminacy affects how well the loss is conveyed.
+doubt_note: contested; see U5.
+
+open: U1
+type: unsettled reading or contrast
+question: Do lines 9 to 12 read as a statement that explains the inventory, or as a continuation of it that enacts the loss?
+concerns: S9, S7, S4
+reason: Settling it decides how far the poem keeps to conveyance without statement in its last third, which moves its standing partway.
+band: some
+weight: 0.50
+
+open: U2
+type: unsettled reading or contrast
+question: Are the poem's familiar props redeemed by their particular details (the one wet cup, the standing spoon), or do they read as stock?
+concerns: S10, S2
+reason: Settling it would change whether the inventory conveys the loss freshly or through convention.
+band: weak
+weight: 0.30
+
+open: U3
+type: clash
+question: Does the clerk simile, with the repeated count, register as numbed containment (S6) or as staging that cools the scene (S11)? Both cannot hold, and close reading alone does not settle which does.
+concerns: S6, S11
+reason: Settling it decides whether the poem's central figure carries the loss or distances it.
+band: weak
+weight: 0.25
+
+open: U4
+type: gap
+question: How do readers meeting the poem cold actually take it: do they infer a loss at all, rather than an untidy morning, and at which line?
+concerns: S1, S2, S3
+reason: Conveying a loss is partly a matter of uptake, and no listed secondary supplies evidence of it.
+band: some
+weight: 0.45
+
+open: U5
+type: unsettled reading or contrast
+question: Does the poem's indeterminacy between death and departure strengthen or blur what it conveys?
+concerns: S14
+reason: Settling it would only slightly move the standing, since the criterion asks only that a loss be conveyed.
+band: weak
+weight: 0.15
+END LOOK BLOCK 2B
+
+BEGIN LOOK BLOCK 4
+yield: Mostly settled
+yield_reason: What the kept secondaries establish (E 5.46 over m 14) clearly outweighs what stays open (O 1.65 over p 5); θ is 0.232, below a quarter. No single open question gates most of the kept bearing: the heaviest, U1 (0.50), concerns whether lines 9 to 12 tell or enact, and it leaves the inventory, the grammar of absence and the opening untouched. E is enlarged partly by the fine division of the side holding the poem up (eight rows), so a runner with a coarser listing could reasonably declare Partly settled.
+summary_note: Engagement is low on average because five kept secondaries bear only weakly; the strong bearing comes from the inventory's cumulative method and its traces of absence. Most of the established bearing runs for the poem, and the chief objection is the explanatory turn at line 9. About a quarter of the look's weight stays open, most of it on how the closing lines read and how readers meeting the poem cold would take it.
+take_bears: Eight considerations hold the poem up, led by the cumulative inventory (S1, 0.72), the traces of a second person's use (S2, 0.62) and the grammar of absence (S3, 0.58); the literal restraint (S4) secures the "never naming" clause. Five push against it, led by the explanatory turn (S9, 0.50) and stock props (S10, 0.38); the kitchen-scope objection (S13) bears only under another reading. The indeterminacy between death and departure (S14) cuts both ways. The engagement score of 0.490 (low) reflects the weak rows; it is engagement, not praise.
+take_open: The heaviest open questions are whether lines 9 to 12 explain or enact (U1, 0.50) and how readers meeting the poem cold take it (U4, 0.45). Smaller ones: whether the props are redeemed by their details (U2, 0.30), whether the clerk simile contains or distances (U3, 0.25), and whether the indeterminacy helps (U5, 0.15). θ is 0.232. Nothing was set aside.
+take_claims: Overall claim stability is 0.512; the lowest Stabᵢ is 0.30 (S13, the strict reading of "kitchen"). There are 6 Shaky claims, all on the side against; the shaky share is 0.130 of E (against 0.71). The objections' doubtful step is always the same kind: that a feature the poem does have (familiar props, a repeated count, a mixed image) actually weakens it.
+take_recap: The yield is Mostly settled, with a combined score of 0.613 and θ 0.232. The tally favors for (4.07) over against (1.21), and they are not close; the shaky share is low. The look left about a quarter of its weight open, mostly on the ending and on uptake. Whether the poem succeeds is the reader's judgment.
+decide_accept: Accept for now would mean taking the poem as conveying an unnamed loss through its inventory, with the ending's turn kept as the live question.
+decide_again: Look again would mean gathering how readers meeting it cold take it (U4) and settling how the last four lines read (U1), then running the look again.
+decide_down: Put it down would mean leaving this look as recorded.
+next_step: Rerun the same primary, ideally by a runner who reads the poem cold, under the same criterion.
+closing: This look recorded fourteen kept secondaries bearing on the poem: strong support from its inventory and grammar of absence, and objections led by the explanatory turn at line 9. Nothing was set aside. What stays open is how the last four lines read and how readers meeting the poem cold take it; the edge of the poem, which no look exhausts, is acknowledged as a limit.
+END LOOK BLOCK 4

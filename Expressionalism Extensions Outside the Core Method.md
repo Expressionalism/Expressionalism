@@ -17,7 +17,7 @@ In the core method, traction is declared by the runner. *The Formal Model* (§B.
 - **(T1) Range.** tᵢ lies in [0, 1].
 - **(T2) Locality.** With a candidate's own inputs held fixed, its traction does not change when another candidate is added or removed. A normalization shared across candidates, such as dividing each candidate's weight by the sum over all candidates, violates T2 and is excluded.
 - **(T3) Direction-neutrality.** Supports and objections of equal bearing strength get equal traction. Direction is recorded separately.
-- **(T4) Disclosure.** Every input, assumption, form, and threshold behaviour is stated before the look begins.
+- **(T4) Disclosure.** Every input, assumption, form, and threshold behavior is stated before the look begins.
 
 ### The hybrid form
 

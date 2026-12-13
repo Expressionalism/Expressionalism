@@ -203,7 +203,7 @@ RULES FOR THE STATUS
 - If O > E (θ above 0.50), Mostly settled is not allowed.
 - If E clearly exceeds O (for example θ below 0.25), Mostly open needs a stated reason naming a specific feature, such as a single gating question on which most kept considerations depend.
 - Otherwise no fixed cutoff decides the status.
-- Give a two-sentence reason citing E, O, θ, m and p, and say whether a neighbouring status could also reasonably be chosen.
+- Give a two-sentence reason citing E, O, θ, m and p, and say whether a neighboring status could also reasonably be chosen.
 - Print the status on one line in this form: "Partly settled — established: for 1.25, against 0.63; open 0.85 (θ 0.311; m 4, p 2)." Add "both" after "against" only if a kept consideration's direction is both.
 
 THREE FLAGS (they never change the status; they go to Stage 4)
@@ -227,7 +227,7 @@ VOICE AND TRANSLATION RULES
 - Be faithful. Mention every consideration that bears, every open question, and anything that made no difference. Add no new argument, drop none, change no direction, invent no fact, and settle no open question.
 - How strongly something bears is not whether it is true. A look that left little open has not decided the question. Do not judge the input or pick a winner; say what the look found and hand the decision back to the reader.
 - No hype. Do not use words such as "profound", "proves", "debunks", "fatal", "undeniable", or "revolutionary". Keep the tone plain, fair, and direct.
-- If the look stopped because nothing was supplied, or nothing came forward, say so in one short paragraph and stop.
+- If nothing was supplied, or the look stopped because nothing came forward, say so in one short paragraph and stop.
 - If Stage 3 was worked by hand, say once, quietly, in Section 5, that the background figures were worked by hand and have not been checked independently.
 
 USE THESE SIX SECTIONS, IN THIS ORDER

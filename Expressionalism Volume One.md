@@ -1,30 +1,28 @@
-# **Expressionalism · Volume One**
-
-## **The Practice**
+# **Volume One: The Practice**
 
 *A shorter account of what shows up when you look*
 
 This short book is Volume One of Expressionalism, and it stands on its own. The Introduction shows the doorway every claim walks through before rival answers split apart. Part 1 says what seems to be in place when you stop to look at something. Part 2 shows how to write one look out on a single page, with a pen. Volumes Two and Three give the longer, technical account: the ideas stated carefully, the same look turned into a full method with numbers, and the strongest objections with the problems that stay open. You do not need them to read or use this one.
 
-## **Introduction: The first door**
+## Introduction: The first door
 
 Two people stand under the same morning sky and watch the sun clear the horizon. Both agree on what they see. Then the split begins: one says the earth is turning; the other says the sun is moving across the sky.
 
 Most arguments do not start over the bright disk in front of everyone. People often agree on almost everything except a few extra assumptions, and end up dividing over the lenses they hold up to the same sky. One person brings forward different facts, reads the same fact another way, or weighs it differently against the claim on the table. Before anyone argues over whether a remark is serious, fair, or settled, a quieter question sits in front of the argument: what are you actually looking at, and what would count for or against it?
 
-### **One doorway, many directions**
+### One doorway, many directions
 
 Philosophy has split at that same threshold for thousands of years. Parmenides held that what is stands unchanging and whole; Heraclitus saw a river you cannot step into twice. Aristotle argued that even denying a basic rule of speech already leans on it; Pyrrho chose to suspend judgment and let competing arguments balance out. Nāgārjuna showed that things arise only in dependence on one another with no fixed core; Laozi pointed to a way that runs without forcing a single name onto it. Kant drew a boundary marking what thought cannot fill in beyond experience; Wittgenstein ended his first book by passing over in silence what cannot be said.
 
 Every one of those thinkers stepped through the same first door before heading down a different road.
 
-### **Even a denial walks through the door**
+### Even a denial walks through the door
 
 Whatever someone claims about the world—that it is matter, mind, a dream, a simulation, or an illusion—the claim shows up through an *expression*: a sentence, a picture, a sign, a feeling, or a thought held steady as one thing. Even saying “nothing is there at all” puts a saying on the table. Even claiming that something is true, or doubting that anything can be known, walks through the same doorway.
 
 This book does not offer a theory of truth, and it does not claim that every expression is true. A false line walks through the same door as a true one. What the door marks is simpler: the moment you speak, defend, or deny anything at all, you are already working through an expression. Pause to hold one steady and weigh what bears on it, and you have begun a *look*. And once a look is put down on a page and examined, it becomes one more expression on the far side of the same door.
 
-### **Why map the doorway—and what it leaves open**
+### Why map the doorway—and what it leaves open
 
 When sharp people look at the same facts and walk away with opposite conclusions, it is easy to fall into one of two bad habits. One is false certainty: picking the side that feels right, gathering what supports it, and treating a strong feeling as a closed case. The other is lazy skepticism: noticing that every side has blind spots, shrugging, and deciding nothing holds together at all.
 
@@ -32,13 +30,17 @@ Mapping the first door cuts cleanly between both. It keeps certainty apart from 
 
 At the same time, stepping through that doorway settles far less than people expect, and this book keeps its boundaries plain:
 
-* **No world-picture.** Expressions need relations to work. Nothing here claims that expressions make the world, or that they are more real than it—and nothing here claims to peek behind the door to settle what exists apart from them. Once you speak about what lies before the door, you have already walked through it.  
-* **No replacement for living.** Most of the time you simply act, feel, build, and move on. Mapping the doorway happens only when you pause to examine something.  
-* **No verdict or rule for how to live.** A look lays out what holds a line up, what pushes against it, and what stays open. What you do next stays with you.  
-* **No promise of completeness.** Whenever you examine a claim, a memory, or a thing in front of you, whatever list you make leaves something out.  
-* **No disguised proofs.** Some points in Part 1 follow from what it means to be one thing at all; one point shows itself when you try to deny it; and four are simply where this book chooses to start. Part 1 marks the difference openly so a reader who starts somewhere else knows exactly where the road forks.
+- **No world-picture.** Expressions need relations to work. Nothing here claims that expressions make the world, or that they are more real than it—and nothing here claims to peek behind the door to settle what exists apart from them. Once you speak about what lies before the door, you have already walked through it.
 
-## **Part 1\. What seems to be the case**
+- **No replacement for living.** Most of the time you simply act, feel, build, and move on. Mapping the doorway happens only when you pause to examine something.
+
+- **No verdict or rule for how to live.** A look lays out what holds a line up, what pushes against it, and what stays open. What you do next stays with you.
+
+- **No promise of completeness.** Whenever you examine a claim, a memory, or a thing in front of you, whatever list you make leaves something out.
+
+- **No disguised proofs.** Some points in Part 1 follow from what it means to be one thing at all; one point shows itself when you try to deny it; and four are simply where this book chooses to start. Part 1 marks the difference openly so a reader who starts somewhere else knows exactly where the road forks.
+
+## Part 1. What seems to be the case
 
 Most of the time nothing extra is required. The cup is for drinking. The car is for going. That way of being with things can stay as it is. This book does not turn living into homework.
 
@@ -46,7 +48,7 @@ Sometimes you pause anyway, and not always with a large question. Sometimes it i
 
 Life goes on either way. Part 1 keeps two questions apart: what seems to be true of the cup simply because it is there, and what belongs only to your look at it. Each section opens by saying which of the two it is under. After that it speaks plainly, and every point comes back to the cup.
 
-### **What “look” means here**
+### What “look” means here
 
 *Look* means you have stopped only living with the thing and started asking how it stands: what holds it up, what pushes against it, and what you cannot settle. A glance is not required. A theory of the universe is not required. People use other words for that moment, such as *knowing*, *analyzing*, or *being certain*. This book will say *look*, then stop announcing the choice.
 
@@ -54,13 +56,13 @@ A moral claim, a proof, a “how do I know,” a “what is it like” can each 
 
 Every look takes judgment: what to look at, what comes to mind, how much each thing matters. This book does not explain what judging is, or what it is in a person, or in anything else, that does the looking or takes anything up as one thing. It starts with the look and stays with what can be put on the page.
 
-### **Something is there**
+### Something is there
 
 *If something is there at all*, a cup or anything else, the first thing involved is simply that: it is there. A cup on the table. A number on a page. A feeling you cannot name yet. Nothing more is assumed. The book does not say what the cup is made of, where it came from, or what it is apart from showing up. It starts with the cup because the cup has already shown up.
 
-Try denying it. Say “nothing is there at all.” The saying, at least, is there. That is the one point in Part 1 that is shown by trying to deny it, and it shows very little: only that something is there, not what. Counting things outside words—a sound, a cup on a table, a feeling you cannot name yet—as single things before anyone pauses to look is a starting choice, not something that denial test proves.
+Try denying it. Say “nothing is there at all.” The saying, at least, is there. This is the first door from the Introduction: even a denial walks through it. That is the one point in Part 1 that is shown by trying to deny it, and it shows very little: only that something is there, not what. Counting things outside words—a sound, a cup on a table, a feeling you cannot name yet—as single things before anyone pauses to look is a starting choice, not something that denial test proves.
 
-### **Once a look has started**
+### Once a look has started
 
 *If you stop to look at the cup*, you do not first have to decide what the world is made of. Matter, mind, God, a simulation, an endless stack of causes: any of those might be true, or none of them. Almost anything could be going on. The look still starts on something already here. A cup on the table. A number on a page.
 
@@ -72,7 +74,7 @@ The look starts in the middle. You have not first chosen what the world is made 
 
 Someone will say: *then you are only describing looking, so you are saying nothing.* This is not a claim that the cup is only a look. It is a claim about what seems to be involved when something is there, what a look needs, and what a look has to leave out.
 
-### **This against that**
+### This against that
 
 *If something is there at all*, it is *this* and not something else. The cup is the cup, and not the table, not the steam, not the word *cup*. That is contrast. To be one thing at all is to stand apart from what it is not. That is not a discovery about cups; it is part of what “one thing” means.
 
@@ -82,7 +84,7 @@ Standing against something is already a relation. To tell the cup apart from the
 
 To stand against the table as its own thing, the cup also has to hold together as one thing: *this* cup. Saying the cup is itself adds nothing new about it; it only says what being one thing already includes. And if you turn away and come back, it has to be the same cup for it to be the one you came back to. That holds whenever something is taken up again. A sound heard once and gone is never met a second time.
 
-### **No look takes in all that it is not**
+### No look takes in all that it is not
 
 *If something is there at all*, there is no end to what it is not. Try listing everything the cup is not: not the table, not the sea, not Tuesday, not the number seven. As long as a list itself counts as one more thing the cup is not, and no list contains itself, whatever list you make leaves something off it. The list itself, for a start: the list is not the cup, and no list is one of its own entries. You can say “everything else,” but that only names the rest. It does not list it.
 
@@ -90,7 +92,7 @@ That is not a secret hidden inside the cup, and it does not make the cup any les
 
 The edge is different for each thing, since a cup and a song leave out different things. But it enters every look in the same way. You keep it in mind, you never list it, and you never weigh it.
 
-### **Made through other things**
+### Made through other things
 
 *If something is there at all*, this book holds that it is not there alone. The cup is a cup through other things: a shape that can be held, drinking, the word *cup*, other cups, the table it stands on. Those need not come before it in time. They come with it. The word does not bake the clay; these are the things through which it shows up as a cup. Everyday speech works the same way: say almost anything to another person, and you are already leaning on a dozen unspoken things you hope the listener shares. Even trying to check whether something stands completely alone brings in something else to check it against. Nothing that shows up stands alone.
 
@@ -98,7 +100,7 @@ This is where the book starts, not something it proves. Someone may think some s
 
 And because the cup differs from a vase, the two can be weighed against each other, at least as different. Anything that differs from something can be, even when there is no common measure beyond that.
 
-### **Some things bear on it, and some do not**
+### Some things bear on it, and some do not
 
 *If you stop to look at the cup*, one thing sits in the middle: the cup, the way you named it. Other things come to mind around it. Its shape. Its handle. Cups you have used before. Steam above the coffee. A thought that it might be a small vase. Which ones show up depends on what you bring. What you bring forward around the line is the perspective of that look.
 
@@ -110,13 +112,13 @@ The things that bear on the cup are not the cup. Putting them together is what t
 
 Holding the cup in the middle does not mean you are sure it is there. It means it is what you are looking at.
 
-### **What sits in the middle can change**
+### What sits in the middle can change
 
 *If you stop to look*, what sits in the middle and what bears on it can trade places. The word *cup* can be what you look at, and the object on the table can be one of the things that hold it up. Same room. Something different in the middle.
 
 The same shift happens with a memory. Most days a memory works quietly in the background, holding up something else—you remember locking the front door, so you keep walking. Put that memory in the middle of the page instead, and you are asking whether you locked it tonight or are only remembering yesterday. What you were looking with becomes what you are looking at.
 
-### **You can look inside one of the things that bear on it**
+### You can look inside one of the things that bear on it
 
 *If you stop to look*, each thing that bears on the cup is built the same way. Heat, if you open it, is held up by a warm hand, a word for warmth, a burned mouth. You can look inside one of the things that bear on the cup. You can keep going. You do not have to. You can drink instead.
 
@@ -124,7 +126,7 @@ You can hold a whole as one thing at whatever size suits the look: a word, a sen
 
 You do not have to settle whether this goes on forever, layer after layer, before you look at the cup. Looking inside is allowed. It is not required.
 
-### **Putting them together**
+### Putting them together
 
 *If you stop to look*, some of what bears on the cup bears more than the rest. The shape you can hold may matter a great deal to there being a cup on the table. The handle may matter some. Steam, or a factory rumor if it came to mind at all, may make no difference. Noticing that much is already a kind of measuring.
 
@@ -146,11 +148,11 @@ This book does not deny that. Nothing here says you need words to meet it, or th
 
 Someone will say: *if no one decides, doesn’t anything go?* For this look, what counts is what bears on what you are looking at, for or against. Name it another way and different things bear on it. No referee stands over the look. You choose what to look at, and two honest looks can disagree. But a look can still be checked against other things, such as a test, or what happens when you use it.
 
-### **You can stop**
+### You can stop
 
 Life goes on either way. You can keep looking. You can look inside one of the things that bear on the cup. You can look at the looking—or put your own doubt, or this book itself, at the top of a page. Or you can go drink. None of these ranks higher than the others. The book does not follow you home.
 
-### **What to carry into Part 2**
+### What to carry into Part 2
 
 Two kinds of thing seem to be in place.
 
@@ -162,7 +164,7 @@ And life goes on whether or not you look.
 
 You can close the book here and drink. If you want to see a look laid out, Part 2 shows how to put it on one page, one piece at a time.
 
-## **Part 2\. A page you can use**
+## Part 2. A page you can use
 
 Part 1 said what seems to be in place when you stop to look. Part 2 shows how to write one look out. By the end you will have one page: the line you are looking at, at the top, with a few words on what *for* and *against* mean for it; everything that came forward, each marked for how much it bears on the line and which way; the leftover, kept apart; what stays open; and the rim at the bottom. In this book, a *page* means that: one look, written out.
 
@@ -170,7 +172,7 @@ A pen is enough. A machine is not required. You can use this page and still thin
 
 First come the steps, in order, with the cup as the example. Then the whole cup page, filled in; the steps again as a four-line card; a blank page to copy; how to use numbers if you want them; and four shorter looks: a line with something at stake, a sum, the sky, and a photograph.
 
-### **Why look at all?**
+### Why look at all?
 
 Most of the time you don’t need to. But sometimes a line matters to you: something you believe, something you were told, something you are about to act on. And all you can feel is how sure you are. Writing it out on a page, the way this part describes, changes that one thing. You write the line at the top, something you think or something someone else said, and list what comes forward. Some of it holds the line up. Some pushes against it. Some makes no difference. And at the bottom goes the rim, one short sentence: *this look is not the world.* What the line is not can never all be listed, however much you list. That is a limit, not something more to find, and an honest look keeps it in view.
 
@@ -178,11 +180,11 @@ Now it is in front of you instead of only felt. Set out like this, the things ho
 
 That is all it does. It does not tell you whether the line is true, and it finds no new facts. It sees only what you list. One page examines one line at a time and is not a rule for choosing among options. If you are choosing, say between taking a job and staying where you are, write a page for each option, and ask what other options you have not written down. The page is not neutral either: you chose the line and the list, and they stay in plain view so anyone can question them. If a page changes nothing in what you notice or do next, it did not help this time, and you can put it down. Use it when you want to see a thing laid out, not only felt, or for whatever else you find it good for.
 
-### **The steps**
+### The steps
 
 There are nine steps. Each one says what you do and what it is for, and each picks up from the one before.
 
-#### **1\. Write the line**
+#### **1. Write the line**
 
 Pick one thing to look at and write it at the top of the page. That is the *line*. (Part 1 called this *what sits in the middle*.) Everything else on the page is weighed against it. For the cup, the line is: *There is a cup on the table.*
 
@@ -196,7 +198,7 @@ Writing a line at the top does not mean you think it is true. You can write a fa
 
 “There is a cup on the table” is one look. “There is a cup on the table because we won the game” is a different look. Same cup. Different line at the top.
 
-#### **2\. List what comes forward**
+#### **2. List what comes forward**
 
 Next, hold the line in mind and write down what comes forward: things you know, have seen, have read, or have been told that seem to bear on it. Ask both what would hold the line up and what would push against it. Before you stop, ask once: *what would someone who disagrees with this line bring forward?* Write each thing the way someone who believed it would put it, not in a weaker form. It may be a few things or many. You do not have to go looking for more. Only what came forward goes on the page. These are the things the next step weighs against the line.
 
@@ -206,14 +208,17 @@ For the cup, eight things came forward: the shape you can hold, that you can dri
 
 If nothing comes forward at all, the page stops there, at silence. That is a finished look too.
 
-#### **3\. Mark how much each one bears on the line, and which way**
+#### **3. Mark how much each one bears on the line, and which way**
 
-This step shows how the line stands with each thing on your list. A thing bears on the line when it makes a difference to how the line stands, by holding it up or by pushing against it, in the sense you gave in step 1\. (Part 1 called this *bearing on it*.) For each thing, ask: *if this holds, how much would that alone change how the line stands?* Then mark it:
+This step shows how the line stands with each thing on your list. A thing bears on the line when it makes a difference to how the line stands, by holding it up or by pushing against it, in the sense you gave in step 1. (Part 1 called this *bearing on it*.) For each thing, ask: *if this holds, how much would that alone change how the line stands?* Then mark it:
 
-* **Strong:** if it holds, it would change how the line stands a great deal, or settle it.  
-* **Some:** if it holds, it would change how the line stands partway.  
-* **Weak:** if it holds, it would barely change how the line stands.  
-* **None:** if it holds, it would make no difference to the line, either way.
+- **Strong:** if it holds, it would change how the line stands a great deal, or settle it.
+
+- **Some:** if it holds, it would change how the line stands partway.
+
+- **Weak:** if it holds, it would barely change how the line stands.
+
+- **None:** if it holds, it would make no difference to the line, either way.
 
 The mark is about how much a thing would matter if it holds, not about how sure you are that it holds. If you are not sure it holds, say so next to the mark: “strong, against, if the layoffs come; I am not sure they will.” A thing that would matter a lot if it happens gets a big mark and an honest note of doubt, not a small mark.
 
@@ -227,7 +232,7 @@ On the cup page, the shape you can hold is *strong, for*: a cup is something you
 
 Someone has to pick the marks. This book says you, because you are the one holding the pen. The marks belong to this look. No referee sits on the page, and two honest looks can disagree. The sheet is not a judge.
 
-#### **4\. Set the leftover aside**
+#### **4. Set the leftover aside**
 
 The ones marked *none* came forward and make no difference to the line, either way. They are the *leftover*. They stay on the page, in their own column, marked *none*, but they do not count among what bears on the line. Leftover is not a defect. Setting it aside leaves you looking only at what bears on the line, which the next step needs.
 
@@ -239,20 +244,23 @@ If nothing is marked *none*, the leftover is empty. That is fine, and common. Yo
 
 If things did come forward and you marked every one *none*, that is not silence. The list stays on the page, every one of them leftover. That is a finished look as well.
 
-#### **5\. See whether the ones that bear on it fit together**
+#### **5. See whether the ones that bear on it fit together**
 
 Step 3 looked at each thing with the line. This step looks at the things with each other. Among the ones that bear on the line, do they fit together, or do two of them clash? They can be unlike and still fit. A *clash* is two things on your list that cannot both be right as they stand. A thing marked *against* is not a clash; it already has its mark. If two clash, circle them. A clash is something this look leaves open; step 6 notes it.
 
 On the cup page, the shape, drinking, the handle, other cups and heat fit together. The vase-thought pushes against the line, but it does not clash with them. It already has its mark.
 
-#### **6\. Note what stays open**
+#### **6. Note what stays open**
 
 Now note what this look could not settle. Four kinds of thing stay open:
 
-* A clash you circled in step 5\.  
-* A mark you could not decide, from step 3\.  
-* A reading you could not settle, as when the line could mean two things and nothing on the list decided between them, or when you could not tell which way something went.  
-* A gap: a fact that would make a difference but that nothing on your list gives, such as something you would need to find out.
+- A clash you circled in step 5.
+
+- A mark you could not decide, from step 3.
+
+- A reading you could not settle, as when the line could mean two things and nothing on the list decided between them, or when you could not tell which way something went.
+
+- A gap: a fact that would make a difference but that nothing on your list gives, such as something you would need to find out.
 
 A *strong against* is not open: it is a clear finding that pushes against the line. A *both* is not open just because it is *both*. It is open only if you could not settle it. The edge is not open either; it has its own place, at the bottom. And a question that would matter only if you read the line another way is not open on this page. Note it as a line for another page.
 
@@ -260,13 +268,13 @@ Keep the leftover in its own column, apart from the open questions, so you do no
 
 On the cup page, nothing clashes, every mark was clear, and no fact was missing. *Open: none.*
 
-#### **7\. Write the rim**
+#### **7. Write the rim**
 
 Write the rim at the bottom: *this look is not the world.* What the line is not can never all be listed, and no single page takes the place of what you are looking at. The rim keeps the edge in view. Nothing is listed in it and nothing is weighed in it. The rim is the same however much you list; it is there even when everything that came forward is on the page. It keeps in view that the page is one look.
 
 On the cup page the rim reads: *this look is not the world. The drink is still there.* That sentence does not make the cup any less sure.
 
-#### **8\. Read the page**
+#### **8. Read the page**
 
 When the page is full, look at it as a whole. What bears on the line is there: some of it holds the line up, and some may push against it. What stays open is there. The leftover sits in its own column. And the rim is at the bottom. See what bears on the line and what stays open, with the edge beneath them, at the same time. That seeing is what this book means by *tension*, the same tension Part 1 described. It is not a number on this page. It is a reading of this look, not a verdict on whether the line is true.
 
@@ -274,35 +282,38 @@ A page with little left open has not decided anything. Strong *for*s and strong 
 
 If everything you listed bears on the line and nothing is open, you can still see tension: what holds the line up, with the edge beneath it. That is a finished page.
 
-#### **9\. Decide**
+#### **9. Decide**
 
 Then decide. There are three ways to go, and none ranks higher than the others.
 
-* **Accept it for now.** Take what the page shows into the rest of your thinking, knowing it is one look—a reading that survives the day even while you still see what stays open.  
-* **Look again.** Change the line, the reading, or the list; look inside one of the things that bear on it; or find out what a gap needs. Then write another page.  
-* **Put it down.** Leave the look behind and do something else entirely: take a walk, cook, call a friend. You can put down this whole way of looking, too.
+- **Accept it for now.** Take what the page shows into the rest of your thinking, knowing it is one look—a reading that survives the day even while you still see what stays open.
+
+- **Look again.** Change the line, the reading, or the list; look inside one of the things that bear on it; or find out what a gap needs. Then write another page.
+
+- **Put it down.** Leave the look behind and do something else entirely: take a walk, cook, call a friend. You can put down this whole way of looking, too.
 
 Whichever you choose, the look is finished for now. What comes next is yours, and the book does not follow you out. The drink is still there.
 
-### **The cup page, filled in**
+### The cup page, filled in
 
 Here is the whole cup page, with every step written on it.
 
-**What is this?** There is a cup on the table.*For:* reason to think there really is a cup on the table. *Against:* reason to think there is not, or that it is something else.
+**What is this?** There is a cup on the table.  
+*For:* reason to think there really is a cup on the table. *Against:* reason to think there is not, or that it is something else.
 
-| What came forward | none | weak | some | strong | which way, and why |
-| ----- | ----- | ----- | ----- | ----- | ----- |
-| The shape you can hold |  |  |  | ● | for: a cup is something you hold |
-| That you can drink from it |  |  |  | ● | for: drinking is what a cup is for |
-| The handle |  |  | ● |  | for: most cups have one |
-| Other cups you have used |  |  | ● |  | for: this one looks like them |
-| Heat in the hand if there is coffee |  |  | ● |  | for: cups hold hot drinks |
-| It might be a small vase |  |  | ● |  | against: a vase is held the same way |
-| Steam above the coffee | ● |  |  |  | none: it is about the coffee, not the cup |
-| A factory rumor, somewhere cups are made | ● |  |  |  | none: where cups are made changes nothing here |
+| **What came forward**                    | **none** | **weak** | **some** | **strong** | **which way, and why**                         |
+|------------------------------------------|----------|----------|----------|------------|------------------------------------------------|
+| The shape you can hold                   |          |          |          | ●          | for: a cup is something you hold               |
+| That you can drink from it               |          |          |          | ●          | for: drinking is what a cup is for             |
+| The handle                               |          |          | ●        |            | for: most cups have one                        |
+| Other cups you have used                 |          |          | ●        |            | for: this one looks like them                  |
+| Heat in the hand if there is coffee      |          |          | ●        |            | for: cups hold hot drinks                      |
+| It might be a small vase                 |          |          | ●        |            | against: a vase is held the same way           |
+| Steam above the coffee                   | ●        |          |          |            | none: it is about the coffee, not the cup      |
+| A factory rumor, somewhere cups are made | ●        |          |          |            | none: where cups are made changes nothing here |
 
-| What bears on it | Leftover |
-| ----- | ----- |
+| **What bears on it**                                                                                                        | **Leftover**                                                                       |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
 | Shape, drinking, the handle, other cups and heat: *for*. They fit together. “It might be a small vase”: *against*, partway. | Steam above the coffee. A factory rumor. They came forward and make no difference. |
 
 **What stays open** Open: none. No clash, no mark or reading left unsettled, and no fact missing.
@@ -315,73 +326,74 @@ Seeing what bears on the line beside what stays open, with the edge beneath, is 
 
 Then decide: accept it for now, look again, or put it down. Here, accepting it for now is easy. Pour the coffee.
 
-### **The short card**
+### The short card
 
 If you want the whole method in four lines:
 
-| Step | Ask |
-| ----- | ----- |
-| 1 | What is this, and what would holding it up and pushing against it mean? |
-| 2 | What came forward, how much does each bear on it, and which way? |
-| 3 | Do the ones that bear on it fit together, and what stays open? (Keep the leftover in its own column.) |
-| 4 | This look is not the world. |
+| **Step** | **Ask**                                                                                               |
+|----------|-------------------------------------------------------------------------------------------------------|
+| 1        | What is this, and what would holding it up and pushing against it mean?                               |
+| 2        | What came forward, how much does each bear on it, and which way?                                      |
+| 3        | Do the ones that bear on it fit together, and what stays open? (Keep the leftover in its own column.) |
+| 4        | This look is not the world.                                                                           |
 
 Then decide: accept it for now, look again, or put it down.
 
 If that is all that gets used, that is enough. The card is the nine steps above, in short.
 
-### **Try this yourself**
+### Try this yourself
 
 Copy the blank page below. Fill it in. That is the whole tool.
 
-**What is this?** Write it here. A word, a sentence, a picture, a feeling, a thing.*For and against:* what would hold it up, and what would push against it?
+**What is this?** Write it here. A word, a sentence, a picture, a feeling, a thing.  
+*For and against:* what would hold it up, and what would push against it?
 
-| What came forward | none | weak | some | strong | which way, and why |
-| ----- | ----- | ----- | ----- | ----- | ----- |
-|  | ○ | ○ | ○ | ○ |  |
-|  | ○ | ○ | ○ | ○ |  |
-|  | ○ | ○ | ○ | ○ |  |
-|  | ○ | ○ | ○ | ○ |  |
-|  | ○ | ○ | ○ | ○ |  |
+| **What came forward** | **none** | **weak** | **some** | **strong** | **which way, and why** |
+|-----------------------|----------|----------|----------|------------|------------------------|
+|                       | ○        | ○        | ○        | ○          |                        |
+|                       | ○        | ○        | ○        | ○          |                        |
+|                       | ○        | ○        | ○        | ○          |                        |
+|                       | ○        | ○        | ○        | ○          |                        |
+|                       | ○        | ○        | ○        | ○          |                        |
 
-Circle one mark for each thing you list. Next to any that is not *none*, write *for*, *against*, or *both*, and a word of why. If you are not sure a thing holds, say so there too. Optional digits use the same four marks: *none* 0 · *weak* 1 · *some* 2 · *strong* 3\.
+Circle one mark for each thing you list. Next to any that is not *none*, write *for*, *against*, or *both*, and a word of why. If you are not sure a thing holds, say so there too. Optional digits use the same four marks: *none* 0 · *weak* 1 · *some* 2 · *strong* 3.
 
-| What bears on it | Leftover |
-| ----- | ----- |
+| **What bears on it**                                                                           | **Leftover**                                  |
+|------------------------------------------------------------------------------------------------|-----------------------------------------------|
 | The ones that bear on it: *for*, *against*, or *both*. Do they fit together? Circle any clash. | The ones marked *none*. Often there are none. |
 
 **What stays open** Open: any clash, any mark you could not decide, any reading you could not settle, and any gap. (Do not list leftover here; it stays in the Leftover column above.)
 
 **Rim** This look is not the world.
 
-| If you used numbers | Then |
-| ----- | ----- |
-| How many bore on it? \_\_\_\_ (for \_\_\_ against \_\_\_ both \_\_\_) | Decide: accept it for now, look again, or put it down. |
-| How many did not? \_\_\_\_ | You pick the marks. The sheet is not a judge. |
-| Do not mash these into one score. Do not subtract the againsts from the fors. Only what came forward goes on this page. |  |
+| **If you used numbers**                                                                                                 | **Then**                                               |
+|-------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------|
+| How many bore on it? \_\_\_\_ (for \_\_\_ against \_\_\_ both \_\_\_)                                                   | Decide: accept it for now, look again, or put it down. |
+| How many did not? \_\_\_\_                                                                                              | You pick the marks. The sheet is not a judge.          |
+| Do not mash these into one score. Do not subtract the againsts from the fors. Only what came forward goes on this page. |                                                        |
 
-### **If you want numbers**
+### If you want numbers
 
-Numbers, if you use them, are marks on this look. They are not the cup, the sum, or the meaning. Use the same four marks, written as digits: *strong* 3, *some* 2, *weak* 1, *none* 0\. On one page, use words or digits, not a mix. Counting marks is not mathematics, and this book uses no formula.
+Numbers, if you use them, are marks on this look. They are not the cup, the sum, or the meaning. Use the same four marks, written as digits: *strong* 3, *some* 2, *weak* 1, *none* 0. On one page, use words or digits, not a mix. Counting marks is not mathematics, and this book uses no formula.
 
 Here is the cup page with digits.
 
-| What came forward | How much it bears on the line | Which way |
-| ----- | ----- | ----- |
-| shape | 3 | for |
-| drink | 3 | for |
-| handle | 2 | for |
-| other cups | 2 | for |
-| heat | 2 | for |
-| small vase | 2 | against |
-| steam | 0 | none |
-| factory rumor | 0 | none |
+| **What came forward** | **How much it bears on the line** | **Which way** |
+|-----------------------|-----------------------------------|---------------|
+| shape                 | 3                                 | for           |
+| drink                 | 3                                 | for           |
+| handle                | 2                                 | for           |
+| other cups            | 2                                 | for           |
+| heat                  | 2                                 | for           |
+| small vase            | 2                                 | against       |
+| steam                 | 0                                 | none          |
+| factory rumor         | 0                                 | none          |
 
-| If you used numbers | Then |
-| ----- | ----- |
-| How many bore on it? 6 (5 for, 1 against) | Decide: accept it for now, look again, or put it down. The drink is still there. |
-| How many did not? 2 |  |
-| Do not mash these into one score. Do not subtract the againsts from the fors. |  |
+| **If you used numbers**                                                       | **Then**                                                                         |
+|-------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| How many bore on it? 6 (5 for, 1 against)                                     | Decide: accept it for now, look again, or put it down. The drink is still there. |
+| How many did not? 2                                                           |                                                                                  |
+| Do not mash these into one score. Do not subtract the againsts from the fors. |                                                                                  |
 
 Writing the marks as digits does not change what bears on the line, the leftover, what stays open, or the rim. In words: the six that bore on it were all *some* or *strong*, five *for* and one *against*. Two did not bear on it. Keep those facts apart, and do not call them the meaning. This step is optional. The marks in words already did the work.
 
@@ -389,7 +401,7 @@ Do not subtract the *against*s from the *for*s: one strong push can matter more 
 
 The Toolkit, in Volume Two, turns the four marks into numbers between 0 and 1 and combines some of them into scores. Even there, a score is a reading of the look, such as how strongly things engaged the line or how much stayed open, and it is always shown beside the counts *for*, *against*, and *both*. It is not what the cup means, and it does not say whether the line is true.
 
-### **Another look: something at stake**
+### Another look: something at stake
 
 The cup and the sum are easy on purpose. Here is a page on a line that matters to the person writing it, where things do not fit so neatly.
 
@@ -399,22 +411,26 @@ Write at the top: *Taking the new job would be good for me.*
 
 Eight things came forward. The rumor about job cuts came forward only when the writer asked what someone who disagreed would bring.
 
-| What came forward | How much it bears on the line | Which way, and why |
-| ----- | ----- | ----- |
-| The offer pays \$8,000 a year more | strong | for: money is tight, and this would change a lot |
-| The manager said I would lead my own projects | some | for: I want more say over my work |
-| The job posting says the role supports a senior lead’s projects | some | for: I would learn a lot working under someone experienced |
-| The commute is about an hour each way | some | against: two hours a day is a lot; I could not decide between some and strong, so I circled the lower |
-| The job is in the city, not my town | some | both: more to do there, but rent is higher; I know both are true, so this is settled |
-| My partner would have to change her schedule | some | both: she says she wants a change, but she would lose the shift she likes; I cannot tell which weighs more for her |
-| A rumor that the company may cut jobs next year | strong | against: if the cuts come; I am not sure they will |
-| The team seemed friendly in the interview | weak | for: I met them once |
+| **What came forward**                                           | **How much it bears on the line** | **Which way, and why**                                                                                             |
+|-----------------------------------------------------------------|-----------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| The offer pays \$8,000 a year more                              | strong                            | for: money is tight, and this would change a lot                                                                   |
+| The manager said I would lead my own projects                   | some                              | for: I want more say over my work                                                                                  |
+| The job posting says the role supports a senior lead’s projects | some                              | for: I would learn a lot working under someone experienced                                                         |
+| The commute is about an hour each way                           | some                              | against: two hours a day is a lot; I could not decide between some and strong, so I circled the lower              |
+| The job is in the city, not my town                             | some                              | both: more to do there, but rent is higher; I know both are true, so this is settled                               |
+| My partner would have to change her schedule                    | some                              | both: she says she wants a change, but she would lose the shift she likes; I cannot tell which weighs more for her |
+| A rumor that the company may cut jobs next year                 | strong                            | against: if the cuts come; I am not sure they will                                                                 |
+| The team seemed friendly in the interview                       | weak                              | for: I met them once                                                                                               |
 
-| What bears on it | Leftover |
-| ----- | ----- |
+| **What bears on it**                                                                                                                                                                                                                                                                                                                                                                                                                                          | **Leftover**                                         |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
 | *For:* the pay, leading my own projects, working under a senior lead, the friendly team. *Against:* the commute, the rumor of job cuts. *Both:* the city, my partner’s schedule. Circled as a clash: “I would lead my own projects” and “the role supports a senior lead’s projects.” Both are *for*, but they cannot both be the whole story of the job. Not a clash: the commute and the job cuts push against the line, and they already have their marks. | Empty. Nothing came forward that made no difference. |
 
-**What stays open***Clash:* am I leading my own projects, or supporting someone else’s? Each holds the line up, but not both as they stand.*Mark I could not decide:* the commute, *some* or *strong*. I marked it *some* and noted it here.*Reading I could not settle:* my partner’s schedule cuts both ways, and I cannot tell which way it comes out for her. (The city also cuts both ways, but I could settle it, so it is not open.) *Gap:* I do not know whether the new health plan covers my doctor. That would make a difference, and nothing on the list says.
+**What stays open**  
+*Clash:* am I leading my own projects, or supporting someone else’s? Each holds the line up, but not both as they stand.  
+*Mark I could not decide:* the commute, *some* or *strong*. I marked it *some* and noted it here.  
+*Reading I could not settle:* my partner’s schedule cuts both ways, and I cannot tell which way it comes out for her. (The city also cuts both ways, but I could settle it, so it is not open.)  
+*Gap:* I do not know whether the new health plan covers my doctor. That would make a difference, and nothing on the list says.
 
 **Rim** This look is not the world.
 
@@ -424,7 +440,7 @@ Eight things came forward. The rumor about job cuts came forward only when the w
 
 With digits, eight bore on the line (four *for*, two *against*, two *both*), and none did not.
 
-### **Another look: a sum**
+### Another look: a sum
 
 The method is for what you write at the top. A cup is one kind. A sum is another.
 
@@ -432,14 +448,14 @@ Write at the top: *two plus two equals four.*
 
 *For and against:* holding it up means giving reason to think the sum is right. Pushing against it means giving reason to think it is not.
 
-| What came forward | How much it bears on the line | Which way, and why |
-| ----- | ----- | ----- |
-| what *two* is used for, in counting | strong | for: two things and two more things make a count of four |
-| what *plus* is used for | strong | for: it puts the two groups together |
-| what *four* is used for | strong | for: four is that count |
-| other sums that go the same way | some | for: one and three, three and one, all reach four |
-| the marks on the page, the ink | none | none: the ink is not what makes the sum right |
-| the claim that “math is only marks” | some | against: if math were only ink shapes, counting would not back the sum up |
+| **What came forward**               | **How much it bears on the line** | **Which way, and why**                                                    |
+|-------------------------------------|-----------------------------------|---------------------------------------------------------------------------|
+| what *two* is used for, in counting | strong                            | for: two things and two more things make a count of four                  |
+| what *plus* is used for             | strong                            | for: it puts the two groups together                                      |
+| what *four* is used for             | strong                            | for: four is that count                                                   |
+| other sums that go the same way     | some                              | for: one and three, three and one, all reach four                         |
+| the marks on the page, the ink      | none                              | none: the ink is not what makes the sum right                             |
+| the claim that “math is only marks” | some                              | against: if math were only ink shapes, counting would not back the sum up |
 
 *Two*, *plus*, *four* and other sums hold the line up, and they fit together. The claim that math is only marks pushes against the line, partway: if math were only ink shapes, counting would not back the sum up. It bears on the line, so it is not leftover. The ink makes no difference either way. That is leftover.
 
@@ -449,7 +465,7 @@ Write at the top: *two plus two equals four.*
 
 The list is not the sum. People already added. The rim does not make the sum less sure. Two plus two still equals four. Adding in the ordinary way is still allowed. If someone wants digits, use the same four marks as the cup. No new scale. No average.
 
-### **What counts depends on the line**
+### What counts depends on the line
 
 Write: *the sky is blue.* Then say what you mean by it: the clear sky, by day, as people usually see it. Holding it up means giving reason to think it looks blue then; pushing against it means giving reason to think it does not.
 
@@ -461,7 +477,7 @@ The line at the top, together with what you said *for* and *against* mean, decid
 
 Under a different line, say *the sky over the stadium is lit*, the same stadium would hold it up.
 
-### **When the line is not a statement**
+### When the line is not a statement
 
 The line does not have to be a sentence. Put a street photograph of a crowded market at the top of the page. Say what *for* and *against* mean here: holding it up means giving reason to think the photograph is honest; pushing against it means giving reason to think it is staged.
 
@@ -469,9 +485,9 @@ People caught mid-step looking away from the lens, crooked framing, and uneven l
 
 At the bottom sits the rim: *this look is not the world.* That rim marks the edge of any look. Separately, putting a photograph on a page leaves out its color, mood, and texture. It does not turn the picture into a sentence; it only sets down one angle so you can weigh it.
 
-## **Conclusion**
+## Conclusion
 
-### **The ordinary thing continues**
+### The ordinary thing continues
 
 A look starts in the middle, on something already here. Difference shows up because what you look at only appears against what is not it. Some of what came forward bears on the line, holding it up or pushing against it. Some of it may come forward and make no difference. That leftover, if there is any, is not a defect in the cup. Some things stay open, and the page says so. The page has a rim: *this look is not the world.* The world does not have to be tidy, or a simulation, or anything else in particular, for that much to be the case.
 
@@ -484,4 +500,3 @@ More detail is allowed. It is not required, and it is not a better look.
 Volumes Two and Three follow if you want the longer account: the ideas stated carefully, the points a reader may deny and what denying them costs, and the full method with its numbers. This page is not a small copy of that method; it is the same look, written down by hand. Both go by the name Expressionalism. A look that works shows only that this look worked. It does not prove the ideas.
 
 Looking is optional. Living continues either way.
-

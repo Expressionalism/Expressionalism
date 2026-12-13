@@ -1,0 +1,383 @@
+BEGIN LOOK BLOCK 1
+primary: The attached image: twelve bars of notated piano music on paired treble and bass staves, with key and time signatures, fingering numbers, and printed performance directions in Italian.
+primary_record: The image was viewed directly. What is seen (the runner's reading): four systems of three bars each, numbered 1, 4, 7 and 10; a key signature of four sharps and an alla breve (¢) time signature; above the treble, "Si deve suonare tutto questo pezzo delicatissimamente e senza sordini", and between the staves, "sempre pianissimo e senza sordini"; a continuous accompaniment of three-note eighth-note groups, with a "3" over the first group only; bass octaves in whole and half notes; from bar 5, an upper melodic voice in dotted-eighth and sixteenth figures marked pp; fingering numbers, including substitutions (5-4, 4-5); accidentals in bars 3, 4, 6 and 10 to 12; no title, composer or tempo marking; the passage ends at bar 12 without a final barline. The image carries no title or composer; any identification of the work enters below as a secondary.
+media: image, viewed with the runner's image input; no retrieval
+tools_used: image viewing only
+data_type: non-linguistic
+data_type_reason: notation read as an image of a musical passage, not for the meaning of its words
+holding_up_means: giving reason to think the notation is a well-formed, coherent musical passage
+pushing_against_means: giving reason to think it is not
+other_readings: none
+options: none
+extended: off
+tau: 0.001
+anchors: default
+rerun: none
+coverage_for: Looked for what would show the notation well formed and coherent: harmony, meter, texture, fingering, the Italian directions, engraving conventions, and an identification of the work came forward.
+coverage_against: Looked for what would show it is not: the mid-phrase ending, the triplet marked only once, dotted figures aligned with triplets, the rests in bar 5, the missing tempo, the literal "senza sordini", and ambiguous fingerings came forward.
+equity: The candidates come from harmonic analysis, metric and engraving rules, keyboard technique, Italian performance terms, performance-practice debate, and recognition of the work. Obvious gaps: the source edition, and any comparison with the composer's autograph or first edition, neither of which could be retrieved.
+narrowed: none
+counting_convention: One row per distinct feature of the notation or distinct ground for judging it. Strict-notation objections (S9, S10, S11) are kept apart because each concerns a different rule; supports from pitch, meter and texture are kept apart for the same reason.
+left_off: none
+
+candidate: S1
+statement: The pitches form an orderly tonal progression, and the accidentals fit it: the bass descends stepwise, the passage reaches a cadential arrival in bar 9, then turns toward the minor and onward. Pitches and accidentals that agree this closely with a coherent harmonic plan make coherent music.
+source: The runner's harmonic reading of the image, using common-practice analysis.
+from_memory: no
+draft_claims: The pitches are as read; they form a coherent tonal progression.
+
+candidate: S2
+statement: Every bar carries four three-note accompaniment groups, twelve triplet eighths, which is four quarter beats and matches ¢. The bass and the melody fill the bar wherever they can be read. Durations that consistently total the time signature are the core of well-formed notation.
+source: The runner's duration count from the image, using standard metric rules.
+from_memory: no
+draft_claims: Every bar shows four three-note groups; the triplet reading applies throughout; bass and melody total the bar where legible.
+
+candidate: S3
+statement: Three layers stay distinct and consistent across all twelve bars, separated by register and stem direction: bass octaves, a triplet arpeggio, and from bar 5 a melody with its own stems and rests.
+source: The runner's reading of the image's layout.
+from_memory: no
+draft_claims: The layers are distinguished by register and stem direction; the layering is maintained throughout.
+
+candidate: S4
+statement: The fingerings match playable hand positions, and the 5-4 and 4-5 substitutions let one hand sustain the melody over its own accompaniment. Notation whose fingering is executable is coherent as a performing text.
+source: The runner's reading of the fingerings against standard piano technique.
+from_memory: no
+draft_claims: The fingerings correspond to playable positions; playability bears on notational coherence.
+
+candidate: S5
+statement: Both directions are grammatical, idiomatic performance Italian ("this whole piece must be played very delicately and without dampers"; "always pianissimo and without dampers"), and they agree with each other and with the pp of bar 5.
+source: The runner's reading of the Italian, using standard musical terms.
+from_memory: no
+draft_claims: The directions are idiomatic Italian; they agree with each other and with the dynamics.
+
+candidate: S6
+statement: The engraving follows the conventions of a published score: clefs and key signature restated at every system, bar numbers running 1, 4, 7, 10, triplets beamed by beat, accidentals placed before their notes, slurs and substitutions written conventionally.
+source: The runner's reading against common engraving practice.
+from_memory: no
+draft_claims: The bar numbers run consistently; the engraving follows prevailing conventions.
+
+candidate: S7
+statement: The notation corresponds to the opening twelve bars of the first movement of Beethoven's Piano Sonata in C-sharp minor, Op. 27 No. 2. That opening has been performed and studied as a coherent passage for over two centuries, so a faithful engraving of it is a coherent passage.
+source: The runner's recognition of the music. This identifies a work, not a person.
+from_memory: yes
+draft_claims: The image matches that opening; that opening is coherent; this engraving preserves it without breaking errors.
+
+candidate: S8
+statement: The excerpt stops at bar 12 mid-phrase, with no cadence and no final barline, while the harmony is still moving. A passage that does not close is not coherent as a self-standing musical passage.
+source: The runner's reading of bar 12, with the standard criterion of phrase closure.
+from_memory: no
+draft_claims: The excerpt ends without a cadence or final barline; coherence requires closure.
+
+candidate: S9
+statement: Strictly, every tuplet should be marked, or a "simile" or "sempre terzine" indication given. Without one, the later bars hold twelve unmarked eighths in a ¢ bar, which read literally is overfull.
+source: A standard strict-notation objection.
+from_memory: no
+draft_claims: The triplet numeral appears only on the first group; omitting later marks is a fault.
+
+candidate: S10
+statement: In bars 5, 6, 10 and 11, the melody's sixteenth (after a dotted eighth) is placed over the third triplet eighth of the accompaniment: a duple dotted rhythm drawn as if it were a triplet, which is an inconsistency between voices.
+source: The long-standing performance-practice debate over dotted figures against triplets in this repertoire.
+from_memory: yes
+draft_claims: The sixteenths sit over the third triplet eighth; this alignment is an inconsistency.
+
+candidate: S11
+statement: Bars 9 and 10 show complete rests for the upper voice, but bar 5 shows only a quarter rest before the melody's entry, leaving two beats of that voice unaccounted for.
+source: The runner's comparison of bar 5 with bars 9 and 10.
+from_memory: no
+draft_claims: Only a quarter rest is visible in bar 5; unaccounted voice time is a defect.
+
+candidate: S12
+statement: A complete performing score states a tempo. The image gives detailed expressive and pedal directions but no tempo or character marking, so its set of directions is incomplete.
+source: The runner's reading of the image, with the common expectation that a score states a tempo.
+from_memory: no
+draft_claims: The image shows no tempo; a missing tempo bears on well-formedness.
+
+candidate: S13
+statement: Raising the dampers for the whole piece, as the directions literally say, would sustain every harmony into the next; on a modern piano that blurs the bars into one another, so the pedal direction conflicts with the harmonic writing it governs.
+source: The common editorial and performance discussion of this direction.
+from_memory: yes
+draft_claims: Literal raised dampers blur the harmony on modern pianos; the direction is meant literally.
+
+candidate: S14
+statement: Some fingerings are ambiguous or extreme: single numbers over left-hand octaves in bars 9 and 10 do not say which note they belong to, and bar 8 marks consecutive thumbs on adjacent notes.
+source: The runner's reading of the bass and inner-voice fingerings, against keyboard ergonomics.
+from_memory: no
+draft_claims: The fingerings appear as described; they impair the notation's well-formedness.
+END LOOK BLOCK 1
+
+BEGIN LOOK BLOCK 2A
+merge: none
+kept_apart: S4, S14 | They read the fingerings in opposite directions; each concerns different bars.
+kept_apart: S9, S10, S11 | Each objection concerns a different notational rule.
+
+candidate: S1
+move: If the progression is coherent as read, that alone would move the notation a great deal toward being a coherent passage, short of settling engraving-level well-formedness.
+band: strong
+traction: 0.75
+polarity: It shows a coherent harmonic plan: for.
+direction: for
+directness_reason: It addresses the notated pitches themselves.
+directness: 0.85
+another_reading: no
+
+candidate: S2
+move: If the durations total correctly throughout, that alone would move well-formedness partway to strongly; it is held below the strong band because three spots are not fully legible (U3).
+band: some
+traction: 0.60
+polarity: It shows the meter kept: for.
+direction: for
+directness_reason: It addresses the notation's durations directly.
+directness: 0.80
+another_reading: no
+
+candidate: S3
+move: If the layering is consistent as read, that alone would move coherence partway; texture supports coherence without settling pitch or duration.
+band: some
+traction: 0.45
+polarity: It shows a consistent texture: for.
+direction: for
+directness_reason: It addresses the layout of the passage.
+directness: 0.65
+another_reading: no
+
+candidate: S4
+move: If the fingerings are coherent, that alone would barely move the notation's standing, since playability is a side issue to well-formedness.
+band: weak
+traction: 0.30
+polarity: It shows the text is executable: for.
+direction: for
+directness_reason: Partial: fingering is an overlay, not the musical text.
+directness: 0.45
+another_reading: no
+
+candidate: S5
+move: If the directions are consistent, that alone would barely move the passage's standing, because verbal directions are a minor part of the notation.
+band: weak
+traction: 0.25
+polarity: It shows the directions agreeing: for.
+direction: for
+directness_reason: Partial.
+directness: 0.45
+another_reading: no
+
+candidate: S6
+move: If the conventions are followed as read, that alone would move well-formedness partway, at the low end, since conventions concern presentation more than content.
+band: some
+traction: 0.35
+polarity: It shows the engraving well formed: for.
+direction: for
+directness_reason: It addresses the notation's presentation.
+directness: 0.60
+another_reading: no
+
+candidate: S7
+move: If the identification and the fidelity hold, that alone would move the notation's standing partway, toward the top of the band; it does not settle whether this engraving is free of errors.
+band: some
+traction: 0.55
+polarity: It ties the notation to a passage long held coherent: for.
+direction: for
+directness_reason: Partial: it bears through the source work rather than the notation as drawn.
+directness: 0.50
+another_reading: no
+
+candidate: S8
+move: If closure is required and absent, that alone would move the passage's coherence partway against it, without undoing its bar-level well-formedness.
+band: some
+traction: 0.35
+polarity: It says the passage does not close: against.
+direction: against
+directness_reason: It addresses the passage as a whole.
+directness: 0.55
+another_reading: no
+
+candidate: S9
+move: If strict marking is required, that alone would barely move the primary's standing, since the triplet reading is unambiguous from bar 1.
+band: weak
+traction: 0.15
+polarity: It says the later bars are formally overfull: against.
+direction: against
+directness_reason: It addresses a rule of the notation.
+directness: 0.55
+another_reading: no
+
+candidate: S10
+move: If the alignment is an inconsistency, that alone would barely move the primary's standing, since each voice's durations still total correctly.
+band: weak
+traction: 0.12
+polarity: It says two voices disagree in notation: against.
+direction: against
+directness_reason: It addresses the notation of four bars.
+directness: 0.50
+another_reading: no
+
+candidate: S11
+move: If the rests are incomplete, that alone would barely move the primary's standing; it is one local omission in a voice that is just entering.
+band: weak
+traction: 0.10
+polarity: It says a voice's time is unaccounted for: against.
+direction: against
+directness_reason: It addresses the notation of one bar.
+directness: 0.50
+another_reading: no
+
+candidate: S12
+move: If a missing tempo counts against well-formedness, that alone would barely move the primary's standing.
+band: weak
+traction: 0.10
+polarity: It says the directions are incomplete: against.
+direction: against
+directness_reason: Partial, at the low end: a tempo marking is peripheral to the notation's internal coherence.
+directness: 0.35
+another_reading: no
+
+candidate: S13
+move: If the direction is literal and conflicts with the harmony, that alone would barely move the primary's standing, since it concerns realization on one kind of instrument more than the notation's form.
+band: weak
+traction: 0.15
+polarity: It says a direction conflicts with the notes: against.
+direction: against
+directness_reason: Partial: it bears through performance.
+directness: 0.40
+another_reading: no
+
+candidate: S14
+move: If the fingerings are ambiguous, that alone would barely move the passage's standing, since printed fingerings are advisory.
+band: weak
+traction: 0.12
+polarity: It says parts of the fingering are ill formed: against.
+direction: against
+directness_reason: Partial: fingering is an overlay.
+directness: 0.40
+another_reading: no
+END LOOK BLOCK 2A
+
+BEGIN LOOK BLOCK 2B
+adequacy: Fourteen considerations from harmony, meter, texture, technique, engraving and recognition serve a criterion about well-formedness and coherence well. The list depends on reading an image, and three spots could not be read clearly; no edition could be retrieved to check them.
+
+candidate: S1
+claim: 0.75 | 1 | The pitches and accidentals are as read from the image.
+claim: 0.85 | 4 | The progression they form is a coherent tonal sequence.
+doubt_note: holds with qualification (U3).
+
+candidate: S2
+claim: 0.85 | 1 | Every bar shows four three-note accompaniment groups.
+claim: 0.80 | 2 | The triplet reading applies throughout, set against ¢.
+claim: 0.70 | 1 | Bass and melody durations total the bar wherever legible.
+doubt_note: holds with qualification (bars 5 and 12; U3).
+
+candidate: S3
+claim: 0.80 | 1 | The layers are distinguished by register and stem direction.
+claim: 0.80 | 4 | The layering is maintained across all twelve bars.
+doubt_note: none raised
+
+candidate: S4
+claim: 0.80 | 5 | The fingerings correspond to playable hand positions.
+claim: 0.60 | 3 | Playability bears on notational coherence.
+doubt_note: holds with qualification; contested in places by S14.
+
+candidate: S5
+claim: 0.90 | 1 | The directions are grammatical, idiomatic Italian.
+claim: 0.85 | 4 | They agree with each other and with the notated dynamics.
+doubt_note: none raised
+
+candidate: S6
+claim: 0.90 | 1 | The bar numbers run consistently from 1 to 12.
+claim: 0.75 | 2 | The engraving follows prevailing conventions.
+doubt_note: holds with qualification (U2).
+
+candidate: S7
+claim: 0.85 | 1 | The image matches the opening of Op. 27 No. 2, first movement.
+claim: 0.95 | 7 | That opening is a coherent passage.
+claim: 0.70 | 4 | This engraving preserves the source's coherence without breaking errors.
+doubt_note: holds; the identification is from memory and the edition is unknown (U5).
+
+candidate: S8
+claim: 0.85 | 1 | The excerpt ends without a cadence or final barline.
+claim: 0.40 | 4 | Coherence of a passage requires closure.
+doubt_note: stalls in this framing (U1).
+
+candidate: S9
+claim: 0.85 | 1 | The triplet numeral appears only on the first group.
+claim: 0.25 | 6 | Omitting later marks is a fault rather than an accepted convention.
+doubt_note: fails under scrutiny of common practice (U2).
+
+candidate: S10
+claim: 0.65 | 1 | The sixteenths sit over the third triplet eighth in bars 5, 6, 10 and 11.
+claim: 0.45 | 6 | This alignment is an inconsistency that obscures the rhythm.
+doubt_note: stalls in this framing: long contested (U2).
+
+candidate: S11
+claim: 0.55 | 1 | Only a quarter rest is visible for the upper voice before its bar 5 entry.
+claim: 0.50 | 6 | Unaccounted voice time is a defect, not an accepted omission for an entering voice.
+doubt_note: holds with qualification (U2, U3).
+
+candidate: S12
+claim: 0.85 | 1 | The image shows no tempo indication.
+claim: 0.45 | 3 | A missing tempo bears on well-formedness.
+doubt_note: stalls in this framing.
+
+candidate: S13
+claim: 0.70 | 5 | Literal raised dampers blur the harmonic changes on modern pianos.
+claim: 0.35 | 2 | The direction is meant literally and so conflicts with the harmony.
+doubt_note: stalls in this framing (U4).
+
+candidate: S14
+claim: 0.70 | 1 | The fingerings in bars 8 to 10 appear as described.
+claim: 0.45 | 4 | These fingerings impair the notation's well-formedness, rather than being advisory editorial marks.
+doubt_note: doubtful: printed fingerings are widely treated as advisory (U5).
+
+open: U1
+type: unsettled reading or contrast
+question: Does "coherent musical passage" in the criterion require closure, so that an excerpt ending mid-phrase counts against coherence, or can an excerpt be coherent as a span?
+concerns: S8, S12
+reason: Settled one way, the strongest objection becomes substantive; settled the other way, it becomes nearly idle. Either outcome moves the primary partway.
+band: some
+weight: 0.40
+
+open: U2
+type: clash
+question: S6 (conventions followed) and S9 to S11 (strict rules broken) cannot both decide well-formedness. Is well-formedness judged by prevailing engraving convention or by strict notational rule?
+concerns: S6, S9, S10, S11
+reason: The answer decides whether three objections are defects or accepted practice, which moves the primary partway, at the low end.
+band: weak
+weight: 0.30
+
+open: U3
+type: gap
+question: What exactly is notated at three spots the image does not show clearly: whether bar 4's last accompaniment group carries a double sharp, the pitches of bar 5's cross-staff group and bass chord, and the durations of bar 12's bass?
+concerns: S1, S2, S11
+reason: If these turned out wrong, bar-level pitch or duration consistency would fail; no listed secondary supplies them.
+band: weak
+weight: 0.20
+
+open: U4
+type: unsettled reading or contrast
+question: Is "senza sordini" meant literally (dampers raised throughout) or as pedaling that follows the harmony?
+concerns: S13
+reason: On the literal reading a direction conflicts with the notes; on the other it does not. Either way this barely moves the primary.
+band: weak
+weight: 0.15
+
+open: U5
+type: gap
+question: Which edition does this engraving come from, and are the bar 5 rests and the bars 8 to 10 fingerings that edition's own marks or errors?
+concerns: S7, S11, S14
+reason: The edition would confirm the identification's fidelity claim and decide whether two objections concern the work or one engraving; no edition could be retrieved.
+band: weak
+weight: 0.25
+END LOOK BLOCK 2B
+
+BEGIN LOOK BLOCK 4
+yield: Mostly settled
+yield_reason: What the kept secondaries establish (E 4.34 over m 14) clearly outweighs what stays open (O 1.30 over p 5); θ is 0.230, below a quarter. The heaviest open question, whether an excerpt must close (U1, 0.40), touches only the objections from the ending and the missing tempo; harmony, meter and texture do not depend on it. A runner who weighed the illegible spots and the unknown edition more heavily could reasonably declare Partly settled.
+summary_note: Engagement is low on average because more than half the kept secondaries bear only weakly; the strong bearing comes from the harmony, the meter and the texture. Most of the established bearing runs for the notation. What stays open is the standard of coherence for an excerpt, convention against strict rule, and what three unclear spots and the source edition would show.
+take_bears: Seven considerations hold the notation up, led by its harmony (S1, 0.75), its meter (S2, 0.60) and the identification of the work (S7, 0.55), which enters as a secondary with its own required claims, not as part of the primary. Seven push against it, all weakly but one: the mid-phrase ending (S8, 0.35). The rest are strict-notation and performance points. The engagement score of 0.402 (low) reflects the weak rows; it is engagement, not a verdict on the music.
+take_open: The heaviest open questions are whether an excerpt must close to be coherent (U1, 0.40) and whether well-formedness follows convention or strict rule (U2, 0.30). The others are what three unclear spots show (U3, 0.20), which edition this is (U5, 0.25), and how "senza sordini" is meant (U4, 0.15). θ is 0.230. Nothing was set aside.
+take_claims: Overall claim stability is 0.506; the lowest Stabᵢ is 0.25 (S9, that omitting later triplet marks is a fault). There are 6 Shaky claims, all on the side against; the shaky share is 0.228 of E (against 0.99). What is seen is rated 0.55 to 0.95, none of it Shaky; the doubt sits in the step from what is seen to a verdict on well-formedness.
+take_recap: The yield is Mostly settled, with a combined score of 0.556 and θ 0.230. The tally favors for (3.25) over against (1.09), and they are not close; the shaky share is below one half. The look left little open, and what it left open turns on the standard of coherence and on what the image does not show clearly. Whether the passage is well formed is the reader's judgment.
+decide_accept: Accept for now would mean taking the notation as a well-formed, coherent passage, with the excerpt's open ending and the strict-notation points kept as qualifications.
+decide_again: Look again would mean settling what the unclear spots show and which edition this is (U3, U5), then running the look again.
+decide_down: Put it down would mean leaving this look as recorded.
+next_step: Rerun with a clearer image, or with the source edition supplied as text, so that the three unclear spots can be read.
+closing: This look recorded fourteen kept secondaries bearing on the image of twelve bars: strong support from harmony, meter and texture, an identification held to a secondary, and weak objections from strict notation, the open ending and performance. Nothing was set aside. What stays open is the standard of coherence for an excerpt and what the image does not show clearly; the run's statement of the image is a representation, and what it fails to carry of the page and of the music it notates is transductive loss, acknowledged here as a limit, as is the edge.
+END LOOK BLOCK 4
