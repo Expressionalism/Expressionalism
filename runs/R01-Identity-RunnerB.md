@@ -71,29 +71,17 @@ The kept secondaries engage `a = a` directly and at moderate overall force ($ES 
 ## What Bears on It
 
 | ID | Proponent statement | Sourcing note | Direction | Traction | Directness | Rationale |
-
 | --- | --- | --- | --- | --- | --- | --- |
-
 | S1 | In classical first-order logic with identity and standard mathematics (where equality is defined as the reflexive equivalence relation), $\forall x(x = x)$ is an axiom or logical theorem, from which `a = a` follows immediately for any denoting term `a`. | Standard formal logic and foundations of mathematics (merged from classical FOL reflexivity and mathematical equivalence-relation reflexivity). | for | 0.90 | 0.95 | If classical first-order logic with identity governs the expression and `a` denotes an element of the domain, `a = a` follows deductively and settles that the identity holds. |
-
 | S2 | Under Leibniz's Law, identity is constituted by sharing all properties ($\forall F(Fa \leftrightarrow Fa)$); because any entity trivially shares every property with itself, `a` is necessarily identical with `a`. | Metaphysics and philosophy of logic; Leibniz's principle of identity (from memory, unretrieved). | for | 0.80 | 0.85 | If identity is constituted by total property-sharing and `a` shares every property with itself, then the identity `a = a` holds directly. |
-
 | S3 | Following Gottlob Frege's *On Sense and Reference*, an identity statement of the form `a = a` is analytic and holds *a priori* because both occurrences of `a` carry the same sense and referent, guaranteeing truth without empirical inquiry. | Philosophy of language; Gottlob Frege, *Über Sinn und Bedeutung* (1892), from memory, unretrieved. | for | 0.75 | 0.90 | If `a = a` is an analytic *a priori* truth secured purely by shared sense and reference across its two occurrences, then the identity holds independently of empirical contingencies. |
-
 | S4 | In the Aristotelian and classical logical tradition, self-identity is a foundational precondition of rational thought and intelligible speech: without things being identical to themselves, stable reference, valid inference, and coherent assertion collapse. | Classical logic and epistemology; Aristotelian and traditional logic (from memory, unretrieved). | for | 0.60 | 0.75 | If coherent thought and meaningful assertion presuppose that any subject of discourse is identical to itself, then any intelligible evaluation of `a = a` moves its standing partway toward holding. |
-
 | S5 | In negative free logic, every atomic sentence containing a non-denoting (empty) singular term is false; accordingly, if `a` fails to denote any existing object, the identity `a = a` does not hold. | Non-classical logic; negative free logic literature (e.g., Burge, Lambert), from memory, unretrieved. | against | 0.72 | 0.85 | If negative free logic supplies the semantics and `a` is an empty term, then `a = a` evaluates to false and the identity fails to hold. |
-
 | S6 | Under the IEEE 754 floating-point standard used across modern computing, whenever `a` has the value `NaN` (Not a Number), the equality test `a = a` (or `a == a`) evaluates to false by specification, providing a concrete formal domain in which `a = a` fails. | Computer science and numerical standards; IEEE 754 floating-point specification (from memory, unretrieved). | against | 0.55 | 0.70 | If `a = a` is evaluated under IEEE 754 equality semantics with `a` bound to `NaN`, the expression evaluates to false, moving the primary's standing partway against universal holding. |
-
 | S7 | Following Erwin Schrödinger's view that identity is meaningless for elementary particles, non-reflexive logic and quasi-set theory hold that indistinguishable quantum particles lack individual identity, so `x = x` is neither well-formed nor valid across the full physical domain. | Philosophy of physics and non-classical foundations; Erwin Schrödinger and Décio Krause's quasi-set theory (from memory, unretrieved). | against | 0.52 | 0.62 | If `a` ranges over indistinguishable quantum micro-objects for which individual self-identity fails or is undefined, then `a = a` does not hold universally. |
-
 | S8 | Across Heraclitean flux, Hegelian dialectics, process philosophy, and Buddhist doctrines of impermanence (*anicca*) and non-self (*anattā*), concrete things are ceaseless processes containing internal difference and change rather than static self-identical substances, so asserting pure self-identity `a = a` misrepresents reality. | Process metaphysics, continental dialectics (Hegel), and Buddhist philosophy (from memory, unretrieved). | against | 0.45 | 0.55 | If all real entities are dynamic, internally differentiated processes with no static self-identical core, then applying `a = a` to concrete reality fails to hold strictly. |
-
 | S9 | Under Peter Geach's thesis of relative identity, bare absolute identity (`a = b`, and by extension `a = a`) is incomplete and lacks determinate truth-conditions; identity statements hold only when relativized to a sortal predicate *F* ("`a` is the same *F* as `a`"). | Analytic metaphysics and philosophy of logic; Peter Geach's relative identity thesis (from memory, unretrieved). | against | 0.48 | 0.78 | If bare, unrelativized identity is semantically incomplete and lacks truth-conditions without a sortal predicate, then `a = a` as stated does not determinately hold. |
-
 | S10 | As a written or spoken linguistic expression, the first token `a` and the second token `a` are numerically distinct inscriptions or utterances; furthermore, in natural-language tautologies ("war is war") and indexical repetitions ("now = now"), the two occurrences shift in pragmatic meaning or reference so that the two sides do not strictly equate. | Semiotics (Peirce's type-token distinction) and linguistic pragmatics (Gricean implicature and indexicality), from memory, unretrieved. | against | 0.25 | 0.50 | If the identity sign equates the distinct physical tokens themselves or context-shifting indexical occurrences, then `a = a` fails to hold; bears under another reading (token-level or pragmatic/indexical rather than fixed-referent reading). |
-
 | S11 | In the *Tractatus Logico-Philosophicus* (5.53–5.5303), Ludwig Wittgenstein argues that identity is not a genuine relation between objects and that saying of one thing that it is identical with itself (`a = a`) is a senseless pseudo-proposition that says nothing truth-apt, while maintaining that identity of object is shown directly by identity of sign. | Philosophy of logic and language; Ludwig Wittgenstein, *Tractatus Logico-Philosophicus* (1921), 5.53–5.5303, from memory, unretrieved. | both | 0.50 | 0.85 | If identity is a pseudo-relation shown by shared notation rather than a truth-apt proposition, then `a = a` fails to hold as a genuine truth-bearing identity statement (pushing against), while the shared symbol `a` simultaneously shows that the object is self-same (holding up). |
 
 ---
@@ -107,15 +95,10 @@ Nothing set aside ($\rho = 0$); no leftover is required.
 ## What Stays Open
 
 | ID | Type | Open question | Open weight | Reason | Cross-reference |
-
 | --- | --- | --- | --- | --- | --- |
-
 | U1 | gap | What formal language, semantic framework, and domain of discourse govern the bare expression `a = a`? | 0.85 | The primary is supplied as an uncontextualized three-character string; settling whether it sits in classical first-order logic, negative free logic, IEEE 754 computing, quantum quasi-set theory, or natural language would largely determine which kept secondaries govern whether the identity holds. | S1, S5, S6, S7, S10 (C1.1, C5.1, C6.1, C7.2) |
-
 | U2 | gap | Does `a` denote a determinate, existing individual (rather than an empty term, `NaN`, or a non-individual quantum entity)? | 0.75 | Even where self-identity holds for ordinary entities, settling whether `a` denotes a determinate object would directly decide whether S1–S3 apply or whether S5, S6, or S7 defeat the identity. | S1, S5, S6, S7 (C1.2, C5.2, C6.2) |
-
 | U3 | clash | Even when `a` denotes a determinate object, does bare `a = a` express a complete, truth-apt absolute identity relation (S1–S3), or is bare `=` sortal-incomplete (S9) or a senseless pseudo-relation (S11)? | 0.55 | Classical/Fregean accounts and Geachian/Tractarian critiques cannot both hold on the semantic status of bare `=`, and this look could not settle between them. | S1, S2, S3 vs. S9, S11 (C2.1, C9.1, C11.1) |
-
 | U4 | unsettled reading or contrast | Should `a = a` be read synchronically (as instantaneous formal self-identity) or diachronically/ontologically (as asserting unchanging persistence of a real entity)? | 0.40 | A synchronic formal reading neutralizes much of S8's process critique, whereas a diachronic ontological reading gives S8 far greater weight against S2 and S4; the bare expression leaves this reading open. | S2, S4 vs. S8 (C2.2, C8.1, C8.2) |
 
 No duplicate open questions required merging.
@@ -125,45 +108,25 @@ No duplicate open questions required merging.
 ## Checking the Claims
 
 | Secondary (direction) | Required claim | Doubt category | Stab | Shaky | Note |
-
 | --- | --- | --- | --- | --- | --- |
-
 | S1 (for) | C1.1: Classical first-order logic with identity (or standard mathematical equality) is an authoritative framework for evaluating `a = a`. | 1 — what the primary is taken to rest on [P1] | 0.75 | No | Holds with qualification; standard in logic and math, though non-classical frameworks contest its universality. |
-
 | S1 (for) | C1.2: The bare symbol `a` functions as a denoting singular term in a non-empty domain rather than an empty term or uninterpreted mark. | 2 — what the primary is set against [P2] | 0.65 | No | Holds with qualification; the supplied primary specifies no domain or interpretation for `a`. |
-
 | S2 (for) | C2.1: Identity is adequately characterized by sharing all properties (second-order Leibniz's Law). | 1 — what the primary is taken to rest on [P1] | 0.72 | No | Holds with qualification; standard in analytic metaphysics, though debated regarding impure properties and quantum indiscernibility. |
-
 | S2 (for) | C2.2: Both occurrences of `a` pick out the same referent at the same time and in the same respect, so no property divergence arises between them. | 4 — parts and wholes; level or scale [P4] | 0.78 | No | Stands well under standard synchronic notation, though vulnerable if occurrences shift context. |
-
 | S3 (for) | C3.1: Both occurrences of `a` in the primary express the same sense and pick out the same referent. | 3 — how a secondary relates to the primary [P3] | 0.75 | No | Standard semantic convention for repeated variables/names, though broken by equivocation or indexical shift. |
-
 | S3 (for) | C3.2: Analytic *a priori* truth provides a genuine, coherent warrant for identity statements. | 1 — what the primary is taken to rest on [P1] | 0.68 | No | Holds with qualification; widely accepted in philosophy of language, though contested by Quinean holism. |
-
 | S4 (for) | C4.1: Coherent thought and meaningful discourse genuinely require strict universal self-identity rather than pragmatic, approximate, or context-bound continuity. | 5 — whose standpoint counts [P5] | 0.60 | No | Defensible but contested by pragmatists, process thinkers, and developers of non-reflexive logics who reason coherently without universal reflexivity. |
-
 | S5 (against) | C5.1: Negative free logic (which makes `a = a` false for empty terms, unlike positive free logic) is the correct semantic treatment of non-denoting terms. | 6 — whether things are compared fairly; how bearing is weighed [P6] | 0.55 | No | Defensible but contested; positive free logic preserves `a = a` even for empty terms, and neutral free logic makes it truth-valueless. |
-
 | S5 (against) | C5.2: The bare symbol `a` in the primary fails to denote an existing object. | 1 — what the primary is taken to rest on [P1] | 0.42 | Yes | Stalls in this framing; the primary supplies `a` as an uninterpreted schematic symbol rather than an established empty name. |
-
 | S6 (against) | C6.1: IEEE 754 floating-point equality is a legitimate interpretation of the identity sign `=` in the bare linguistic expression `a = a`. | 2 — what the primary is set against [P2] | 0.52 | No | Defensible as a counterexample to universal formal reflexivity, though contested as an engineering comparison operator rather than logical identity. |
-
 | S6 (against) | C6.2: `NaN` represents a genuine object/value failing self-identity rather than an error sentinel indicating absence of a determinate number. | 3 — how a secondary relates to the primary [P3] | 0.45 | Yes | Doubtful under scrutiny; `NaN` is designed to signal an undefined or indeterminate numerical result rather than a non-self-identical entity. |
-
 | S7 (against) | C7.1: Quantum indistinguishability genuinely entails the failure or meaninglessness of self-identity (`a = a`), rather than mere epistemic indiscernibility or weak discernibility. | 4 — parts and wholes; level or scale [P4] | 0.48 | Yes | Doubtful and actively contested in philosophy of physics, where weak discernibility and standard set-theoretic models preserve classical self-identity. |
-
 | S7 (against) | C7.2: The primary `a = a` asserts a universal physical/ontological claim covering quantum entities, rather than a purely formal or classical-domain rule. | 2 — what the primary is set against [P2] | 0.55 | No | Defensible if read as an unrestricted law of reality, though unstated in the bare expression. |
-
 | S8 (against) | C8.1: Ceaseless change and internal becoming undercut synchronic self-identity (`a = a` at a single instant) rather than only diachronic sameness across time. | 6 — whether things are compared fairly; how bearing is weighed [P6] | 0.35 | Yes | Vulnerable under scrutiny; standard logical responses distinguish synchronic self-identity from persistence through change. |
-
 | S8 (against) | C8.2: The expression `a = a` carries a substantialist metaphysical commitment to unchanging entities. | 3 — how a secondary relates to the primary [P3] | 0.40 | Yes | Doubtful; bare formal identity need not presuppose static substances. |
-
 | S9 (against) | C9.1: Absolute, unrelativized identity is genuinely incoherent or incomplete rather than definable alongside sortal-relative sameness. | 1 — what the primary is taken to rest on [P1] | 0.44 | Yes | Doubtful; relative identity remains a minority position, widely criticized as collapsing into or requiring classical absolute identity. |
-
 | S9 (against) | C9.2: Even self-identity (`a = a`, where the same term appears twice) fails to hold without an explicit sortal predicate. | 6 — how bearing is weighed [P6] | 0.52 | No | Defensible within strict Geachian semantics, though weaker for `a = a` than for `a = b` since any sortal true of `a` suffices. |
-
 | S10 (against) | C10.1: The bare expression `a = a` is plausibly read as comparing its two physical tokens or as an indexical/pragmatic utterance whose two occurrences shift reference. | 4 — parts and wholes; level or scale [P4] | 0.32 | Yes | Doubtful for the bare algebraic/logical string `a = a`, which conventionally uses `a` as a uniform symbol type rather than a deictic indexical or self-mentioning token. |
-
 | S11 (both) | C11.1: The Tractarian saying/showing distinction and picture theory of meaning correctly classify `a = a` as a senseless pseudo-proposition rather than a genuine logical truth. | 7 — how the look adds up; what counts as settled [P7] | 0.50 | No | Defensible and historically influential, though rejected by mainstream Tarskian model theory and later abandoned by Wittgenstein himself. (Boundary check: 0.50 is not Shaky.) |
 
 * **$Stab_{i}$ per kept secondary (minimum of required claims):** $Stab_{1} = 0.65$; $Stab_{2} = 0.72$; $Stab_{3} = 0.68$; $Stab_{4} = 0.60$; $Stab_{5} = 0.42$; $Stab_{6} = 0.45$; $Stab_{7} = 0.48$; $Stab_{8} = 0.35$; $Stab_{9} = 0.44$; $Stab_{10} = 0.32$; $Stab_{11} = 0.50$.
@@ -593,7 +556,6 @@ v +---------------------------+
 +-----------------------------------+ | SET ASIDE (outside scores)|
 
 | KEPT SET (m = 11, E = 6.52) | | None (k = 0, ρ = 0.000) |
-
 | • Engagement Score: ES = 0.657 | +---------------------------+
 
 | (moderate; ā = 0.755, t̄ = 0.593)
@@ -613,11 +575,8 @@ v v
 +-----------------------------------+ +-------------------------------+
 
 | OPEN QUESTIONS (p = 4, O = 2.55) | | SEPARATE READINGS (not merged)|
-
 | U1 (0.85, gap) U2 (0.75, gap) | | • Direction tally: |
-
 | U3 (0.55, clash) U4 (0.40, read) | | for 3.05 / against 2.97 / |
-
 | • Open Share: θ = 0.281 | | both 0.50 |
 
 +-----------------+-----------------+ | • Claim Stability: S̄ = 0.478 |
@@ -629,7 +588,6 @@ v | shaky share 0.456 of E) |
 +-----------------------------------+ +-------------------------------+
 
 | COMBINED SCORE: CS = 0.687 |
-
 | YIELD: Partly settled |
 
 +-----------------------------------+
