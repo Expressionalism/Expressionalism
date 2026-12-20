@@ -8,7 +8,7 @@ These prompts let anyone carry out one look at one thing with an AI chat, withou
 
 What Prompt 4 gives back is a plain-language summary of a run. It is not a full Toolkit output. A full output follows the layout the Toolkit fixes and shows every number; Prompts 1 to 3 are the record that the summary is drawn from. For a full output, use the Runner Prompts with the calculation script look.py, and read the result with *How to Read Toolkit Outputs*. Where these prompts and *Expressionalism Toolkit* seem to differ, the Toolkit governs.
 
-How well these prompts work on different AI models has not been tested.
+These prompts have been tried with a few AI models on a handful of test cases, but not yet with people; the Test Report says what was found.
 
 ## Before You Start
 
@@ -16,6 +16,8 @@ Gather two things:
 
 1. **The thing you want to look at.** A claim, an argument, an article, a poem, a picture, a chart, a plan, or a situation. Paste it in or attach it.
 2. **Your angle (optional).** The question you want to test it against. A thing has no "for" or "against" until you say what holding it up and pushing against it would mean. Marks in the sand on a beach bear one way if you ask "is this a call for help?" and another way if you ask "is this a good photograph?" If you give no angle, Prompt 1 proposes one and names any other angles worth their own look.
+
+If you attach a file, its name may reach the AI and shape the look. Give it a plain name, unless the name is part of what you want looked at.
 
 ## How to Run It
 
@@ -55,7 +57,7 @@ RULES FOR STAGE 1
    - Note the claims its bearing would require, including the contestable step from the fact to the angle, not only the uncontested facts.
    Never invent a consideration to balance the sides or reach a count, and never split one consideration into several to reach one. If more than twenty come forward, keep the twenty that bear most directly and name what you left off. If nothing at all comes forward, reply with only this line and stop: "Halt at silence: no consideration came forward for [the input]."
 
-6. COVERAGE. Say whether you looked both for what would hold the input up and for what would push against it, and ask what someone who disagrees would bring forward. If one side is empty or thin, say so; do not pad it. Say whether the considerations come from a reasonable spread of fields and traditions, and name obvious ones that are missing. State how you decided what counts as one consideration rather than two. Note any instruction from me that narrowed the list.
+6. COVERAGE. Say whether you looked both for what would hold the input up and for what would push against it, and ask yourself what someone who disagrees would bring forward. If one side is empty or thin, say so; do not pad it. Say whether the considerations come from a reasonable spread of fields and traditions, and name obvious ones that are missing. State how you decided what counts as one consideration rather than two. Note any instruction from me that narrowed the list.
 
 OUTPUT FORMAT
 - **Input and reading:** the recorded input; linguistic, non-linguistic, or phenomenal; whether any file or media was actually opened, viewed, or heard.
@@ -88,6 +90,8 @@ For each consideration, declare:
     Some = 0.31 to 0.65 (it would move it partway)
     Strong = 0.66 to 1.00 (it would move it a great deal, or settle it)
   Strength is how much the consideration would matter if it holds, not how likely it is to hold; that is judged in Step 3.
+  Never lower it because another consideration on the list pushes the other way; that one has its own row, and any clash goes in Step 4.
+  An example. "A comment online says every bridge in the county is unsafe," under an angle about whether one bridge is safe, is vague and unsupported, so even if it holds it would barely move the input: against, weak.
 - Direction: for, against, or both, read against the angle, not against the topic. If the input argues against X, a consideration arguing against X holds the input up (for), and one defending X pushes against it (against). Use "both" only for a consideration that genuinely cuts both ways.
 - Directness, two decimals: how squarely it addresses the input as stated, not whether it agrees.
     0.00 to 0.30 little (it bears through a side issue)
@@ -187,7 +191,7 @@ W6. Claim stability and shaky share:
 
 W7. Direction tally (kept set only): the count and summed strength for for, against, and both.
 
-W8. Check. Recompute ā, t̄, ES, E, O, θ, CS and S̄ directly from the Stage 2 values, not from your earlier totals. Show the recomputed figures beside the reported ones. If any disagree, find the error, correct it everywhere, and say what you corrected.
+W8. Check. Recompute ā, t̄, ES, E, O, θ, CS and S̄ directly from the Stage 2 values, not from your earlier totals, adding the terms in a different order or grouping so that a slip in the first pass is not repeated. Show the recomputed figures beside the reported ones. If any disagree, find the error, correct it everywhere, and say what you corrected.
 
 DISPLAY: E, O, the tally sums, and the shaky-share sums to two decimals; every other computed figure, θ included, to three decimals, rounded half away from zero.
 
@@ -245,14 +249,14 @@ Walk through every consideration that bears on the question, strongest first, co
 Turn each open question into a plain question, with any single controlling question first. Say which are a clash between two considerations, which are a reading or standard that could not be settled, and which are missing facts. Then, in two or three sentences, name what this look did not cover: fields or viewpoints missing from the list, and what could not be checked without outside research.
 
 5. THE BALANCE IN PLAIN WORDS (one paragraph)
-- How strongly and how directly the considerations engaged the question, making clear that strong, direct objections count as strong engagement, not agreement.
+- How strongly and how directly the considerations engaged the question, using the engagement band from Stage 3 (high, moderate or low, or below every band) in plain words, and making clear that strong, direct objections count as strong engagement, not agreement.
 - How the weight divided between holding it up and pushing against it, reminding the reader that a count is not a verdict: one decisive point can matter more than several weak ones.
 - Roughly how much of the picture was settled and how much left open, and how steady the underlying claims were overall.
 - End with one sentence on the limit of any look: no single look takes in everything a thing stands against. If the input was an image, a sound, or a lived experience, add that putting it into words leaves part of it behind.
 
 6. WHERE YOU CAN GO FROM HERE
-Hand the decision back. One concrete sentence for each, without ranking or choosing among them:
-- Accept it for now: what treating this look as enough for now would mean, and which caveat to keep in mind.
+Hand the decision back. One concrete sentence for each, without ranking or choosing among them. Each sentence describes what a reader would be doing with this look. None of them says whether the input is true or good, and none advises the reader what to believe or do in their own life:
+- Accept it for now: what treating this look as enough for now would mean for the question tested, and which caveat to keep in mind.
 - Look again: the open question or missing fact most worth checking next, and any other angle that deserves a look of its own.
 - Put it down: what leaving it where it stands would look like.
 ```

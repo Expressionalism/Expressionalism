@@ -6,7 +6,7 @@ What the Test Runs of the Toolkit Found
 
 ## Overview and Scope
 
-This report sets out what the test runs of the Toolkit found. The Toolkit was run on ten primaries by two AI runners, called Runner A and Runner B here, giving twenty runs. The report describes how the runs went: what the runners did with the procedure, where they agreed, and where they diverged. Metrics Checks tests the calculation and classification rules; this report looks at the procedure in use. The Sample Runs that follow show what a complete output looks like.
+This report sets out what the test runs of the Toolkit found. The Toolkit was run on ten primaries by two AI runners, called Runner A and Runner B here, giving twenty runs. The report describes how the runs went: what the runners did with the procedure, where they agreed, and where they diverged. Metrics Checks tests the calculation and classification rules; this report looks at the procedure in use. The Sample Runs that follow show what a complete output looks like. A last section reports separate trials of the Simple Prompt Set.
 
 **How the runs were made.** Each run was one look, made the way any user could make it. The runner received the Toolkit and one primary, with the bearing criterion, the Data Type and the options stated in the prompt, and did the best it could. The first reply is the run: there were no second attempts, no follow-up questions, and nothing was sent back to a runner to correct. In keeping with P8, a look is what it is; odd secondaries and uneven numbers are part of the record. No retrieval was allowed, so every source a runner named came from memory. Image viewing was on for the two image primaries. The prompts and all twenty replies are published online.
 
@@ -116,12 +116,30 @@ These runs used AI runners able to sustain long, structured output and follow a 
 
 - Treat any single run as one look. The Toolkit recommends three or more; these runs show why.
 
+## Trials of the Simple Prompt Set
+
+The Simple Prompt Set is published online: five prompts that carry out one look with an AI and give back a plain-language report. It was tried separately from the Toolkit runs above, with AI runners. Each chat began fresh, with no memory and nothing about the work. The runner received only the prompts, one at a time, and its replies were kept as they came. Three cases were used:
+
+- *A made-up case.* A claim that an old well is safe to drink from, with the angle and all nine considerations supplied, so that only the weighing could vary. Two runners ran it three times each, and a smaller local model ran it once.
+
+- *A common saying.* “Breakfast is the most important meal of the day,” with a fixed angle, run through all four prompts twice by each of the two runners.
+
+- *A photograph.* One ordinary photo, with its camera data removed, attached three times for each runner: twice under a plain file name and once under a name saying it was AI-generated. These looks stopped after Prompt 2.
+
+**What held.** No consideration changed direction between repeated runs or between runners, in any case. On the made-up case, all seven runs came out with the same status, leaned the same way, and named the same open question as the one the rest depended on. Two rules on strength held throughout: no runner lowered a consideration because another one pushed the other way, and every runner kept a vague online rumor weak. No report gave advice on what to eat or do.
+
+**What moved.** Values moved more than directions. On the made-up case, one runner kept every value in the same band across its three runs, while the other moved one band on half the items, each time across a nearby cut-point; on the saying it was the other way round. The runners also divided what they found differently: on the open cases, one listed eleven to fifteen considerations and the other six to eight, which moves the open share without new evidence, as in the Toolkit runs. Several strength reasons cited whether a consideration was likely to be true, which the prompts leave to the check of its claims. One runner’s hand-worked sums slipped in some runs; rechecking in a different order caught some of the slips, and none changed a status. One runner tended to phrase “accept it for now” as a verdict on the claim rather than as a stance toward the look.
+
+**File names.** One chat app passed no file name to its runner, so nothing could leak there. The other runner received the names. Under the false name, it listed the name openly as a consideration, said where it came from, weighed it weak, and noted that it disagreed with what the image showed; it never treated the name as fact. Even so, that look asked mainly whether the image was generated, while the two looks under the plain name asked mainly whether it was edited. In that run, a file name used openly still shifted which question the look worked on.
+
+**Limits.** These are AI runners only: a handful of runs on three cases, one of them a single image. Agreement between runners shows that the prompts can be followed the same way, not that the judgments are right (Open Problems, Problem 13). How people do with the prompts is untested.
+
 ## What This Report Does Not Show
 
-It does not show that any run’s judgments are correct, that the yields describe the primaries rather than the looks, or that people would run the procedure as these runners did. One primary, the paragraph about nothing, uses words close to the Toolkit’s own (“no leftover that could be named”), which may have drawn runners who had just read the Toolkit toward its categories. It covers two AI runners on ten primaries, one run each. Agreement between two AI runners shows procedural consistency more than independent confirmation, since such runners share much of their training material (Open Problems, Problem 13). Human runners, other AI runners, other settings, and primaries supplied as audio or video are untested here.
+It does not show that any run’s judgments are correct, that the yields describe the primaries rather than the looks, or that people would run the procedure as these runners did. One primary, the paragraph about nothing, uses words close to the Toolkit’s own (“no leftover that could be named”), which may have drawn runners who had just read the Toolkit toward its categories. The Toolkit runs cover two AI runners on ten primaries, one run each. Agreement between two AI runners shows procedural consistency more than independent confirmation, since such runners share much of their training material (Open Problems, Problem 13). Human runners, other AI runners, other settings, and primaries supplied as audio or video are untested here.
 
 ## Closing
 
-Across twenty runs, two AI runners followed the procedure as written, kept opposition as bearing, held rival readings at low weight, and stopped where the Toolkit says to stop. Their yields landed within one step of each other, their heaviest open questions matched on every primary that ran, and their arithmetic, recomputed afterwards, held. Their numbers varied mainly with how finely they divided what they found, which the Toolkit records rather than hides. What the runs establish is how the procedure behaved in these runs; what the primaries are worth stays with the reader.
+Across the twenty Toolkit runs, two AI runners followed the procedure as written, kept opposition as bearing, held rival readings at low weight, and stopped where the Toolkit says to stop. Their yields landed within one step of each other, their heaviest open questions matched on every primary that ran, and their arithmetic, recomputed afterwards, held. Their numbers varied mainly with how finely they divided what they found, which the Toolkit records rather than hides. What the runs establish is how the procedure behaved in these runs; what the primaries are worth stays with the reader.
 
 The next expression may form within the conditional space these runs illuminate.

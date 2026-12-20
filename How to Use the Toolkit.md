@@ -72,6 +72,8 @@ You don't need an AI at all. [Volume One](Expressionalism%20Volume%20One.md) sho
 ## Tips
 
 - **Give it the real thing.** Attach the photo, file or recording instead of describing it, and check that the AI says it actually opened it.
+- **Mind the file name.** The name of an attached file may reach the AI and shape the look. Give it a plain name unless the name is part of what you're asking about.
+- **Check what the AI actually got.** Some apps pass the file name and some don't, and some shrink a picture before the AI sees it. If something like that matters to your question, ask the AI what it received.
 - **Concrete is clearer.** Vague inputs are allowed; they just tend to leave more open.
 - **Keep the answer as it comes back.** If something looks off, start a new look instead of arguing with this one. A second look is a fairer test than a patched first one.
 - **Look three times.** The Toolkit recommends three or more looks at the same thing. Some numbers will shift. What held, what didn't, and what stays open tend to stay recognizable, and that's the useful part.
